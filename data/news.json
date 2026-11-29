@@ -1,85 +1,197 @@
 {
-  "updated_at": "2026-11-29T12:57:27+08:00",
+  "updated_at": "2026-11-30T00:39:37+08:00",
   "items": [
     {
       "category": "项目",
-      "title": "币安将上线港股代币化交易",
-      "summary": "PANews 11月29日消息，币安交易主管 Shunyet Jan 在 2026 币安区块链周活动上宣布，币安将上线港股代币化交易。",
+      "title": "币安研究院：加密原生AI服务商推理需求年内增长7.5倍",
+      "summary": "PANews 11月30日消息，据Crypto Briefing报道，币安研究院发布数据称，7家加密原生AI服务商的推理需求在2026年1月至10月间增长7.5倍，10月日处理量达2260亿token，代表项目包括Venice、Phala。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22597-9dcf-7390-9a34-b2768a0d1cd6",
-      "published_at": "2026-11-29T12:37:02+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "谷歌被勒令停止在比利时建设数据中心",
-      "summary": "PANews 11月29日消息，据中新经纬报道，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22577-1d5c-7175-a05a-b6d2e27801e3",
-      "published_at": "2026-11-29T12:01:33+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a22818-8708-74dd-996b-a5fd5db5a15a",
+      "published_at": "2026-11-30T00:17:05+08:00"
     },
     {
       "category": "市场",
-      "title": "彭博ETF分析师：在美国持有比特币的人数是持有比特币ETF人数的2.5倍",
-      "summary": "PANews 11月29日消息，彭博 ETF 分析师 Eric Balchunas 表示，在美国，持有比特币的人数是持有比特币 ETF 人数的 2.5 倍，前者为 5000 万人，后者为 2000 万人。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22566-503c-7111-8964-104ebd0495fc",
-      "published_at": "2026-11-29T11:43:11+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "GMGN 曼谷娱乐打狗局选手专访 Melo：能一直活在市场里，就是最理想的交易状态",
-      "summary": "PANews 11月29日消息，据 GMGN App 官方推特消息，GMGN 发布「曼谷娱乐打狗局 · 选手专访」系列第一期视频，嘉宾为链上交易者 Melo（@melo1000X）。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22564-49dd-70b1-bf56-5eb3162dd765",
-      "published_at": "2026-11-29T11:40:59+08:00"
+      "title": "S&P cuts France’s credit outlook. What Bitcoin traders should watch Monday",
+      "summary": "A 145-basis-point bond gap gives traders a baseline for watching credit spreads and dollar funding. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/",
+      "published_at": "2026-11-30T00:10:46+08:00"
     },
     {
       "category": "行情",
-      "title": "Will XRP Price Stabilize Above $1 Before the End of 2026?",
-      "summary": "XRP is attempting to recover after falling to a two-year low near $0.86 in November.",
+      "title": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
+      "summary": "Despite recovering from the multi-year low at $55,000, BTC has yet to stage a more notable rebound. Here's why, according to CryptoQuant.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/bitcoin-faces-a-13b-liquidity-problem-that-could-kill-the-next-rally/",
+      "published_at": "2026-11-29T23:40:57+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BTC 68亿美元期权交割：为何最大痛点停在7万美元？",
+      "summary": "随着 2026 年 11 月 27 日 08:00 UTC（新加坡时间同日 16:00，美东时间 03:00）月度期权交割窗口正式完成结算，名义价值约 68 亿美元（Deribit 官方指数快照口径精确为 66.9 亿美元）的比特币 11 月到期合约在现货价格交投于 60,691.54 至 61,431 美元区间之际平稳落幕，未能向 70,000 美元最大痛点靠拢。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214170",
+      "published_at": "2026-11-29T23:32:57+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "过去24小时全网合约爆仓2.46亿美元，多空双爆",
+      "summary": "PANews 11月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.46亿美元，其中多单爆仓1.41亿美元，空单爆仓1.05亿美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a227ed-6a0d-7433-a9fc-4f4b5037106b",
+      "published_at": "2026-11-29T23:30:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "胡翌霖：后量子密码学被破解或发现漏洞的可能性最高",
+      "summary": "PANews 11月29日消息，前清华科学史系副教授胡翌霖发帖称，他对密码学领域可能出现的情况，按可能性从高到低排序如下： 格密码学或其他后量子密码学被破解或发现漏洞，可能性最高。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a227e8-be8d-77cf-a6b6-09c3715b55ee",
+      "published_at": "2026-11-29T23:24:54+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Shiba Inu (SHIB) December Dilemma: Hold at 2021 Lows or Cut Losses?",
+      "summary": "Before holding Shiba Inu (SHIB) into December, see how its 2021 lows and -17.6% median December return stack up against this year's changes.",
       "source": "U.Today",
-      "url": "https://u.today/opinions/will-xrp-price-stabilize-above-1-before-the-end-of-2026",
-      "published_at": "2026-11-29T11:37:35+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "GMGN 曼谷娱乐打狗局选手专访龙门：19 岁，入圈一年赚到 A8",
-      "summary": "PANews 11月29日消息，据 GMGN App 官方推特消息，GMGN 发布「曼谷娱乐打狗局 · 选手专访」系列第二期视频，嘉宾为磁铁帮成员龙门（@0xzhy）。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2255f-6fab-74b5-a445-f10789dc2244",
-      "published_at": "2026-11-29T11:35:41+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作",
-      "summary": "PANews 11月29日消息，据财联社报道，OpenAI 在苹果今年 7 月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其 AI 设备的研发和生产。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2255b-a530-7324-93bb-bed3908b45ba",
-      "published_at": "2026-11-29T11:31:32+08:00"
+      "url": "https://u.today/shiba-inu-shib-december-dilemma-hold-at-2021-lows-or-cut-losses",
+      "published_at": "2026-11-29T23:15:35+08:00"
     },
     {
       "category": "市场",
-      "title": "一新钱包于16小时前从Binance提取5000枚ZEC，价值362万美元",
-      "summary": "PANews 11月29日消息，据 Lookonchain 监测，一个新创建的钱包（t1SPke）于 16 小时前从 Binance 提取了 5,000 枚 ZEC（价值 362 万美元）。",
+      "title": "Senate Democrats Blocked Plan to Protect Bitcoin From Quantum Attacks",
+      "summary": "Congress had a plan to quantum-proof crypto in the CLARITY Act. See why it died and whether it would have protected Bitcoin.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/senate-democrats-crypto-bill-quantum-security-plan/",
+      "published_at": "2026-11-29T23:13:58+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
+      "summary": "At Riot Platforms' Bitcoin mine in Corsicana, Texas, the next constraint on how many machines can run may come from a customer somewhere else.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
+      "published_at": "2026-11-29T23:10:36+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Sui比特币借贷协议Hashi上线首周存入超1000枚BTC",
+      "summary": "PANews 11月29日消息，Sui官方发帖称，其比特币借贷协议Hashi主网上线一周以来，已有超过1000枚BTC存入，并按1:1铸造为hBTC，其中超90%的hBTC已存入Sui上的借贷市场。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22559-1e9b-7000-b0c9-7287c0a51f57",
-      "published_at": "2026-11-29T11:28:47+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a227d4-e972-761b-a640-8b2d5a535846",
+      "published_at": "2026-11-29T23:03:14+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Wall Street to Go 23-Hour From December 6: What This Could Mean for Crypto",
+      "summary": "23-Hour stock trading coming to Wall Street in December with crypto market watching closely.",
+      "source": "U.Today",
+      "url": "https://u.today/wall-street-to-go-23-hour-from-december-6-what-this-could-mean-for-crypto",
+      "published_at": "2026-11-29T22:45:15+08:00"
     },
     {
       "category": "行情",
-      "title": "WLFI财库公司ALT5 Sigma向BitGo存入35.8亿枚WLFI后又全部提出，目前浮亏约13.3亿美元",
-      "summary": "PANews 11月29日消息，据 Lookonchain 监测，WLFI 财库公司 ALT5 Sigma 向 BitGo 存入 35.8 亿枚 WLFI（价值 6095 万美元），随后又提出相同数量的代币。",
+      "title": "某巨鲸从BitGo买入79.83枚BTC，价值约474万美元",
+      "summary": "PANews 11月29日消息，据Onchain Lens称，比特币价格回调期间，一巨鲸地址（bc1qcaur…开头）从BitGo买入79.83枚BTC，价值约474万美元。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22557-4711-70a3-bb46-00664734ae1b",
-      "published_at": "2026-11-29T11:26:46+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a227b0-c911-763d-a782-f82054472f9c",
+      "published_at": "2026-11-29T22:23:46+08:00"
     },
     {
       "category": "市场",
-      "title": "数据：股票在美国家庭金融资产中占比已超40%，且远高于互联网泡沫时期的峰值",
-      "summary": "PANews 11月29日消息，GSR 内容主管 Frank Chaparro 发文表示，目前股票在美国家庭金融资产中的占比已超过 40%，创下 70 年数据记录以来的最高水平，且远高于互联网泡沫时期的峰值。",
+      "title": "XRP's Ugly November Comes With a Rise to $21 Billion in Spot Trading",
+      "summary": "XRP fell below $1 for the first time in two years, but its spot market got busier, not quieter.",
+      "source": "U.Today",
+      "url": "https://u.today/xrps-ugly-november-comes-with-a-rise-to-21-billion-in-spot-trading",
+      "published_at": "2026-11-29T22:12:05+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "VeChain回应钱包应用报错：用户资产安全，不要重置或重新安装应用",
+      "summary": "PANews 11月29日消息，VeChain官方发文回应钱包应用报错，其表示部分iPhone和安卓用户在打开VeWorld钱包的应用页面时可能会遇到“Something went wrong”报错，目前团队正在修复，后续将在更新上线后发布通知。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a22544-18f7-7214-bece-8655fb1109ec",
-      "published_at": "2026-11-29T11:05:49+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a227a2-2d64-7498-8949-de1051286ae3",
+      "published_at": "2026-11-29T22:07:49+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "'AI Is Not Magic': Satoshi Ally Adam Back Dismisses AI Threat to Bitcoin (BTC)",
+      "summary": "After AI math advances fueled rumors of a cryptography break, Bitcoin pioneer Adam Back says \"the cryptography sky is not falling\".",
+      "source": "U.Today",
+      "url": "https://u.today/ai-is-not-magic-satoshi-ally-adam-back-dismisses-ai-threat-to-bitcoin-btc",
+      "published_at": "2026-11-29T21:45:03+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "数据：AguilaTrades平仓BTC空单后开多1250枚",
+      "summary": "PANews 11月29日消息，Hyperdash数据显示，交易员AguilaTrades平掉1500枚BTC空单，实现亏损约93.77万美元，随后以约59830美元的均价开多1250枚BTC，开仓时价值约7479万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a22789-8568-726b-9df4-ad3aa78e4e68",
+      "published_at": "2026-11-29T21:40:53+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "published_at": "2026-11-29T21:22:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "published_at": "2026-11-29T20:43:57+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "‘Very Important 48 Hours’ for Bitcoin: Analysts Map the Make-or-Break Levels",
+      "summary": "A monthly close above $58,000 is necessary for BTC to avoid a structural breakdown.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/very-important-48-hours-for-bitcoin-analysts-map-the-make-or-break-levels/",
+      "published_at": "2026-11-29T20:30:54+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "The SEC’s custody proposal could leave some client crypto unstaked",
+      "summary": "The draft would reserve adviser self-custody for covered assets no qualified custodian will maintain, while the SEC asks how staking and lending affect control.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
+      "published_at": "2026-11-29T20:20:52+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "How Will Nvidia Stock React as Jensen Huang Faces Congress This Week?",
+      "summary": "Jensen Huang faces Congress Dec. 1 and 3 over China chips.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/jensen-huang-washington-nvidia-stock-swing/",
+      "published_at": "2026-11-29T20:09:33+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "XRP Ledger Suffers 73% On-Chain Collapse: Is Price Retracement Next?",
+      "summary": "XRP Ledger payment volume plunges 64% in 24 hours as weakening network activity raises fresh concerns about XRP's price recovery.",
+      "source": "U.Today",
+      "url": "https://u.today/xrp-ledger-suffers-73-on-chain-collapse-is-price-retracement-next",
+      "published_at": "2026-11-29T18:45:00+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "一周代币解锁：CARDS解锁流通量6.7%代币",
+      "summary": "CARDS 项目推特： https://x.com/Collector_Crypt 项目官网： https://collectorcrypt.com/ 本次解锁数量：5929万枚 本次解锁金额：约919万美元 Collector 通过将实物所有权与 Web3 支持的数字市场相结合，以改变收藏品市场。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214168",
+      "published_at": "2026-11-29T17:34:37+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "XRP Privacy Amendment Races Toward Last-Minute 2026 Activation",
+      "summary": "Major privacy upgrade for the XRP Ledger is facing a race against time as the final month of 2026 approaches.",
+      "source": "U.Today",
+      "url": "https://u.today/xrp-privacy-amendment-races-toward-last-minute-2026-activation",
+      "published_at": "2026-11-29T17:00:36+08:00"
     },
     {
       "category": "政策",
@@ -88,14 +200,6 @@
       "source": "BeInCrypto",
       "url": "https://beincrypto.com/bank-of-japan-stablecoins-reserve-rules/",
       "published_at": "2026-11-29T09:35:45+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
-      "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds being ready.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
-      "published_at": "2026-11-29T09:28:06+08:00"
     },
     {
       "category": "政策",
@@ -122,22 +226,6 @@
       "published_at": "2026-11-29T09:14:44+08:00"
     },
     {
-      "category": "市场",
-      "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
-      "summary": "DefiLlama counted 8.16 billion fewer circulating USDT across all chains in the 30 days through Nov. 26.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
-      "published_at": "2026-11-29T08:30:10+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback",
-      "summary": "Shiba Inu exchange activity turns bullish as over 283 billion SHIB has been withdrawn from exchanges over the last 24 hours despite its slow price movement.",
-      "source": "U.Today",
-      "url": "https://u.today/283-billion-shib-in-24-hours-shiba-inu-bulls-make-massive-comeback",
-      "published_at": "2026-11-29T08:00:01+08:00"
-    },
-    {
       "category": "DeFi",
       "title": "Fluid Restores Swaps on All Smart Collateral Pools",
       "summary": "Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions.",
@@ -155,67 +243,11 @@
     },
     {
       "category": "市场",
-      "title": "France Is in Recession: Why the ECB Says It Won't Become the Next Greece",
-      "summary": "France is in recession. The ECB's Boris Vujčić explains why it won't become the next Greece, but lenders still doubt it.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/france-recession-ecb-next-greece/",
-      "published_at": "2026-11-29T06:49:23+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
-      "summary": "CryptoRank's analysis on the matter shows that RWA adoption is now expanding across several categories, even though usage remains highly uneven.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/",
-      "published_at": "2026-11-29T06:45:28+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Zcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
-      "summary": "Zcash saw its price surge by more than 4,200% to a high of $1696 before November's selloff triggered a sharp reversal.",
-      "source": "U.Today",
-      "url": "https://u.today/zcash-4200-price-rally-faces-reality-check-as-november-selloff-erases-major-gains",
-      "published_at": "2026-11-29T06:38:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "New York bans AI toys that form emotional relationships with children",
-      "summary": "The moratorium begins Feb. 22, 2027, and covers toys for children age 12 or younger with an embedded or integrated AI companion.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/new-york-bans-ai-toys-that-form-emotional-relationships-with-children/",
-      "published_at": "2026-11-29T06:30:17+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "World Liberty Says It Lowered WLFI Liquidation Price",
-      "summary": "Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0.02 to about $0.0063.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
-      "published_at": "2026-11-29T04:39:17+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
-      "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-      "published_at": "2026-11-29T04:33:47+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
-      "summary": "Bitcoin faces its steepest USDT liquidity contraction in four years as Ethereum's supply of the stablecoin continues to shrink.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
-      "published_at": "2026-11-29T04:00:13+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "published_at": "2026-11-29T03:06:11+08:00"
+      "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "published_at": "2026-11-29T06:09:15+08:00"
     },
     {
       "category": "项目",
@@ -226,14 +258,6 @@
       "published_at": "2026-11-29T01:01:02+08:00"
     },
     {
-      "category": "行情",
-      "title": "Bitcoin Price Analysis: Why BTC’s Compression Below $60K Could Spark an Extended Consolidation",
-      "summary": "Bitcoin is compressing near $59.5K following its sharp November decline.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-price-analysis-why-btcs-compression-below-60k-could-spark-an-extended-consolidation/",
-      "published_at": "2026-11-29T00:10:55+08:00"
-    },
-    {
       "category": "项目",
       "title": "World Liberty Breaks Silence After WLFI Crash, Denies Role in Binance Futures Closures",
       "summary": "Justin Sun, who is suing the project, also weighed in on the latest incident.",
@@ -242,20 +266,12 @@
       "published_at": "2026-11-28T23:28:39+08:00"
     },
     {
-      "category": "行情",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-11-28T21:55:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton",
-      "summary": "The lending upgrade is on a two-week clock, but XRP has lost more than BTC over the past month and it's still dumping right alongside it.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-deaton/",
-      "published_at": "2026-11-28T21:31:29+08:00"
+      "category": "市场",
+      "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+      "summary": "▶ Bitcoin Magazine Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso Tommaso Mancuso — President & CIO of 3iQ — joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+      "published_at": "2026-11-28T23:00:12+08:00"
     },
     {
       "category": "项目",
@@ -296,22 +312,6 @@
       "source": "The Defiant",
       "url": "https://thedefiant.io/news/blockchains/buterin-backs-glamsterdam-gas-change-but-warns-against-rush",
       "published_at": "2026-11-28T15:33:58+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "BKG品牌升级，全面提升交易与安全体验，同步启动全球合伙人招募计划",
-      "summary": "近日，全球数字资产交易平台 BKG 正式开启品牌发展新阶段。本次品牌升级不仅是品牌形象与市场定位的焕新，更围绕核心交易系统、平台安全、产品交互及整体服务体验进行全面优化。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214164",
-      "published_at": "2026-11-28T13:01:48+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
-      "summary": "Bitcoin Magazine Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack Binance said its withdrawal recovery work is complete and the suspension tied to the Oct.",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
-      "published_at": "2026-11-28T02:00:00+08:00"
     },
     {
       "category": "市场",
