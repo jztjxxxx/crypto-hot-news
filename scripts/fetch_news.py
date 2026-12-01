@@ -381,7 +381,10 @@ def fetch_market(beijing):
         "symbol": c["symbol"].upper(),
         "name": c["name"],
         "price_usd": c["current_price"],
-        "change_24h_pct": round(c["price_change_percentage_24h"], 2),
+        # CoinGecko 可对个别币种返回 null（如新上榜的 FIGR_HELOC）；
+        # 前端已处理 null（不显示涨跌幅），这里不要让 round(None) 炸掉整轮更新。
+        "change_24h_pct": (round(c["price_change_percentage_24h"], 2)
+                           if c.get("price_change_percentage_24h") is not None else None),
         "market_cap_usd": c["market_cap"],
         "rank": c["market_cap_rank"],
     } for c in markets]
