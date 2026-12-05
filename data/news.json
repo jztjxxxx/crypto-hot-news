@@ -1,37 +1,205 @@
 {
-  "updated_at": "2026-12-05T06:56:36+08:00",
+  "updated_at": "2026-12-05T13:34:31+08:00",
   "items": [
     {
       "category": "市场",
-      "title": "Quantinuum Files for Resale of Up to 127 Million Shares",
-      "summary": "Honeywell and the US Commerce Department could sell shares over time under the filing. The quantum computing company would receive none of the proceeds.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
-      "published_at": "2026-12-05T06:56:18+08:00"
+      "title": "以太坊现货 ETF 昨日净流出 6995.39 万美元，持续 15 日净流出",
+      "summary": "PANews 12月5日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 4 日）以太坊现货 ETF 总净流出 6995.39 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a244ac-1629-77d5-811d-3df15425ce56",
+      "published_at": "2026-12-05T13:27:38+08:00"
     },
     {
       "category": "市场",
-      "title": "Kraken Parent Gets Conditional US Trust Charter Nod",
-      "summary": "Kraken Prime plans to offer federally supervised crypto custody alongside its Wyoming option once the proposed trust bank clears the OCC’s remaining requirements.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
-      "published_at": "2026-12-05T06:52:44+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BTCUSDT币安永续合约较24小时高点跌15%，至45830美元",
-      "summary": "PANews 12月5日消息，方程式新闻称，BTCUSDT币安永续合约较24小时高点53921美元跌至45830美元，跌幅15.0%。",
+      "title": "比特币现货 ETF 昨日净流出 5.36 亿美元， 贝莱德 IBIT 净流出 5.28 亿美元居首",
+      "summary": "PANews 12月5日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 4 日）比特币现货 ETF 总净流出 5.36 亿美元。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a24341-0e87-745f-9d1f-b384681edf92",
-      "published_at": "2026-12-05T06:51:00+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a244ab-4692-74ee-9669-3d34d8c5ccab",
+      "published_at": "2026-12-05T13:26:45+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "YZi Labs联合多家团队发布AI和量子时代密码学韧性的声明",
+      "summary": "PANews 12月5日消息，YZi Labs 发文表示，已收到 60 家被投团队反馈的加密技术应用情况和迁移计划，涵盖 DeFi 协议、稳定币和现实世界资产发行方、交易和交易所应用，以及基础设施和安全团队。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a244a9-89df-727b-8f23-6786c2dc260b",
+      "published_at": "2026-12-05T13:24:51+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
+      "summary": "Claude’s prompts and responses stay on-site, but AWS still installs and operates the equipment. The models on offer vary by location.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/aws-brings-anthropic-s-claude-into-customer-data-centers",
+      "published_at": "2026-12-05T13:10:58+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
+      "summary": "An Ohio trial traced one stage 1 diagnosis from an AI flag through a specialist’s review and follow-up imaging. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
+      "published_at": "2026-12-05T12:50:14+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "OpenAI Research Chief Says It Has Not Proved P=BQP",
+      "summary": "Mark Chen said the rumor should not distract from US guidance to move critical systems to quantum-resistant cryptography first.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp",
+      "published_at": "2026-12-05T12:43:31+08:00"
     },
     {
       "category": "行情",
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-      "published_at": "2026-12-05T06:50:41+08:00"
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+      "published_at": "2026-12-05T12:31:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "从天价药操盘手到加密恐慌背后的爆料者，证券欺诈犯Shkreli如何成为焦点人物？",
+      "summary": "随着 OpenAI 科学家明确否认，Shkreli 的爆料只是一则缺乏依据的传闻。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2446c-2d03-77eb-b921-a8f07fefcb0d",
+      "published_at": "2026-12-05T12:17:49+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "美股日报｜AI资本开支叙事再遭质疑，费半暴跌6.4%，BTC受量子冲击影响两日下跌近30%（12月5日）",
+      "summary": "一、头条 OpenAI 四季度营收停滞，AI 资本开支叙事被打折。 《华尔街日报》12-03 晚间报道，OpenAI 三季度末年化营收达到 500 亿美元后，到 11 月底基本持平，较内部目标低两成；",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214273",
+      "published_at": "2026-12-05T12:14:50+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Base拟于2027年第一季度支持抗量子签名，上半年完成全栈升级",
+      "summary": "PANews 12月5日消息，Base 发文表示，将加速全栈向后量子安全过渡，计划于 2027 年第一季度启用后量子签名支持与账户迁移功能，2027 年上半年完成核心协议、证明系统、网络和结算层的全面升级。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2445c-14ac-757c-b8a5-e09cae4a115e",
+      "published_at": "2026-12-05T12:00:15+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump",
+      "summary": "XRP posted its worst November on record, yet tokenized assets on XRP Ledger grew nearly 15% in a month to $3.22 billion .",
+      "source": "U.Today",
+      "url": "https://u.today/xrp-ledgers-32-billion-tokenization-bull-run-continues-despite-25-xrp-slump",
+      "published_at": "2026-12-05T12:00:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Tom Lee：密码破解受影响最大的是传统领域，且数字资产平台升级速度远快于传统系统",
+      "summary": "PANews 12月5日消息，BitMine 董事长 Tom Lee 发文表示，加密市场当前反映的是对“AI 实验室用经典模型破解加密、数学被打破”的所有恐惧的总和。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a24455-3ac7-7039-9c1b-ea0bfc3ab904",
+      "published_at": "2026-12-05T11:52:46+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Falls Below $42,000 Before Rebounding to $45,000",
+      "summary": "Bitcoin touched $41,679 on Coinbase and $41,666 on Bitstamp in the same minute Friday, about 22% below where it traded a day earlier.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000",
+      "published_at": "2026-12-05T11:45:28+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "CZ：比特币会一直存在下去，盈利的关键在于市场低迷时坚持持有",
+      "summary": "PANews 12月5日消息，币安创始人 CZ 发文表示，比特币会一直存在下去。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2444d-1602-764c-999a-74b456d3bf9c",
+      "published_at": "2026-12-05T11:43:52+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff",
+      "summary": "The BVIV index hit 146.56, above its FTX-era high of 111.89, before retreating to about 105 late Friday.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
+      "published_at": "2026-12-05T11:33:46+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Forward Industries董事长Kyle Samani疑出售157,542枚SOL，约价值973万美元",
+      "summary": "PANews 12月5日消息，据 Lookonchain 监测，Forward Industries 董事长兼 Solana 早期投资者 Kyle Samani 似乎出售了 157,542 枚 SOL，价值 973 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a24441-8afa-7245-9992-248e0017708a",
+      "published_at": "2026-12-05T11:31:15+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+      "summary": "The signers are acting as individuals. Their planned proposals cover a signature scheme, Bitcoin Script rules and at least one new output type.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "published_at": "2026-12-05T11:30:42+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "每周编辑精选 Weekly Editor's Picks（1128-1204）",
+      "summary": "信息流太快，深度分析文章容易被热点淹没。「每周编辑精选」栏目将这些有判断价值的内容从海量资讯里捞出来，帮你滤掉噪音，留下洞察，带来启发。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214174",
+      "published_at": "2026-12-05T11:29:03+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+      "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+      "published_at": "2026-12-05T10:30:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "AI密码学恐慌全解析，专家、开发者与市场如何定性？",
+      "summary": "原创 | Odaily星球日报（ @OdailyChina ） ﻿作者 | 速递侠@Odaily星球日报﻿ 过去一周，加密市场连续遭遇两轮与 AI 相关的密码学叙事冲击。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214272",
+      "published_at": "2026-12-05T10:04:39+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+      "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+      "published_at": "2026-12-05T09:50:00+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
+      "summary": "The two wallets still had about 140,088 wrapped ether pledged on Aave and owed a combined 158.2 million USDT after the latest wave.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
+      "published_at": "2026-12-05T09:30:21+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+      "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+      "published_at": "2026-12-05T09:29:51+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies",
+      "summary": "Bitcoin's price crashed to $42K in what's undoubtedly one of the worst trading sessions in history.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/bitcoin-crashes-to-42000-as-crypto-market-sell-off-intensifies/",
+      "published_at": "2026-12-05T09:05:52+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
+      "summary": "A December scan found hybrid key exchange on 52 of 97 retail banking login hosts, a connection upgrade that serves a different purpose from Bitcoin’s spending signatures.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
+      "published_at": "2026-12-05T07:40:30+08:00"
     },
     {
       "category": "项目",
@@ -50,108 +218,12 @@
       "published_at": "2026-12-05T06:50:19+08:00"
     },
     {
-      "category": "行情",
-      "title": "BTC跌破45000美元，日内下跌 12.17%",
-      "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破45000美元，现报44920.40美元/枚，日内下跌 12.17%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2433f-322f-70e7-91ac-c58ab0b1b6c5",
-      "published_at": "2026-12-05T06:49:04+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Cointelegraph：富达向美SEC提交NEAR基金S-1申请",
-      "summary": "PANews 12月5日消息，据Cointelegraph报道，Fidelity已向美国SEC提交S-1文件，申请设立其拟推出的NEAR Fund。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2433e-4ce1-740f-81fc-32a0343e61bc",
-      "published_at": "2026-12-05T06:47:45+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "ETH跌破1400美元，日内下跌 10.09%",
-      "summary": "PANews 12月5日消息，欧易OKX行情显示，ETH刚刚跌破1400美元，现报1399.99美元/枚，日内下跌 10.09%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2433d-8848-7605-ac85-223457d19dd6",
-      "published_at": "2026-12-05T06:47:15+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BTC跌破46000美元，日内下跌 10.12%",
-      "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破46000美元，现报45971.40美元/枚，日内下跌 10.12%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2433d-77b9-7344-ac50-c42463d246a2",
-      "published_at": "2026-12-05T06:47:11+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-      "published_at": "2026-12-05T06:46:06+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
-      "summary": "The memecoin launchpad plans to raise the surcharge on its launch bonding curve every few days to deter sniping and bundling. Each coin’s designated creator wallet is exempt.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live",
-      "published_at": "2026-12-05T06:45:54+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "NYT: US Officials Suspect China-Linked Hackers in CIA, FBI Breaches",
-      "summary": "Officials cited by The New York Times say the attackers used an advanced AI tool. The report also names the Agriculture Department.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/nyt-us-officials-suspect-china-linked-hackers-in-cia-fbi-breaches",
-      "published_at": "2026-12-05T06:42:21+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BTC跌破47000美元，日内下跌 8.15%",
-      "summary": "PANews 12月5日消息，欧易OKX行情显示，BTC刚刚跌破47000美元，现报46979.40美元/枚，日内下跌 8.15%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a24337-5586-73b0-9aca-36ccbbab7712",
-      "published_at": "2026-12-05T06:40:29+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "数据：225万枚SOL从未知钱包转入新未知钱包，价值约1.37亿美元",
-      "summary": "PANews 12月5日消息，据Whale Alert监测，2,250,392枚SOL（约1.37亿美元）从未知钱包转入一个未知的新钱包。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a24337-1a1e-7476-8b47-001e86cb4fb8",
-      "published_at": "2026-12-05T06:40:10+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Metaplanet May Sell 15% of Its Bitcoin Stash as Treasury Strategy Shifts",
-      "summary": "The Japanese firm has scrapped the 100,000 BTC target.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/metaplanet-may-sell-15-of-its-bitcoin-stash-as-treasury-strategy-shifts/",
-      "published_at": "2026-12-05T06:38:17+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "数据：13.2万枚ETH从两个未知钱包间转移，价值约1.98亿美元",
-      "summary": "PANews 12月5日消息，据Whale Alert监测，132,092枚ETH（约合1.98亿美元）从一个未知钱包转移至另一个未知钱包。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a24334-5d2e-77de-89f5-ae5df0a3a897",
-      "published_at": "2026-12-05T06:37:10+08:00"
-    },
-    {
       "category": "项目",
       "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
       "summary": "November’s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds.",
       "source": "The Defiant",
       "url": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
       "published_at": "2026-12-05T06:31:24+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-12-05T06:28:34+08:00"
     },
     {
       "category": "政策",
@@ -162,28 +234,12 @@
       "published_at": "2026-12-05T06:14:54+08:00"
     },
     {
-      "category": "市场",
-      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-      "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-      "published_at": "2026-12-05T06:13:31+08:00"
-    },
-    {
       "category": "项目",
       "title": "Zoomex Launches 100 USDT XAU/USDT Voucher For Stock Token Traders",
       "summary": "Zoomex has launched a new promotion: traders who complete 50 USDT in Stock Token trading volume will receive a 100 USDT XAUUSDT Position Voucher. The campaign runs from December 3, 2026 to December 20, 2026, 8:00 (UTC).",
       "source": "BeInCrypto",
       "url": "https://beincrypto.com/zoomex-stock-token-trading-100-usdt-gold-voucher/",
       "published_at": "2026-12-05T06:11:52+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin Falls Below $48,000 to Lowest Since February 2024",
-      "summary": "Bitcoin’s market value was below $1 trillion, and its Coinbase low was about 62% below its 2025 peak.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024",
-      "published_at": "2026-12-05T06:09:07+08:00"
     },
     {
       "category": "项目",
@@ -202,60 +258,20 @@
       "published_at": "2026-12-05T06:06:02+08:00"
     },
     {
+      "category": "项目",
+      "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+      "summary": "▶ Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+      "published_at": "2026-12-05T06:00:06+08:00"
+    },
+    {
       "category": "政策",
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
       "published_at": "2026-12-05T05:48:33+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
-      "published_at": "2026-12-05T04:39:45+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
-      "summary": "His Dec. 4 post also puts owners’ spending access at the center of a quantum transition and leaves open what Bitcoin would accept as proof.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
-      "published_at": "2026-12-05T04:30:40+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "富达提交Hyperliquid基金文件，追踪HYPE代币并含质押收益",
-      "summary": "PANews 12月5日消息，据Solid Intel援引路透社报道，富达（Fidelity）已提交一只Hyperliquid基金的文件，该基金追踪HYPE代币并包含质押收益。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a242b8-f7c5-746b-bbbd-ac6cfe1d8d6a",
-      "published_at": "2026-12-05T04:22:22+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "summary": "While account security appears relatively straightforward, the cost of privacy-preserving cryptography is a more difficult problem to solve.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/vitalik-buterin-says-ethereums-quantum-safe-upgrade-is-now-relatively-simple/",
-      "published_at": "2026-12-05T03:44:21+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
-      "summary": "Musk said AI advances posed no immediate risk to bank accounts or cryptocurrency as Cloudflare and Bitcoin contributors accelerated upgrade plans.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
-      "published_at": "2026-12-05T03:20:15+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
-      "summary": "Under the Dec. 3 proposal, a registered intermediary would handle customer checks and orders, with collateral held by the clearinghouse or its custodian.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
-      "published_at": "2026-12-05T02:00:01+08:00"
     },
     {
       "category": "政策",
@@ -291,27 +307,11 @@
     },
     {
       "category": "政策",
-      "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
-      "summary": "Bitcoin Magazine Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs President Donald Trump signed a permitting law that requires bitcoin miners and data centers to pay the full cost of the grid power and",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
-      "published_at": "2026-12-04T23:35:00+08:00"
-    },
-    {
-      "category": "政策",
       "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
       "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
       "published_at": "2026-12-04T21:49:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "12月派息潮将至，手把手教你在trade.xyz上套利",
-      "summary": "本文来自： 0xArchive 编译｜Odaily 星球日报（ @OdailyChina ）；",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214266",
-      "published_at": "2026-12-04T19:38:51+08:00"
     },
     {
       "category": "市场",
