@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:35:57+08:00",
+  "updated_at": "2026-12-13T19:07:13+08:00",
   "items": [
     {
       "category": "项目",
@@ -10,20 +10,212 @@
       "published_at": "2026-12-16T23:00:00+08:00"
     },
     {
-      "category": "市场",
-      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-      "summary": "Two sessions of withdrawals cut the group’s weekly inflows, and BlackRock’s Friday outflow erased the other funds’ midweek gain.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-      "published_at": "2026-12-13T07:10:21+08:00"
+      "category": "项目",
+      "title": "比特币挖矿难度下调7.18%至134.68 T",
+      "summary": "PANews 12月13日消息，据 mempool.space 数据，比特币网络在区块高度 979,776 完成新一轮挖矿难度调整，难度下调 7.18%，由 145.09 T 降至 134.68 T。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26f09-7887-71d9-92f7-5b1551c46e46",
+      "published_at": "2026-12-13T18:53:41+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "$1 XRP Comeback Is Troublesome With This Trading Volume",
+      "summary": "XRP's recovery is facing another hurdle as XRP Ledger activity and trading volume continue to decline, raising concerns that the latest price bounce may lack the fundamental support needed for a sustained reversal.",
+      "source": "U.Today",
+      "url": "https://u.today/1-xrp-comeback-is-troublesome-with-this-trading-volume",
+      "published_at": "2026-12-13T18:50:00+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Ledger：受损用户可联系官方核查，将继续评估损失情况",
+      "summary": "PANews 12月13日消息，加密硬件钱包制造商 Ledger 发文表示，部分用户反映，近期的安全事件导致资金和数字资产遭受损失。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26eed-f0f9-7726-a4d2-7899d5c12b9c",
+      "published_at": "2026-12-13T18:23:37+08:00"
     },
     {
       "category": "市场",
-      "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
-      "summary": "The letter lands a week after the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting some cryptography in use, while judging that they pose no immediate and widespread",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/",
-      "published_at": "2026-12-13T06:42:35+08:00"
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+      "published_at": "2026-12-13T18:11:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "交易员AguilaTrades的BTC多单已加仓至2000枚，浮盈230万美元",
+      "summary": "PANews 12月13日消息，据链上分析师余烬监测，交易员 AguilaTrades 通过浮盈滚仓，把 BTC 多单加到了 2,000 枚 (约 9648 万美元)，现在浮盈 230 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26ed8-875f-75c4-99c8-c4a9ef007272",
+      "published_at": "2026-12-13T18:00:13+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Shiba Inu (SHIB) Crosses 1 Billion Tokens Mark in Last 24 Hours",
+      "summary": "Shiba Inu recorded an increase in average exchange inflows over the past 24 hours, but outflows still exceeded deposits, leaving SHIB with a negative netflow.",
+      "source": "U.Today",
+      "url": "https://u.today/shiba-inu-shib-crosses-1-billion-tokens-mark-in-last-24-hours",
+      "published_at": "2026-12-13T18:00:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "分析师：CEX平台的月均BTC充值地址数回升至14.12万个，更多投资者开始使用中心化交易所",
+      "summary": "PANews 12月13日消息，分析师 Darkfost 发文称，AI 和量子计算的进步引发了人们的担忧，而这种担忧促使更多的投资者开始使用中心化交易所。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26ed6-87f2-70c4-99cb-de6aa4ad7c05",
+      "published_at": "2026-12-13T17:58:02+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe?",
+      "summary": "Shibariumscan and Shib.io go down, but SHIB developer shares reassuring update.",
+      "source": "U.Today",
+      "url": "https://u.today/shiba-inu-developer-addresses-shibarium-website-outage-is-network-safe",
+      "published_at": "2026-12-13T17:55:35+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Binance Founder CZ Sets Christmas Deadline for BNB Chain Quantum Testnet",
+      "summary": "BNB Chain releases an open-source post-quantum wallet demo as Binance founder Changpeng Zhao promises a \"working Xmas\" ahead of the testnet.",
+      "source": "U.Today",
+      "url": "https://u.today/binance-founder-cz-sets-christmas-deadline-for-bnb-chain-quantum-testnet",
+      "published_at": "2026-12-13T17:47:45+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests",
+      "summary": "Shanghai barely moved as the S&P 500 fell 7.8%, shrinking China's record stock gap with America without a rally. The post Are Chinese Stocks a Bargain or a Value Trap?",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/china-record-stock-gap-standing-still/",
+      "published_at": "2026-12-13T17:38:35+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "分析师：ETH大跌引发恐慌抛售，币安ETH流入量创两年新高",
+      "summary": "PANews 12月13日消息，分析师 Darkfost 发文称，ETH 投资者出现“投降式”抛售，推动流入币安的 ETH 数量创两年新高。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26eb9-163f-7043-9453-f160530c7241",
+      "published_at": "2026-12-13T17:25:53+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Gate回应BTW持币集中度及价格走势争议：正核查交易行为，并上线风险提示",
+      "summary": "PANews 12月13日消息，Gate 发文表示，已关注到社区对 $BTW 持币集中度及近期价格走势的质疑。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26ea9-7859-751a-a463-439de51b4065",
+      "published_at": "2026-12-13T17:08:49+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "PA日报 | Tether已累计冻结超70亿美元涉非法活动USDT；币安本轮钱包整理资金已完成，正并行推进抗量子化工程",
+      "summary": "Alliance DAO 联创：5 年来首次持有 ETH，止盈目标 8888 美元；",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26ea3-8cc9-7095-83ac-d149ef8b8e52",
+      "published_at": "2026-12-13T17:04:42+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Kraken暂停Conflux网络CFX及USDT0充提",
+      "summary": "PANews 12月13日消息，据Kraken状态页，因Conflux网络出块异常、当前未能按预期出块，Kraken已暂时暂停Conflux网络的充值和提现。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a26e96-7bce-7486-a84e-cccd2c3cad19",
+      "published_at": "2026-12-13T16:48:05+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+      "summary": "In November 2026, Luxor's ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+      "published_at": "2026-12-13T16:30:56+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "下周必关注｜Zcash等多条公链启动抗量子升级；美光公布新一季财报（12.14-12.20）",
+      "summary": "下周重点预告 12 月 14 日 Kalshi、Polymarket 等平台高管将于 12 月 14 日在纽约市议会就预测市场营销宣誓作证 ；",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214408",
+      "published_at": "2026-12-13T16:20:47+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Kaspa Ledger Exploited, Funds Stolen: Kaspa Blames Ledger Signing Software",
+      "summary": "Kaspa has warned Ledger users about a potential signing-software vulnerability after funds moved from one of its largest addresses, while stressing that the Kaspa protocol itself remains unaffected.",
+      "source": "U.Today",
+      "url": "https://u.today/kaspa-ledger-exploited-funds-stolen-kaspa-blames-ledger-signing-software",
+      "published_at": "2026-12-13T16:07:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
+      "summary": "Bank of America says 4 of its 10 bear market warning signs are now flashing red. The S&P 500 has already slid more than 10% from its October record.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/",
+      "published_at": "2026-12-13T16:00:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "ZachXBT Calls This Altcoin a “Pump and Dump.” It Rose 20% Anyway",
+      "summary": "BTW rose nearly 15% after ZachXBT accused Bitway's founder of controlling 99% of supply in a $45 billion pump-and-dump.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/",
+      "published_at": "2026-12-13T15:56:16+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Scaramucci Makes Case for $20 Trillion Bitcoin",
+      "summary": "SkyBridge Capital founder Anthony Scaramucci believes that modest institutional allocations could propel Bitcoin's market capitalization to $20 trillion.",
+      "source": "U.Today",
+      "url": "https://u.today/scaramucci-makes-case-for-20-trillion-bitcoin",
+      "published_at": "2026-12-13T15:56:01+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+      "published_at": "2026-12-13T15:07:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Ledger漏洞导致铭文失窃，比特币生态玩家速迁资产！",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者｜Golem（ @web 3_golem ）﻿ 所有比特币生态老玩家注意，请立刻转移所有老钱包内的铭文和符文资产到新的地址！",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214406",
+      "published_at": "2026-12-13T14:59:56+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
+      "summary": "Bamboo crypto app froze $18.5M in customer investments. Its 10,579 users held no title and now rank as unsecured creditors.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bamboo-crypto-app-freezes-customer-investments/",
+      "published_at": "2026-12-13T14:27:22+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
+      "summary": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+      "published_at": "2026-12-13T12:43:53+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "一周代币解锁：PIEVERSE解锁超流通量13%代币",
+      "summary": "YZY 项目推特： https://x.com/kanyewest 项目官网： http://money.yeezy.com/ 本次解锁数量：2920万枚 本次解锁金额：约841万美元 Kanye所发型代币。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214405",
+      "published_at": "2026-12-13T10:24:42+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Re Announces Higher reUSD Spread and Possible Exit Queue",
+      "summary": "Re is seeking surplus capital for redemptions and says it will open a queue on Dec. 14 only if available onchain liquidity runs out.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue",
+      "published_at": "2026-12-13T08:11:22+08:00"
     },
     {
       "category": "政策",
@@ -50,28 +242,12 @@
       "published_at": "2026-12-13T05:12:07+08:00"
     },
     {
-      "category": "市场",
-      "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-      "summary": "Ledger says users who signed many transactions from one address in an affected app should update first, then move those funds to a new account.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-      "published_at": "2026-12-13T05:10:11+08:00"
-    },
-    {
       "category": "行情",
       "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
       "summary": "The retarget slightly more than erased the Nov. 27 increase.",
       "source": "The Defiant",
       "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
       "published_at": "2026-12-13T04:49:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "212 Billion SHIB in 24 Hours: Shiba Inu Netflow Slumps 446%",
-      "summary": "Shiba Inu netflow slumps massively, bringing it to over 200 billion SHIB in 24 hours as it continues to show mixed price action.",
-      "source": "U.Today",
-      "url": "https://u.today/212-billion-shib-in-24-hours-shiba-inu-netflow-slumps-446",
-      "published_at": "2026-12-13T04:13:00+08:00"
     },
     {
       "category": "项目",
@@ -82,54 +258,6 @@
       "published_at": "2026-12-13T04:10:50+08:00"
     },
     {
-      "category": "市场",
-      "title": "House Intel Republican Says Jensen Huang Should Not Be Nvidia CEO After Classified Hearing",
-      "summary": "A day before the hearing, Nvidia's 10-Q warned of possibly material fines over Taiwan deliveries of controlled products to one customer.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/house-intel-republican-says-jensen-huang-should-not-be-nvidia-ceo-after-classified-hearing/",
-      "published_at": "2026-12-13T04:06:53+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
-      "summary": "Bitcoin miners are earning less for their work than at any point in history. Meanwhile, Bitcoin remains under heavy pressure near $46,550 amid a prolonged sell-off.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
-      "published_at": "2026-12-13T04:00:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "published_at": "2026-12-13T03:01:02+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Babylon比特币质押余额17天骤降92%，Kraken退出服务",
-      "summary": "PANews 12月13日消息，据CoinDesk报道，比特币质押协议Babylon的比特币质押存款在17天内骤降92%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26b9e-0cf2-7780-8146-e7b657aebe42",
-      "published_at": "2026-12-13T02:57:23+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Utah could let AI send prescription renewals in a doctor’s name before individual review",
-      "summary": "A medical-board workgroup wants AI to prove it can meet the clinical standard of care, while Utah still requires prior approval for Doctronic renewals.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/",
-      "published_at": "2026-12-13T02:50:35+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
-      "summary": "OpenAI credits the manuscripts to an unnamed internal model. It released code for checking selected claims but said it did not run the proof checkers while preparing the update.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim",
-      "published_at": "2026-12-13T02:16:31+08:00"
-    },
-    {
       "category": "DeFi",
       "title": "Rates Exchange Opens Aave Borrow-Rate Swaps on Base",
       "summary": "Borrowers can offset variable interest payments with a separate contract while keeping their loans and collateral on Aave.",
@@ -138,108 +266,12 @@
       "published_at": "2026-12-13T02:11:11+08:00"
     },
     {
-      "category": "行情",
-      "title": "Bitcoin Quantum Debate Splits Over Urgency, Signatures, and Old BTC",
-      "summary": "One proposal called Hourglass would neither freeze early coins nor let them all move at once. It allows just one per block.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-quantum-debate-splits-over-urgency-signatures-and-old-btc/",
-      "published_at": "2026-12-13T02:01:55+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Predict.fun Plans About 175,000 USDT Payout After Outage",
-      "summary": "After an outage affected 35 crypto up/down rounds, the prediction platform said it would compensate traders for net losses across all affected rounds, not round by round.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/predict-fun-plans-about-175-000-usdt-payout-after-outage",
-      "published_at": "2026-12-13T01:40:23+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
-      "summary": "Why are two popular analysts staying away from alts even as a popular signal has flashed?",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
-      "published_at": "2026-12-13T01:29:47+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Jesse Pollak称花旗已在Base推出稳定币存款",
-      "summary": "PANews 12月13日消息，据Solid Intel报道，Coinbase旗下Base负责人Jesse Pollak表示，花旗（Citi）已在Base上线稳定币存款服务。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26b42-987e-7049-8abf-dcfd2f754409",
-      "published_at": "2026-12-13T01:17:30+08:00"
-    },
-    {
       "category": "项目",
       "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
       "summary": "CZ cheered an AI agent that moved $37.6 million in Kaspa after a Ledger flaw. Owners must verify with an anonymous project.",
       "source": "BeInCrypto",
       "url": "https://beincrypto.com/cz-ai-agent-kaspa-ledger-flaw/",
       "published_at": "2026-12-13T01:06:25+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "WBTC Starts Moving Bitcoin Reserves to Cut Quantum Risk",
-      "summary": "Two onchain transfers totaling about 3,132 BTC went to addresses WBTC lists as reserves. The project says backing remains 1:1.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk",
-      "published_at": "2026-12-13T00:26:01+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "数据：2026年Q4比特币多头清算额突破100亿美元，创历史第二高",
-      "summary": "PANews 12月13日消息，据Watcher.Guru监测，2026年第四季度比特币多头清算额已超过100亿美元，为历史上第二高的单季清算总额。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26b06-a15e-7647-9045-05bca549e88e",
-      "published_at": "2026-12-13T00:11:59+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "20,000 BTC Shift Explained: Binance Cofounder Reveals Wallet Reorganization",
-      "summary": "Binance co-founder explains recent move of 20,000 BTC worth $951,917,102.",
-      "source": "U.Today",
-      "url": "https://u.today/20000-btc-shift-explained-binance-cofounder-reveals-wallet-reorganization",
-      "published_at": "2026-12-13T00:00:30+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Base创始人：Base网络应支持多种后量子签名方案，但不需要多达十种",
-      "summary": "PANews 12月12日消息，据CryptoBriefing报道，Coinbase旗下以太坊Layer 2网络Base创始人Jesse Pollak在接受Laura Shin采访时表示，Base应支持多种后量子签名方案，但不需要多达十种，以便在某种方案出现安全问题时提供替代选择，同时避免过多方案增加钱包、开发者和用户的使用复杂度，造成生态碎片化。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26af8-69f8-74d3-b78f-9c7cf376baf0",
-      "published_at": "2026-12-12T23:56:34+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55",
-      "summary": "EGRAG CRYPTO warned that if BTC closes below $40,000, XRP could follow suit with another massive leg down. His long-term target, though, remains in the double digits.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/xrp-is-stuck-in-consolidation-but-one-analyst-sees-a-wick-to-0-55/",
-      "published_at": "2026-12-12T23:48:13+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "为华裔厨师梁杰财家属筹款的活动已筹得超1200万美元",
-      "summary": "PANews 12月12日消息，据《华盛顿邮报》报道，为在纽约布鲁克林地铁袭击事件中身亡的华裔厨师梁杰财发起的GoFundMe募款活动，已收到超过15.6万笔捐款，累计金额超过1200万美元，成为该平台2026年募款金额最高的项目，也是平台历史上金额排名前十的募款项目之一。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26ae6-a8a4-7484-afd9-399ba346c010",
-      "published_at": "2026-12-12T23:37:11+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Stellar (XLM) Beats XRP Ledger in Tokenized Funds Growth by Over 8X",
-      "summary": "XRP rival Stellar has dominated the tokenization market in the last day after it added over $100 million in fresh capital, boosting growth in its tokenized funds market capitalization.",
-      "source": "U.Today",
-      "url": "https://u.today/stellar-xlm-beats-xrp-ledger-in-tokenized-funds-growth-by-over-8x",
-      "published_at": "2026-12-12T23:34:57+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "一早期比特币用户因地址格式错误丢失23.2枚BTC，约合110万美元",
-      "summary": "PANews 12月12日消息，据CryptoBriefing报道，一名自2015年起持有比特币的用户在转账时误用了错误格式的Taproot地址，导致转出的23.2枚BTC（当时价值约110万美元）进入任何人都可以领取的状态。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26ad2-d629-735a-a200-b75c0a907634",
-      "published_at": "2026-12-12T23:15:32+08:00"
     },
     {
       "category": "市场",
@@ -259,59 +291,27 @@
     },
     {
       "category": "政策",
-      "title": "美国商务部就量子技术与半导体出口许可规则征求意见",
-      "summary": "PANews 12月12日消息，据中国基金报报道，美国商务部工业安全局近日就量子技术及半导体相关出口许可规则公开征求公众意见。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26abb-da7d-73fc-858a-bacba11f2052",
-      "published_at": "2026-12-12T22:50:25+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
-      "summary": "Eclair operators can upgrade with channels open, while apps and services that embed affected LDK code need to ship the patched library.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
-      "published_at": "2026-12-12T22:30:29+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "抗量子升级能护住你的资产，但未必护得住交易历史",
-      "summary": "A1 Research 梳理11月30日至12月9日格密码论文、NSA提速迁移与BN254警告，指出隐私失效具追溯性，并对 Zcash、Monero、Railgun 等20种方案评级。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a26a05-2a82-729d-9d27-7674514e30fb",
-      "published_at": "2026-12-12T22:30:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-12-12T21:19:00+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Pi Network Launches Major AI Feature: Here’s How Pioneers Could Earn PI",
-      "summary": "Here's what changed for Pioneers and how they can benefit.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/pi-network-launches-major-ai-feature-heres-how-pioneers-could-earn-pi/",
-      "published_at": "2026-12-12T20:58:30+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
-      "summary": "The Microsoft co-founder didn't really offer any evidence, and no AI lab, agency, or exchange has supported his view so far.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
-      "published_at": "2026-12-12T17:21:13+08:00"
-    },
-    {
-      "category": "政策",
       "title": "全球半导体设备市场预计达2790亿美元：AMAT、LRCX与KLAC面临哪些机遇？",
       "summary": "概述 全球半导体制造设备销售额预计将在 2028 年达到创纪录的 2,790 亿美元，较 2025 年的 1,347 亿美元增长 107.1%。",
       "source": "Odaily",
       "url": "https://www.odaily.news/zh-CN/post/5214403",
       "published_at": "2026-12-12T16:25:00+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "MetaMask to End Validator and Pooled Staking Jan. 31",
+      "summary": "MetaMask urges users to start unstaking early. Lido and Rocket Pool positions can stay open, but users will have to manage them on the providers’ sites.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+      "published_at": "2026-12-12T14:44:22+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "CFTC预测市场新规：营销收紧，合约放行",
+      "summary": "原创 | Odaily 星球日报（@OdailyChina） 作者｜jk﻿ 在美国，预测市场上线的“事件合约”被当作衍生品，由商品期货交易委员会（CFTC）监管。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214401",
+      "published_at": "2026-12-12T11:10:23+08:00"
     },
     {
       "category": "政策",
