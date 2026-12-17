@@ -1,245 +1,213 @@
 {
-  "updated_at": "2026-12-17T12:11:38+08:00",
+  "updated_at": "2026-12-17T22:47:47+08:00",
   "items": [
     {
-      "category": "项目",
-      "title": "Zcash主网激活NU8升级，新增Bonsai抗量子透明地址",
-      "summary": "PANews 12月17日消息，Zcash官方发文称，NU8升级已在主网成功激活。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2822b-f57e-70a0-8675-0ad5d1b3c683",
-      "published_at": "2026-12-17T12:04:08+08:00"
+      "category": "市场",
+      "title": "MoonPay Restores Crypto Buying, but Not Direct Card Payments",
+      "summary": "Saved cards won’t appear at checkout, but customers can still pay by card through Apple Pay and Google Pay where supported, MoonPay said.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/cefi/moonpay-restores-crypto-buying-but-not-direct-card-payments",
+      "published_at": "2026-12-17T22:42:26+08:00"
     },
     {
-      "category": "DeFi",
-      "title": "一巨鲸将4,235.19枚ETH转移至新钱包，并质押4,235.05枚ETH",
-      "summary": "PANews 12月17日消息，据Onchain Lens监测，沉寂一年后，一名巨鲸将4,235.19枚ETH转移至新钱包，并通过以太坊信标链存款合约质押4,235.05枚ETH。",
+      "category": "项目",
+      "title": "Rocket Lab Closes Deal for Iridium’s Satellite Network",
+      "summary": "The deal gives Rocket Lab an operating network of 66 satellites. Nasdaq halted Iridium shares after their last trading session on Dec.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/infrastructure/rocket-lab-closes-deal-for-iridium-s-satellite-network",
+      "published_at": "2026-12-17T22:37:21+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Cipher Mining（CIFR）股票盘中涨幅达15.03%，现报7.55美元",
+      "summary": "PANews 12月17日消息，据币安行情，Cipher Mining（CIFR）股票盘中涨幅达15.03%，现报7.55美元。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28229-5733-7520-93a2-8bc2aa119d51",
-      "published_at": "2026-12-17T12:01:17+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2846f-454e-72b1-9d9b-3431e72ae2c9",
+      "published_at": "2026-12-17T22:36:52+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Avalanche推出后量子签名方案Quill，目前已在L1测试网上线",
+      "summary": "PANews 12月17日消息，据 The Block 报道，Avalanche 开发团队 Ava Labs 推出后量子签名方案 Quill，目前已在 Avalanche L1 测试网上线。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2846d-7eb6-7750-a88a-00c0650dd9d3",
+      "published_at": "2026-12-17T22:34:58+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "CleanSpark（CLSK）股票盘中涨幅达15.10%，现报5.12美元",
+      "summary": "PANews 12月17日消息，据币安行情，CleanSpark（CLSK）股票盘中涨幅达15.10%，现报5.12美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2846c-a276-73f5-850f-cec4702c07a2",
+      "published_at": "2026-12-17T22:34:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Micron Plans $25 Billion US Plant to Package AI Memory",
+      "summary": "Micron aims to start a pilot line at Wolfspeed’s Marcy facility by 2028, ahead of a separate plant for high-volume production.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/technology/micron-plans-25-billion-us-plant-to-package-ai-memory",
+      "published_at": "2026-12-17T22:33:16+08:00"
     },
     {
       "category": "政策",
-      "title": "最高法：北京某局原副局长郝某变卖受贿所得比特币等套现700余万元被判11年",
-      "summary": "PANews 12月17日消息，最高人民法院12月17日发布一批依法惩处洗钱犯罪典型案例，涵盖职务犯罪洗钱、利用虚拟货币洗钱等高发领域和新类型犯罪。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28227-3f76-71ec-998b-e00c3c910a53",
-      "published_at": "2026-12-17T11:58:59+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do?",
-      "summary": "Zcash NU8 quantum upgrade is live. See what ZEC holders must move, what changes for Sapling, and what stays exposed.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/zcash-nu8-quantum-upgrade-live/",
-      "published_at": "2026-12-17T11:55:00+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "《机器人产品标识码》国家标准正式发布，将于2027年2月1日起实施",
-      "summary": "PANews 12月17日消息，据人民财讯报道，近日，市场监管总局(国家标准委)批准发布《机器人（885517）产品标识码》(GB/T48541—2026)国家标准，于2027年2月1日起实施。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28210-a80e-75ab-8bb7-ed3dbad60a3c",
-      "published_at": "2026-12-17T11:34:19+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "a16z 2027趋势展望：AI雇用AI，机器也将拥有自己的劳动力市场",
-      "summary": "原文作者：a16z Frontier 原文编译：深潮 TechFlow 深潮导读： 近日，a16z Frontier 团队发布 2027 年度前沿趋势展望，汇集了来自加密、AI、安全与生物计算等领域的 25 项一线判断。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214471",
-      "published_at": "2026-12-17T11:30:58+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "某地址凌晨做空BTC 46分钟亏损44.6万美元后转向做多，现持2775万美元BTC多单",
-      "summary": "PANews 12月17日消息，据链上分析师Ai姨监测，地址0xe61…3a519在凌晨反弹中做空，46分钟内亏损44.6万美元后立即止损并转向做多，目前持有617.76枚BTC的20倍多单（2775万美元），开仓价43497美元，浮盈82万美元，期间部分止盈获利13万美元，已成为Hyperliquid BTC TOP4多头。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28209-db3e-763d-8e39-5ab6a8f95eda",
-      "published_at": "2026-12-17T11:26:53+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型",
-      "summary": "PANews 12月17日消息，腾讯混元宣布推出支持Agentic创作的专业图像生成模型——Hy Image 3.5（混元图像3.5），这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28203-b9ec-7368-a7f2-02fa12cef861",
-      "published_at": "2026-12-17T11:20:12+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "美国 HYPE 现货 ETF 单日总净流入 284.76 万美元",
-      "summary": "PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）HYPE 现货 ETF 单日总净流入 284.76 万美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28201-7c02-76b7-b86c-432a77cc5c74",
-      "published_at": "2026-12-17T11:17:45+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Bithumb将在韩元市场上线GEN代币",
-      "summary": "PANews 12月17日消息，据官方公告，韩国加密交易所Bithumb将在韩元市场上线GEN代币，具体交易开放时间以官方公告为准。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28200-21a3-73b5-94af-49e4a8998868",
-      "published_at": "2026-12-17T11:15:58+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "ETH突破1400美元，日内涨幅 6.48%",
-      "summary": "PANews 12月17日消息，欧易OKX行情显示，ETH刚刚突破1400美元，现报1400.50美元/枚，日内涨幅 6.48%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a281fd-87cb-73ed-bda6-24654d76c0e4",
-      "published_at": "2026-12-17T11:13:25+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
-      "summary": "Benjamin Cowen likes that Bitcoin has no CEO. The quantum debate shows people still have to make the hard calls.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/",
-      "published_at": "2026-12-17T11:03:08+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "20条公链的抗量子竞赛，谁跑在最前面？",
-      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者 | Asher（ @Asher_ 0210 ）﻿ 12 月的加密市场，“抗量子”无疑是热议的焦点。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214467",
-      "published_at": "2026-12-17T10:56:21+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "模型、应用接连炸场，但OpenAI却融不到钱了",
-      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者｜Azuma（ @azuma_eth ） 过去一周，OpenAI 在产品侧几乎火力全开。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214470",
-      "published_at": "2026-12-17T10:47:30+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "美股日报｜芯片股反弹带动纳指涨1.48%，苹果美光签85亿美元协议，美光涨7.88%，费半涨5.99%，美元指数106.59创2025年来新高（12月17日）",
-      "summary": "一、头条 苹果与美光签 85 亿美元本土存储芯片协议，芯片股领涨大盘。 美光（MU）涨 7.88% 至 801.79 美元，费城半导体指数涨 5.99%，纳指涨 1.48%——半导体是本轮美股调整的震中，芯片股止跌直接决定指数反弹能否延续。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214469",
-      "published_at": "2026-12-17T10:30:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Société Générale Uses EURCV in Treasury, Report Says",
-      "summary": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.",
+      "title": "DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre",
+      "summary": "The rules take effect Jan. 1.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
-      "published_at": "2026-12-17T10:23:23+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
-      "summary": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-      "published_at": "2026-12-17T10:19:39+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
-      "summary": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-      "published_at": "2026-12-17T10:12:58+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-      "summary": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going?",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/",
-      "published_at": "2026-12-17T10:11:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Artificial Analysis Ranks AI Models on What They Refuse",
-      "summary": "Claude Fable 5.2 led the launch rankings, but GPT-6.1 Terra had the highest compliance rate on harmless requests in Artificial Analysis’s follow-up.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/artificial-analysis-ranks-ai-models-on-what-they-refuse",
-      "published_at": "2026-12-17T09:54:15+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "New AI Research Challenges Bitcoin Encryption, but Experts See No Threat",
-      "summary": "Bitcoin encryption faces renewed scrutiny after a Chinese researcher published an AI-assisted mathematical paper proposing a faster way to solve a fundamental cryptographic problem.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/ai-research-bitcoin-encryption-breakthrough/",
-      "published_at": "2026-12-17T09:50:27+08:00"
+      "url": "https://thedefiant.io/converge/regulation/dfsa-sets-stablecoin-reserve-test-for-dubai-financial-centre",
+      "published_at": "2026-12-17T22:32:29+08:00"
     },
     {
       "category": "行情",
-      "title": "24H热门币种与要闻｜Strategy承认过度发行STRC；Anthropic涨超4%再创新高（12月17日）",
-      "summary": "CEX 热门币种 CEX 成交额 Top 10 及 24 小时涨跌幅： BTC：-0.19% ETH：-1.35% SOL：-1.09% ZEC：+5.51% XRP：-0.52% NEAR：-3.47% HYPE：+5.44% BNB：+0.20% TRX：+0.18% PEPE：+5.47% 24 小时涨幅榜单（数据来源为 OKX）： BASED：+24.77% CFX：+12.68% GRVT：+9.89% LIT：+9.17% HYPE：+5.86% PEPE：+5.67% ZEC：+5.56% ENA：+5.23% GRAM：+4.69% TAO：+4.53% 24 小时币股涨幅榜单（数据来源为 msx.com ）： SEGG：+31.74% SNXX：+25.54% WDCX：+24.55% STXX：+24.13% AEHG：+24.05% AXTX：+22.03% CRDU：+21.85% SOXL：+21.63% JBL：+21.59% SMCX：+19.16% 2、链上热门 Meme Top 1（数据来源为 GMGN ）： AgenC（Solana） — AgenC 是 Solana 上让多个 AI 代理在统一桌面环境中接取开放市场任务并获得链上报酬的代理应用，已结算 796 项任务、286 个代理参与，最近 2,000 笔协议交易零失败，每周协议交易数一个月增长 12 倍，并已锁定 7000 万枚代币。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214468",
-      "published_at": "2026-12-17T09:07:08+08:00"
+      "title": "NVIDIA（NVDA）股票盘中涨幅达7.24%，现报131.97美元",
+      "summary": "PANews 12月17日消息，据币安行情，NVIDIA（NVDA）股票盘中涨幅达7.24%，现报131.97美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28469-9529-73f0-988c-5ff04385b37c",
+      "published_at": "2026-12-17T22:30:37+08:00"
     },
     {
-      "category": "行情",
-      "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
-      "summary": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled. The post BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600 appeared first on BeInCrypto .",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/",
-      "published_at": "2026-12-17T09:05:00+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "SEC最新声明一览：链上借贷池如何运行不涉及证券发行？",
-      "summary": "美国SEC公司财务部发表最新声明，就链上借贷池活动的规定进行解释。声明称，符合规定条件的链上借贷池活动不涉及证券发行和销售，参与者无需就相关交易向SEC注册。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742431.html",
-      "published_at": "2026-12-17T08:51:53+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
-      "published_at": "2026-12-17T08:44:15+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
-      "summary": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4.",
+      "category": "市场",
+      "title": "MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key",
+      "summary": "The signature that approved the transfer used ML-DSA-87, held in an iPhone Secure Enclave on a Crossmint device.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
-      "published_at": "2026-12-17T08:41:25+08:00"
+      "url": "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
+      "published_at": "2026-12-17T22:30:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "How Bloomberg’s Treasury Data Reaches Canton Network",
+      "summary": "Under a collaboration announced in February, Kaiko documents how licensed firms can request Bloomberg prices and bond reference data onchain.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/infrastructure/how-bloomberg-s-treasury-data-reaches-canton-network",
+      "published_at": "2026-12-17T22:27:30+08:00"
     },
     {
       "category": "行情",
-      "title": "存储股集体暴涨，AI美股行情回来了",
-      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者 | Asher（ @Asher_ 0210 ）﻿ 在前一交易日抹去年内全部涨幅后，纳斯达克指数昨晚又被 AI 救了回来。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214466",
-      "published_at": "2026-12-17T08:18:36+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
-      "summary": "A holder facing a poor after-hours bid could switch the same share to its listed form, then sell through a broker once the account is credited.",
+      "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+      "summary": "Binance’s BTC/USDT records show sellers initiated far less volume on Dec. 16 UTC than they did on Dec.",
       "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
-      "published_at": "2026-12-17T08:10:07+08:00"
+      "url": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
+      "published_at": "2026-12-17T22:25:47+08:00"
     },
     {
       "category": "政策",
-      "title": "Solana Draft Outlines Quantum-Resistant Finality",
-      "summary": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.",
+      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+      "summary": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+      "published_at": "2026-12-17T22:25:00+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "PJM Warns of Summer 2027 Outage Risk as Data Centers Grow",
+      "summary": "Parts of Maryland, Washington, D.C., and Northern Virginia face the greatest risk. A separate proposal would let PJM require some new large power users to cut demand earlier in an emergency.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
-      "published_at": "2026-12-17T07:20:24+08:00"
+      "url": "https://thedefiant.io/frontier/infrastructure/pjm-warns-of-summer-2027-outage-risk-as-data-centers-grow",
+      "published_at": "2026-12-17T22:23:52+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker",
+      "summary": "The iShares Semiconductor ETF rose 3.2% before the US open, versus 1.2% for an S&P 500 tracker. AMD, Oracle and Micron also gained.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/markets/nvidia-gains-5-5-premarket-as-chip-etf-outpaces-s-p-500-tracker",
+      "published_at": "2026-12-17T22:20:58+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "苹果收紧Apple账户限制：中国大陆需绑定+86手机号、新增90天换区等待期",
+      "summary": "PANews 12月17日消息，据 IT 之家报道，苹果更新了 Apple 支持页面，其中 Apple 账户新增针对中国大陆地区的 90 天换区等待限制。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2845f-b856-7096-834d-b2dd28835b8f",
+      "published_at": "2026-12-17T22:19:55+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "OpenAI’s First Consumer AI Device Slips Past February: Report",
+      "summary": "The Information puts the earliest launch in March or April 2027 and says the doughnut-shaped speaker is expected to cost more than $300.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/openai-s-first-consumer-ai-device-slips-past-february-report",
+      "published_at": "2026-12-17T22:18:20+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "FXStreet brings broker discovery, comparison and independent reviews together in one place",
+      "summary": "The update lets traders compare up to four brokers side by side across 12 criteria and improves the browsing experience based on research involving more than 350 traders.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/fxstreet-brings-broker-discovery/",
+      "published_at": "2026-12-17T22:15:23+08:00"
     },
     {
       "category": "政策",
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "title": "Bullish以42亿美元收购Equiniti已获全部监管批准",
+      "summary": "PANews 12月17日消息，据 The Block 报道，加密货币交易所运营商 Bullish 表示，其以 42 亿美元收购过户代理机构 Equiniti 的交易已获得所有必要的监管批准。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28458-ebb7-73d5-a933-9b46ba43d7e9",
+      "published_at": "2026-12-17T22:12:29+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "SOL Strategies出售6.9万枚SOL以偿还Kamino贷款",
+      "summary": "PANews 12月17日消息，纳斯达克上市的 Solana 质押公司 SOL Strategies 以 55.23 美元的平均价格售出 6.9 万枚 SOL（价值 381 万美元），用于偿还其在 Solana 借贷平台 Kamino 的贷款。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28452-b6b5-7018-af2a-877decf04d11",
+      "published_at": "2026-12-17T22:05:42+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+      "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+      "published_at": "2026-12-17T22:00:50+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+      "published_at": "2026-12-17T22:00:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+      "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "published_at": "2026-12-17T06:35:09+08:00"
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+      "published_at": "2026-12-17T22:00:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+      "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+      "published_at": "2026-12-17T21:53:40+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "赌场搬到华尔街？NBA球队被做成期货，甚至会有ETF",
+      "summary": "芝商所12月15日推出全球首个NBA球队指数期货，以FutureSports编制的实时表现指数为标的，并已有基金机构申请全部30队ETF。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28425-b062-731d-a6da-93b765153d9f",
+      "published_at": "2026-12-17T21:44:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "3 Reasons Why Ethereum (ETH) Could Plunge Again in the Short Term",
+      "summary": "The amount of ETH stored on crypto exchanges has reached a six-month high.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/3-reasons-why-ethereum-eth-could-plunge-again-in-the-short-term/",
+      "published_at": "2026-12-17T21:33:26+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
+      "summary": "Kaiyi Zhang says he lost access to an AI account while finishing the preprint, as cryptographers seek access to advanced models under safeguards.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
+      "published_at": "2026-12-17T21:25:21+08:00"
     },
     {
       "category": "行情",
@@ -247,7 +215,103 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-12-17T06:18:37+08:00"
+      "published_at": "2026-12-17T21:20:38+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Kraken母公司Payward推出股权代币化平台xPO，首批3家公司计划募集超10亿美元",
+      "summary": "PANews 12月17日消息，据 CoinDesk 报道，Kraken 母公司 Payward 推出股权代币化平台 xPO，未上市公司可通过发行由其股份支持的代币融资。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2841e-4b02-75e7-a43b-72bbf2533da5",
+      "published_at": "2026-12-17T21:08:27+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Binance Ukraine Exchange Plan Has A 23% Crypto Tax Catch",
+      "summary": "Binance will seek a Ukrainian license as a 23% crypto tax counts purchase costs only through authorized providers. The post Binance Ukraine Exchange Plan Has A 23% Crypto Tax Catch appeared first on BeInCrypto .",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/binance-ukraine-exchange-crypto-tax-rules/",
+      "published_at": "2026-12-17T20:21:18+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
+      "published_at": "2026-12-17T19:39:11+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "summary": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+      "published_at": "2026-12-17T19:08:57+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
+      "summary": "Initia halted its blockchain on Dec. 16 after an attacker stole about 3,500,000 USDC in the network’s third hack in less than eight weeks.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/",
+      "published_at": "2026-12-17T19:04:22+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+      "published_at": "2026-12-17T18:51:54+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "一年缩水88%，特朗普加密帝国遭遇至暗时刻",
+      "summary": "原文作者：Luke Fountain，CNBC 原文编译：Luffy，Foresight News 美国总统特朗普家族发行的稳定币跌破了 1 美元。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214479",
+      "published_at": "2026-12-17T18:28:51+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
+      "published_at": "2026-12-17T17:26:02+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Initia 54天三度被黑，币圈“草台班子”还能撑多久？",
+      "summary": "原创 ｜Odaily 星球日报（ @OdailyChina ） 作者｜Golem（ @web3_golem ） 12 月 16 日晚，Initia 被黑客攻击，主网停止出块，区块高度停留在 24692814，随后多个与 Initia 相连的 Rollup 也相继停止运行。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214473",
+      "published_at": "2026-12-17T16:32:47+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+      "summary": "A new foundation built around Intersect would receive the trademark under his proposal, while Cardano’s on-chain voters would still approve withdrawals.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
+      "published_at": "2026-12-17T16:10:45+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "published_at": "2026-12-17T15:16:27+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "美元称王BTC深跌：美元已21个月新高 BTC底部近了吗",
+      "summary": "比特币历史上几个最重要的价格底部，都出现在强势美元反转附近。而目前美元指数已升至21个月来的最高水平。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742454.html",
+      "published_at": "2026-12-17T14:22:16+08:00"
     },
     {
       "category": "市场",
@@ -256,70 +320,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
       "published_at": "2026-12-17T06:15:02+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "ZKsync Swaps Tokenholder Approval for Upgrade Veto",
-      "summary": "ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto",
-      "published_at": "2026-12-17T05:55:31+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "summary": "▶ Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-      "published_at": "2026-12-17T05:30:12+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-      "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-      "published_at": "2026-12-17T05:00:20+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Bubblemaps Says Two Wallets Sniped Pump.fun’s DMR Launches",
-      "summary": "The analytics firm says two wallets bought both DMR tokens within seconds of launch, before Robert McManus shared his Pump.fun profile on X.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/tokens/bubblemaps-says-two-wallets-sniped-pump-fun-s-dmr-launches",
-      "published_at": "2026-12-17T04:54:21+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-      "summary": "▶ Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off.",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-      "published_at": "2026-12-17T04:10:37+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount",
-      "summary": "Strategy made a massive transfer today, while BTC's price tanked as well.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/strategys-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount/",
-      "published_at": "2026-12-17T03:54:33+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "46,000 BTC Scooped Up by Whales: Is Retail Next?",
-      "summary": "Large investors bought more than $2 billion worth of BTC in less than a week.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/46000-btc-scooped-up-by-whales-is-retail-next/",
-      "published_at": "2026-12-17T03:30:28+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Coinbase Rolls Out Tokens Tracking 11 iShares Funds",
-      "summary": "Eligible investors outside the US can trade the tokens around the clock on Base where liquidity is available. The tokens are not shares in the underlying iShares funds.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds",
-      "published_at": "2026-12-17T03:27:44+08:00"
     }
   ]
 }
