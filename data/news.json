@@ -1,69 +1,197 @@
 {
-  "updated_at": "2026-12-19T21:45:21+08:00",
+  "updated_at": "2026-12-20T03:27:59+08:00",
   "items": [
     {
-      "category": "项目",
-      "title": "Shielded CSV已在比特币主网上线，支持隐私批量支付与后量子证明",
-      "summary": "PANews 12月19日消息，据Bitcoin News报道，Shielded CSV（屏蔽式客户端验证）已在比特币主网上线，这是一个构建于比特币之上的实验性支付系统，面向需要发送大量小额支付的个人和企业。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e7f-fe3c-7136-a633-cf25fedb5f83",
-      "published_at": "2026-12-19T21:31:22+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Solana联创提出AI代理任务调度规则，要求任务拆分并设置阶段性检查点",
-      "summary": "PANews 12月19日消息，Solana联合创始人Toly提出Zeno任务调度方案（ZTS），要求AI代理在执行任务前估算所需工时并记录；",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e78-7c3e-75b0-8865-9d9a8fb2decf",
-      "published_at": "2026-12-19T21:23:10+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "分析师：Gala与Fusionist跨链桥攻击或由同一攻击者实施，涉案资金流向存在重合",
-      "summary": "PANews 12月19日消息，分析师Specter发文称，Gala跨链桥约580万美元攻击事件的幕后攻击者，可能与11月22日Fusionist跨链桥攻击事件为同一人，后者造成超过180万美元损失。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e77-7a8b-776d-bdf8-6b6ea69ae881",
-      "published_at": "2026-12-19T21:22:04+08:00"
+      "category": "市场",
+      "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
+      "summary": "The FBI identified four CITA Lab domains and urged crypto companies to check whether employees had interacted with the fake recruiters.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
+      "published_at": "2026-12-20T03:14:10+08:00"
     },
     {
       "category": "市场",
-      "title": "分析师：比特币短期持有者SOPR创2018年以来新低，市场或经历广泛投降阶段",
-      "summary": "PANews 12月19日消息，分析师Darkfost发文称，比特币短期持有者SOPR（30日均值）已降至2018年以来最低水平，反映短期持有者整体处于亏损状态，市场可能正经历一轮广泛的投降阶段。",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "published_at": "2026-12-20T02:32:21+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+      "summary": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+      "published_at": "2026-12-20T02:30:43+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+      "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "published_at": "2026-12-20T02:30:04+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "China Could Win the AI Race as US Stocks Face Greater Risk in 2027",
+      "summary": "Anthropic crossed $2 trillion in market value for the first time on Friday. However, developers are increasingly turning to Chinese alternatives that cost a fraction of what the American AI giant charges.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/china-ai-race-us-tech-stocks-risk-2027/",
+      "published_at": "2026-12-20T02:20:49+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+      "summary": "Nearly $2.8 billion backing Donald Trump's USD1 stablecoin was invested in a single Fidelity money market fund at the end of October.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
+      "published_at": "2026-12-20T01:30:06+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+      "summary": "Ethereum has rallied toward $1.57K after breaking above a descending channel and moving past a recent daily high.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
+      "published_at": "2026-12-20T01:11:35+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BTC跌破47000美元，日内下跌 0.52%",
+      "summary": "PANews 12月20日消息，欧易OKX行情显示，BTC刚刚跌破47000美元，现报46998.80美元/枚，日内下跌 0.52%。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e76-90e2-751c-aaac-5726ad701422",
-      "published_at": "2026-12-19T21:21:04+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a28f47-d7ca-721a-b64a-2156706ee679",
+      "published_at": "2026-12-20T01:09:39+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
+      "summary": "The proposed deal would double the power reserved for TeraWulf’s Muskie AI campus and fund winter credits for Kentucky Power households over 10 years.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
+      "published_at": "2026-12-20T00:13:36+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "published_at": "2026-12-20T00:00:11+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+      "summary": "Snetiment has barely budged from the recent 10-year low, and traders remain split on what's next for BTC despite today's impressive rebound.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/",
+      "published_at": "2026-12-20T00:00:05+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
+      "summary": "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+      "published_at": "2026-12-19T23:53:29+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Hyperliquid限制与KuCoin交互的钱包访问前端，涉及12月17日前相关地址",
+      "summary": "PANews 12月19日消息，Hyperliquid发布公告称，根据平台使用条款，截至2026年12月17日曾与KuCoin发生资金往来（包括向其转账或接收其资金）的钱包地址，将无法使用其官方前端app.hyperliquid.xyz。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28f01-5f75-72d4-bb3f-04ef1acb478d",
+      "published_at": "2026-12-19T23:52:41+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "法国议会通过2027年国家预算案，未纳入此前提出的三项加密相关税收措施",
+      "summary": "PANews 12月19日消息，据Cointelegraph报道，法国议会通过2027年国家预算案，未纳入此前提出的加密货币兑换稳定币收益征税、自托管钱包申报及加密资产未实现收益退出税等措施。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28efb-21f6-7759-9546-82d71f18e0dc",
+      "published_at": "2026-12-19T23:45:52+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "CryptoQuant创始人：比特币或需等待宏观市场触底，建议2月前逐步建立长期仓位",
+      "summary": "PANews 12月19日消息，CryptoQuant创始人Ki Young Ju发文称，比特币可能需要等待宏观市场触底。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28ef8-6e43-70b9-bea4-4a279cff8780",
+      "published_at": "2026-12-19T23:42:55+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Could Marco Rubio Be a Better Crypto President Than Trump in 2029?",
+      "summary": "Marco Rubio is tied for first place in a presidential race he may never enter. A recent NBC News poll put Rubio and Vice President JD Vance at 32% each among Republican respondents.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/marco-rubio-better-crypto-president-than-trump/",
+      "published_at": "2026-12-19T23:38:44+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
+      "summary": "BTC tanked by $20,000 in days amid quantum security concerns, while gold posted some gains. However, Citi questioned the precious metal's capabilities.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
+      "published_at": "2026-12-19T23:06:49+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published_at": "2026-12-19T23:01:03+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Paybis Review 2026: Fees and Limits for Small Ethereum Purchases",
+      "summary": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/",
+      "published_at": "2026-12-19T22:53:54+08:00"
     },
     {
       "category": "DeFi",
-      "title": "Lavarage复盘攻击事件：部署工具漏洞致约26万美元被盗",
-      "summary": "PANews 12月19日消息，Solana借贷协议Lavarage发布事件复盘称，12月14日，攻击者利用内部部署工具漏洞入侵存储价格签名密钥的服务器，提交伪造价格，进而套取SOL和USDC借贷池中的闲置流动性，涉及约3,352枚SOL和72,403枚USDC，按当时价格约合26万美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e61-f8e7-76f9-ac88-ddc2678a05db",
-      "published_at": "2026-12-19T21:10:00+08:00"
+      "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+      "summary": "Wallets using the old routes need to switch to the Core Vault and check the result of each request on Flare. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+      "published_at": "2026-12-19T22:53:26+08:00"
     },
     {
-      "category": "市场",
-      "title": "US Soldier’s $400,000 Polymarket Bet Ends in a Stunning Conviction",
-      "summary": "A US soldier was convicted after betting on the capture of Venezuela’s president Nicolás Maduro. Gannon Van Dyke allegedly profited $400,000 on Polymarket by placing a bet on Maduro’s capture before Trump announced it.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/us-soldier-polymarket-maduro-bet-conviction/",
-      "published_at": "2026-12-19T21:09:36+08:00"
+      "category": "项目",
+      "title": "富兰克林邓普顿成为最大代币化美债发行方，链上资产规模达32亿美元",
+      "summary": "PANews 12月19日消息，据Crypto Briefing报道，富兰克林邓普顿代币化美国国债资产规模已达32亿美元，超过Ondo、Circle和Securitize，成为最大的代币化美国国债发行方。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28ec9-3734-728c-9cbc-c085afa7a723",
+      "published_at": "2026-12-19T22:51:21+08:00"
     },
     {
-      "category": "行情",
-      "title": "Tether：必要时可动用近200亿美元投资组合为USDT补充资本",
-      "summary": "PANews 12月19日消息，据CoinDesk报道，随着比特币和黄金价格下跌引发储备安全担忧，Tether称USDT超额储备仍超过60亿美元，必要时可动用近200亿美元的独立投资组合，为稳定币发行主体补充资本。",
+      "category": "项目",
+      "title": "美国公布太空比特币挖矿专利申请，拟部署太阳能驱动的自主卫星矿机",
+      "summary": "PANews 12月19日消息，据Bitcoin News报道，美国发明人Nickolas Moran提出在近地轨道（500至700公里）及地球同步轨道部署自主比特币挖矿卫星的方案。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e66-b06c-73c6-9da4-cd766a7ac97f",
-      "published_at": "2026-12-19T21:03:44+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a28ec4-ca43-71d6-b142-e79406769bba",
+      "published_at": "2026-12-19T22:46:31+08:00"
     },
     {
-      "category": "行情",
-      "title": "Gala Games在跨链桥攻击事件中损失约580万美元",
-      "summary": "PANews 12月19日消息，据Bitcoin.com报道，Gala Games跨链桥于12月18日遭攻击，攻击者未经授权增发35亿枚GALA，并转移其他资产，事件损失初步估计约580万美元。",
+      "category": "项目",
+      "title": "Lightning Labs敦促节点运营者升级至LND v0.22-beta，旧版本停止安全维护",
+      "summary": "PANews 12月19日消息，据Bitcoin News报道，Lightning Labs敦促闪电网络节点运营者升级至LND v0.22-beta。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e50-7050-7220-91dd-1d1706a1271b",
-      "published_at": "2026-12-19T20:39:26+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a28ea4-d517-70b4-b5d7-82affe27c3f7",
+      "published_at": "2026-12-19T22:11:36+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "EVAA：主池在攻击事件中损失约121万美元，漏洞涉及借贷池存款记账",
+      "summary": "PANews 12月19日消息，EVAA Protocol公布安全事件复盘称，12月19日，其主池遭攻击，约796,299 USDT、494,071 TON及少量其他资产被借出，总价值约121万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28e9c-c4e1-7204-a2e7-7519403b6ddf",
+      "published_at": "2026-12-19T22:02:48+08:00"
     },
     {
       "category": "行情",
@@ -72,22 +200,6 @@
       "source": "CryptoPotato",
       "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
       "published_at": "2026-12-19T20:18:23+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "VanEck对比特币未来12个月持谨慎乐观态度，后量子密码学进展成关键变量",
-      "summary": "PANews 12月19日消息，资产管理公司VanEck表示，对未来12个月的比特币仍持谨慎乐观态度，同时将后量子密码学的进展视为关键变量。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28e34-5b1b-756d-b110-48188f4f8855",
-      "published_at": "2026-12-19T20:08:45+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "DTCC战略布局：2026年资产上链，2027年规则之争",
-      "summary": "Tiger Research拆解DTCC四项代币化服务：DTS支持注册钱包间24小时转移证券权益，ComposerX解决后台碎片化，Collateral AppChain实现抵押品自动估值与补仓，Digital Launchpad提供沙盒测试。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28dc5-7b60-7401-8d45-0ae47287a18b",
-      "published_at": "2026-12-19T19:30:00+08:00"
     },
     {
       "category": "行情",
@@ -107,75 +219,11 @@
     },
     {
       "category": "行情",
-      "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
-      "summary": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
-      "published_at": "2026-12-19T16:40:10+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Why Evernorth needed 20 million more XRP just to stand still",
-      "summary": "Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
-      "published_at": "2026-12-19T16:30:39+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
-      "summary": "Is it finally coming to fruition or is this just another classic Robert Kiyosaki rant?",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
-      "published_at": "2026-12-19T15:36:58+08:00"
-    },
-    {
-      "category": "行情",
       "title": "Hyperliquid布局后量子时代，是否预示新一轮上涨？",
       "summary": "原创｜Odaily 星球日报（ @OdailyChina ） 作者｜Wenser（ @wenser 2010 ） ﻿2026 年即将结束，属于股票代币化的这一年也陆续迎来了总结篇章。",
       "source": "Odaily",
       "url": "https://www.odaily.news/zh-CN/post/5214501",
       "published_at": "2026-12-19T14:43:33+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-      "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-      "published_at": "2026-12-19T13:30:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
-      "summary": "The bear market now is slightly shallower, but the upcoming weeks could be key.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
-      "published_at": "2026-12-19T13:20:30+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
-      "summary": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-      "published_at": "2026-12-19T13:19:14+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
-      "summary": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
-      "published_at": "2026-12-19T13:16:54+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
-      "summary": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
-      "published_at": "2026-12-19T12:20:36+08:00"
     },
     {
       "category": "DeFi",
@@ -187,19 +235,11 @@
     },
     {
       "category": "市场",
-      "title": "每周编辑精选 Weekly Editor's Picks（1212-1218）",
-      "summary": "信息流太快，深度分析文章容易被热点淹没。「每周编辑精选」栏目将这些有判断价值的内容从海量资讯里捞出来，帮你滤掉噪音，留下洞察，带来启发。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214492",
-      "published_at": "2026-12-19T10:23:51+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
-      "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
-      "published_at": "2026-12-19T10:10:16+08:00"
+      "title": "Grayscale：HYPE市盈率已大幅下降 是投资者合适买入时机",
+      "summary": "在最近的市场调整后，HYPE代币的市盈率已大幅下降，这可能创造了一个颇具吸引力的入场点",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742537.html",
+      "published_at": "2026-12-19T11:29:52+08:00"
     },
     {
       "category": "政策",
@@ -250,14 +290,6 @@
       "published_at": "2026-12-19T05:40:28+08:00"
     },
     {
-      "category": "市场",
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "published_at": "2026-12-19T05:36:02+08:00"
-    },
-    {
       "category": "项目",
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
       "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
@@ -288,38 +320,6 @@
       "source": "The Defiant",
       "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
       "published_at": "2026-12-19T04:47:25+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-      "published_at": "2026-12-19T04:42:03+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "summary": "▶ Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "published_at": "2026-12-19T03:16:12+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-      "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-      "published_at": "2026-12-19T00:55:00+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "9个DeFi趋势：2027年加密行业靠什么活下来",
-      "summary": "2026年加密TVL和币价大跌，近90天协议收入却增长23.9%；代币化、稳定币支付、永续与期权等9个趋势撑起2027年的增长主线。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742525.html",
-      "published_at": "2026-12-18T21:09:01+08:00"
     }
   ]
 }
