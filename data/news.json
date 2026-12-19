@@ -1,53 +1,245 @@
 {
-  "updated_at": "2026-12-19T04:16:15+08:00",
+  "updated_at": "2026-12-19T11:27:50+08:00",
   "items": [
     {
-      "category": "项目",
-      "title": "Lightning Labs Urges LND Upgrade, Citing Security Fixes",
-      "summary": "Lightning Labs says v0.22 is now the only LND release line it will support. The update also adds opt-in support for reusable payment offers.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/lightning-labs-urges-lnd-upgrade-citing-security-fixes",
-      "published_at": "2026-12-19T04:15:00+08:00"
+      "category": "政策",
+      "title": "Vitalik：致敬为以太坊改进付出多年努力却未上线的贡献者，其提案为以太坊保留了升级选项",
+      "summary": "PANews 12月19日消息，以太坊联合创始人 Vitalik Buterin 发文称，特别感谢多年来持续推动重大协议改进、但最终方案未被采纳的贡献者。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c56-7a3a-7422-bea4-e8c71a31fd94",
+      "published_at": "2026-12-19T11:26:47+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Panoptic V2遭攻击，团队已暂停市场并关闭交易界面",
+      "summary": "PANews 12月19日消息，去中心化永续期权交易协议 Panoptic 发布公告称，Panoptic V2 发生安全事件，团队已暂停 V2 市场，并暂时关闭交易界面。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c4a-8ac8-761b-8a04-d32ff8969c86",
+      "published_at": "2026-12-19T11:13:45+08:00"
     },
     {
       "category": "市场",
-      "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
-      "summary": "The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate.",
+      "title": "美国 HYPE 现货 ETF 单日净流入 229.81 万美元",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）HYPE 现货 ETF 单日总净流入 229.81 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-b887-7122-a237-7c6cce1aa6d4",
+      "published_at": "2026-12-19T10:42:16+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）ZEC 现货 ETF 单日总净流入 158.48 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-2abe-7780-bbf4-9e9495881690",
+      "published_at": "2026-12-19T10:41:40+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Meme日报，一图了解过去24小时热门Meme（2026.12.19）",
+      "summary": "Solana Top10 成交额达 1860.1 万美元；Ethereum Top10 成交额达 333.5 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c24-af83-7018-8898-04d48f4333ff",
+      "published_at": "2026-12-19T10:32:24+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "每周编辑精选 Weekly Editor's Picks（1212-1218）",
+      "summary": "信息流太快，深度分析文章容易被热点淹没。「每周编辑精选」栏目将这些有判断价值的内容从海量资讯里捞出来，帮你滤掉噪音，留下洞察，带来启发。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214492",
+      "published_at": "2026-12-19T10:23:51+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Orbit Chain黑客2小时前花费500万枚DAI买入3216枚ETH",
+      "summary": "PANews 12月19日消息，据余烬监测，2024 年初从 Orbit Chain 盗取 8150 万美元资产的黑客于 2 小时前花费 500 万枚 DAI 以每枚 1555 美元的价格买入 3216 枚 ETH。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c18-c034-7211-8bf8-fe6489d3650b",
+      "published_at": "2026-12-19T10:19:22+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+      "summary": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the same limits.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+      "published_at": "2026-12-19T10:15:26+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "硅谷顶级投资人 Elad Gil：AI 时代的“指数级”鸿沟，你属于哪 1%？",
+      "summary": "AI能力呈指数级增长而传播与部署近乎线性，由此形成“理解差距”与“部署差距”。Elad Gil认为2027年将是关键节点：智能体集群、弱RSI、网络安全与生物医药等领域或突变，1%的AI原生者将大幅加速，99%的人仍处线性节奏。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2894c-1dda-728d-a0f8-f9afd4327ff4",
+      "published_at": "2026-12-19T10:13:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed.",
       "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/",
-      "published_at": "2026-12-19T04:00:19+08:00"
+      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+      "published_at": "2026-12-19T10:10:16+08:00"
     },
     {
       "category": "市场",
-      "title": "Nvidia Pushed to Ease US Chip Export Curbs, Times Reports",
-      "summary": "The report describes how the chip designer focused on staff it saw as obstacles. Separately, senators are seeking testimony from Nvidia’s board chair and export oversight directors.",
+      "title": "两个新地址约1小时前从Kucoin提出142.1万枚PIEVERSE，价值570.5万美元",
+      "summary": "PANews 12月19日消息，据链上分析师 Ai 姨监测，两个新地址1 小时前从 Kucoin 累计提出 142.1 万枚 PIEVERSE，价值 570.5 万美元，提出均价 4.01 美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28c08-4ea4-7098-bb7b-ccdc0bc945c9",
+      "published_at": "2026-12-19T10:01:24+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Trade xyz将Anthropic的未平仓头寸上限提高至12.5亿美元",
+      "summary": "PANews 12月19日消息， Trade xyz 发文表示，已将 Hyperliquid 上的 Anthropic 股票永续合约（ANT）未平仓头寸上限由 9 亿美元提高至 12.5 亿美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28bfb-ad60-712a-a5df-02f2bc4647d3",
+      "published_at": "2026-12-19T09:47:36+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BTC突破47000美元，日内涨幅 3.65%",
+      "summary": "PANews 12月19日消息，欧易OKX行情显示，BTC刚刚突破47000美元，现报47028.10美元/枚，日内涨幅 3.65%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a28bf0-7cb7-708f-9d89-034d39ce2a6e",
+      "published_at": "2026-12-19T09:35:23+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+      "summary": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/nvidia-pushed-to-ease-us-chip-export-curbs-times-reports",
-      "published_at": "2026-12-19T03:41:18+08:00"
+      "url": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+      "published_at": "2026-12-19T09:21:19+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Russia could reverse months of USDT tax charges under new legislation",
+      "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
+      "published_at": "2026-12-19T08:50:58+08:00"
     },
     {
       "category": "市场",
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "published_at": "2026-12-19T03:36:02+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Bloomberg Links CITA Lab to $6.3 Billion Binance Hack",
-      "summary": "Binance told Bloomberg the fake employer targeted one of its engineers. The FBI named CITA Lab in a recruitment scam warning that did not mention the exchange.",
+      "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+      "summary": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/bloomberg-links-cita-lab-to-6-3-billion-binance-hack",
-      "published_at": "2026-12-19T03:31:27+08:00"
+      "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+      "published_at": "2026-12-19T08:48:48+08:00"
     },
     {
-      "category": "市场",
-      "title": "States Win Limits on Chat Transfers in Character.AI Sale",
-      "summary": "The buyer agreed to leave known minors’ histories out of the sale and keep adult chats separate unless users opt in to their use on the platform.",
+      "category": "政策",
+      "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+      "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/states-win-limits-on-chat-transfers-in-character-ai-sale",
-      "published_at": "2026-12-19T03:22:08+08:00"
+      "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+      "published_at": "2026-12-19T07:46:53+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
+      "summary": "Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
+      "published_at": "2026-12-19T07:01:21+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "published_at": "2026-12-19T06:09:09+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "published_at": "2026-12-19T05:58:56+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+      "summary": "Kraken says GALA deposits on Ethereum may be delayed or temporarily unavailable. Its notice did not link the issue to the bridge activity.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+      "published_at": "2026-12-19T05:50:25+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
+      "summary": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi’s interest-bearing deposits for institutions.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
+      "published_at": "2026-12-19T05:44:43+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
+      "summary": "Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
+      "published_at": "2026-12-19T05:44:02+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
+      "summary": "Ethena can put up to $1 billion into Spiko’s tokenized fund in 2027. In Sentora’s stress scenario, Ethena could need 21 business days to exit that position if the fund caps withdrawals.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
+      "published_at": "2026-12-19T05:40:28+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+      "published_at": "2026-12-19T05:31:21+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+      "published_at": "2026-12-19T05:09:22+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Important Pi Network News and PI Price Update: Dec 18",
+      "summary": "PI experienced a 6% uptick over the last fortnite.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/important-pi-network-news-and-pi-price-update-dec-18/",
+      "published_at": "2026-12-19T04:49:25+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+      "published_at": "2026-12-19T04:49:01+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+      "summary": "NVIDIA says one camera-based policy handled stairs and object pickup in unfamiliar buildings without retraining. The project page links to a technical report but offers no model download.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
+      "published_at": "2026-12-19T04:47:25+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+      "published_at": "2026-12-19T04:42:03+08:00"
     },
     {
       "category": "项目",
@@ -56,54 +248,6 @@
       "source": "Bitcoin Magazine",
       "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
       "published_at": "2026-12-19T03:16:12+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Ethereum Proposes Post-Quantum Accounts Without Wallet Code",
-      "summary": "The draft would let holders retire their old signing key without changing their Ethereum address.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code",
-      "published_at": "2026-12-19T03:14:21+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Gala疑似遭攻击，攻击者增发14亿枚GALA",
-      "summary": "PANews 12月19日消息，据Unfolded监测，Gala疑似遭到攻击，攻击者增发14亿枚GALA，占总供应量的7.53%，并将这些代币转移至一个新的钱包。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28a93-34ae-72cf-bc45-89755ab94e7e",
-      "published_at": "2026-12-19T03:13:46+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
-      "summary": "Raymond believes open-source projects should judge AI-generated code by its quality, not reject contributions based on how they were made.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/",
-      "published_at": "2026-12-19T03:06:16+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Anthropic Updates Prototype to Flag AI Model Swaps",
-      "summary": "Anthropic reported higher proving throughput per GPU and support for longer requests. A passing check still does not establish which model wrote a reply.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/anthropic-updates-prototype-to-flag-ai-model-swaps",
-      "published_at": "2026-12-19T03:06:03+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Coinbase重组交易所业务，Deribit前CEO将主管并直接向Armstrong汇报",
-      "summary": "PANews 12月19日消息，据CoinDesk报道，Coinbase任命前Deribit CEO Luuk Strijers领导交易所业务。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a28a8b-99df-711c-8099-6df3001dc555",
-      "published_at": "2026-12-19T03:05:28+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "US Adds Megaspeed Indonesia to Export Blacklist",
-      "summary": "The rule adds 47 entities across 12 destinations. License applications for covered transactions involving Megaspeed Indonesia face a presumption of denial.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/technology/us-adds-megaspeed-indonesia-to-export-blacklist",
-      "published_at": "2026-12-19T02:14:11+08:00"
     },
     {
       "category": "行情",
@@ -122,54 +266,6 @@
       "published_at": "2026-12-19T01:49:16+08:00"
     },
     {
-      "category": "行情",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
-      "published_at": "2026-12-19T01:40:44+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
-      "summary": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
-      "published_at": "2026-12-19T01:25:19+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
-      "summary": "The Polkadot DeFi chain says depositors took no loss. Its post-mortem estimates the attacker’s proceeds at $2.23 million.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
-      "published_at": "2026-12-19T01:18:37+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "JPMorgan, BofA Join $412M Loan for New York Chip Plant",
-      "summary": "Japan’s state-owned lender confirmed the initial financing for GlobalFoundries’ Malta factory. The project could reach $21 billion if a second plant is built.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/technology/jpmorgan-bofa-join-412m-loan-for-new-york-chip-plant",
-      "published_at": "2026-12-19T01:13:50+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "published_at": "2026-12-19T01:08:44+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
-      "summary": "Node operators still need compatible software, and the Ethereum Foundation advises app teams to test the new gas rules before activation.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs",
-      "published_at": "2026-12-19T01:02:25+08:00"
-    },
-    {
       "category": "政策",
       "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
       "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most",
@@ -186,14 +282,6 @@
       "published_at": "2026-12-19T00:53:55+08:00"
     },
     {
-      "category": "行情",
-      "title": "Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
-      "summary": "Bitunix’s Token Pulse Weekly flags INIT as one of the week’s standout movers, and fresh CoinGecko data shows the rally has only grown since the report closed.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/why-is-initia-init-price-up/",
-      "published_at": "2026-12-19T00:47:58+08:00"
-    },
-    {
       "category": "DeFi",
       "title": "Funding Rates Fell 75% in Q4. Here's What Still Paid Onchain",
       "summary": "Perp funding rates fell 75% in Q4. Here's where onchain capital moved, and how Pendle's fixed-rate markets held up.",
@@ -208,86 +296,6 @@
       "source": "Bitcoin Magazine",
       "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
       "published_at": "2026-12-19T00:30:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap",
-      "summary": "HYPE, XMR, and LINK are just a few of the larger-cap alts that have outpaced BTC over the past week.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rates-weekly-recap/",
-      "published_at": "2026-12-19T00:29:43+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "ETH突破1500美元，日内涨幅 0.24%",
-      "summary": "PANews 12月19日消息，欧易OKX行情显示，ETH刚刚突破1500美元，现报1500.72美元/枚，日内涨幅 0.24%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289fb-6725-76de-8aeb-c6f6dabc4bd1",
-      "published_at": "2026-12-19T00:28:04+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Coinbase通报第三方身份验证商AU10TIX安全事件",
-      "summary": "PANews12月19日消息，*Walter Bloomberg发文称，Coinbase已就一家第三方身份验证提供商AU10TIX发生的安全事件，通知了一小部分客户。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289f4-a47a-76bd-ba97-a9631f5547b8",
-      "published_at": "2026-12-19T00:20:37+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
-      "summary": "Bitcoin has fallen nearly 68% from its peak, and the Fear & Greed Index is lower than it was at the last two cycle lows. Even if Bitcoin falls to $1, I’ll still be buying as long as I can trust the network.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
-      "published_at": "2026-12-19T00:05:42+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "五个美国联邦承认部落组建联盟，依托Kalshi推出预测市场应用",
-      "summary": "PANews 12月18日消息，据The Block报道，五个获美国联邦政府承认的印第安部落已组建联盟，将共同拥有并运营一款依托受联邦监管交易所Kalshi的预测市场应用。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289e0-bd3b-74b5-8b64-2ec4b7d26e6e",
-      "published_at": "2026-12-18T23:58:56+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Aztec旗下隐私支付应用zk.money新增ETH支持",
-      "summary": "PANews 12月18日消息，zk.money在X平台发帖称，现已新增ETH支持，用户可在应用中将ETH与稳定币一并私密持有。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289df-a4c9-76c8-b284-01be690bd002",
-      "published_at": "2026-12-18T23:57:45+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Kinetiq完成超20%私募股权回购，投资方占比降至不足6%",
-      "summary": "PANews 12月18日消息，Hyperliquid生态流动性质押协议Kinetiq联合创始人Omnia在X平台发帖称，Kinetiq已完成对其2024年底唯一一轮175万美元私募融资中超20%股权的回购。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289de-d95b-7116-a304-a0e45cfd2f83",
-      "published_at": "2026-12-18T23:56:52+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Circle原生USDC正式上线Canton Network，支持受监管机构隐私结算",
-      "summary": "PANews 12月18日消息，Canton Network官方宣布，Circle原生USDC已正式在Canton Network上线。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289d3-026d-7667-8ac9-3fd7d0fa1f37",
-      "published_at": "2026-12-18T23:43:57+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "德意志资产管理DWS获卢森堡监管批准，将在Canton和Stellar发行首只代币化货币市场基金",
-      "summary": "PANews 12月18日消息，德意志银行旗下资产管理公司Deutsche Asset Management（DWS）宣布，其设立于卢森堡的UCITS SICAV架构“DWS Tokenized”已获卢森堡监管批准，将以代币化形式发行基金份额。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289d2-5ac0-730a-9186-0e6dae3fd9ce",
-      "published_at": "2026-12-18T23:43:14+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "美股三大指数集体上涨，标普500指数日内涨幅达1.01%",
-      "summary": "PANews 12月18日消息，据币安行情，美股三大指数盘中集体上涨，道指日内涨幅达0.93%，纳指日内涨幅达0.93%，标普500指数日内涨幅达1.01%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a289cf-67f5-728f-8fdb-6f91fffbaa4b",
-      "published_at": "2026-12-18T23:40:00+08:00"
     },
     {
       "category": "政策",
@@ -312,14 +320,6 @@
       "source": "Odaily",
       "url": "https://www.odaily.news/zh-CN/post/5214499",
       "published_at": "2026-12-18T20:00:00+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "published_at": "2026-12-18T19:40:30+08:00"
     }
   ]
 }
