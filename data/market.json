@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-22T23:28:41+08:00",
+  "updated_at": "2026-12-23T05:12:47+08:00",
   "source": "CoinGecko / Alternative.me",
   "fear_greed": {
     "value": 12,
     "classification": "Extreme Fear",
     "classification_zh": "极度恐惧"
   },
-  "total_market_cap_usd": 1711050801267.6147,
-  "btc_dominance_pct": 53.39,
-  "eth_dominance_pct": 10.5,
+  "total_market_cap_usd": 1775887996946.582,
+  "btc_dominance_pct": 53.83,
+  "eth_dominance_pct": 10.58,
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price_usd": 45340,
-      "change_24h_pct": 0.65,
-      "market_cap_usd": 912446929426,
+      "price_usd": 47263,
+      "change_24h_pct": 5.34,
+      "market_cap_usd": 951136553091,
       "rank": 1
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price_usd": 1466.85,
-      "change_24h_pct": -0.69,
-      "market_cap_usd": 179434355686,
+      "price_usd": 1529.95,
+      "change_24h_pct": 3.74,
+      "market_cap_usd": 187152633663,
       "rank": 2
     },
     {
       "id": "tether",
       "symbol": "USDT",
       "name": "Tether",
-      "price_usd": 0.999297,
-      "change_24h_pct": 0.01,
-      "market_cap_usd": 170057100035,
+      "price_usd": 0.999099,
+      "change_24h_pct": -0.02,
+      "market_cap_usd": 170023352134,
       "rank": 3
     },
     {
       "id": "usd-coin",
       "symbol": "USDC",
       "name": "USDC",
-      "price_usd": 0.999725,
-      "change_24h_pct": 0.01,
-      "market_cap_usd": 69017332062,
+      "price_usd": 0.999628,
+      "change_24h_pct": -0.01,
+      "market_cap_usd": 68917975066,
       "rank": 4
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price_usd": 442.57,
-      "change_24h_pct": 0.99,
-      "market_cap_usd": 58201560102,
+      "price_usd": 456.41,
+      "change_24h_pct": 4.1,
+      "market_cap_usd": 60021313084,
       "rank": 5
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price_usd": 0.73892,
-      "change_24h_pct": -1.03,
-      "market_cap_usd": 47103622666,
+      "price_usd": 0.772143,
+      "change_24h_pct": 3.13,
+      "market_cap_usd": 49221487291,
       "rank": 6
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price_usd": 57.29,
-      "change_24h_pct": -0.49,
-      "market_cap_usd": 34143189615,
+      "price_usd": 60.02,
+      "change_24h_pct": 4.81,
+      "market_cap_usd": 35798585905,
       "rank": 7
     },
     {
       "id": "figure-heloc",
       "symbol": "FIGR_HELOC",
       "name": "Figure Heloc",
-      "price_usd": 1.002,
-      "change_24h_pct": -6.17,
-      "market_cap_usd": 28688672173,
+      "price_usd": 1.003,
+      "change_24h_pct": 0.23,
+      "market_cap_usd": 28718268457,
       "rank": 8
     }
   ]
