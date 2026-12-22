@@ -1,325 +1,325 @@
 {
-  "updated_at": "2026-12-22T01:27:35+08:00",
+  "updated_at": "2026-12-22T13:04:59+08:00",
   "items": [
     {
       "category": "市场",
-      "title": "SynFutures Exploit Sends About 610,000 USDC to One Wallet",
-      "summary": "Blockaid traced the attack on Base to a bitcoin perpetual futures market. It was unclear whether trading had been paused or the attack contained.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/synfutures-exploit-sends-about-610-000-usdc-to-one-wallet",
-      "published_at": "2026-12-22T01:18:06+08:00"
+      "title": "燃元科技完成两轮超3亿元融资，天使轮由蚂蚁集团领投",
+      "summary": "PANews 12月22日消息，据蚂蚁战投消息，今年11月底，燃元科技完成超3亿元早期融资，种子轮由君联资本参与孵化并领投，君川资本、银杏谷资本、泽然资本、瑞博宇颢等机构跟投；",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29c21-0d55-7187-8989-3f59c5a857c4",
+      "published_at": "2026-12-22T13:02:21+08:00"
     },
     {
-      "category": "市场",
-      "title": "The Block：Arch Network以3500万美元收购Velox",
-      "summary": "PANews 12月22日消息，据The Block报道，比特币原生应用平台Arch Network已收购加密量化交易公司Velox，交易金额为3500万美元。",
+      "category": "DeFi",
+      "title": "The Block 年终报告：Gate 衍生品市场份额升至 11.4%，股票合约流动性排名第一",
+      "summary": "PANews 12月22日消息，据 The Block 2026 年终报告，Gate 在衍生品市场的竞争力持续提升。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29992-05cd-72c9-b88b-cc8fce735278",
-      "published_at": "2026-12-22T01:06:48+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a29c1e-9995-75bb-bdb6-ffa130ed944c",
+      "published_at": "2026-12-22T12:59:40+08:00"
     },
     {
       "category": "项目",
-      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-      "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
+      "title": "DeFi借贷协议Notional宣布即将关闭，称运营七年未能建立可持续业务",
+      "summary": "PANews 12月22日消息，DeFi协议Notional Finance宣布即将结束运营。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29c1e-6bf0-7143-946b-463c2c8b5274",
+      "published_at": "2026-12-22T12:59:29+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "90 岁资产缩水 96%，华尔街传奇伊坎的人生长跑",
+      "summary": "90岁华尔街传奇投资人卡尔·伊坎身家从巅峰261亿美元一度缩水至不足10亿美元，跌幅超96%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29c0f-2c8f-756a-aed1-31a2c10770ef",
+      "published_at": "2026-12-22T12:55:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "美国 SOL 现货 ETF 单日总净流出 639.03 万美元",
+      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）SOL 现货 ETF 单日总净流出 639.03 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29c18-a92d-7314-926c-f78292facc94",
+      "published_at": "2026-12-22T12:53:11+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Gate US 通过 PCI DSS v4.0.1 合规认证，进一步夯实美国支付基础设施",
+      "summary": "PANews 12月22日消息，据官方公告，Gate US 正式宣布经合格安全评估机构（QSA）atsec 独立评估，已于 2026 年 12 月 18 日成功通过支付卡行业数据安全标准（PCI DSS）v4.0.1 合规认证，认证范围涵盖基于银行卡的法币支付服务 (Gate Connect) 及 Gate Card 相关服务。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29c13-1817-7042-89ed-0c2a7225d47d",
+      "published_at": "2026-12-22T12:47:06+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-      "published_at": "2026-12-22T01:05:02+08:00"
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "published_at": "2026-12-22T12:45:00+08:00"
     },
     {
       "category": "市场",
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "published_at": "2026-12-22T01:01:03+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
-      "summary": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
-      "published_at": "2026-12-22T01:00:10+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Mesh Payments Selects MoonPay to Bring Stablecoin Infrastructure to Global Spend Management",
-      "summary": "Mesh Payments is integrating MoonPay so companies can pay vendors, contractors and employees in stablecoins from the same platform they use for cards and expenses. MoonPay is also making a strategic investment in Mesh.",
+      "title": "Notional to Shut Down, With App Access Ending March 1",
+      "summary": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/news/tradfi-and-fintech/mesh-payments-moonpay-stablecoin-infrastructure-global-spend-management",
-      "published_at": "2026-12-22T01:00:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
-      "summary": "Back's early correspondence with Satoshi remains one reason his name continues to appear in debates about Bitcoin's mysterious creator.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view/",
-      "published_at": "2026-12-22T00:58:05+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Coinbase ‘Big Guns’ Confirm Jan. 19 Target to Shield $250 Billion in Bitcoin From Quantum Risk",
-      "summary": "Coinbase has upgraded 100% of its Bitcoin cold wallets to single-use keys, hitting 92% quantum resistance before its final Jan. 19, 2027 cutoff.",
-      "source": "U.Today",
-      "url": "https://u.today/coinbase-big-guns-confirm-jan-19-target-to-shield-250-billion-in-bitcoin-from-quantum-risk",
-      "published_at": "2026-12-22T00:56:45+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "ONDO Falls 24%, Far Outpacing Bitcoin’s Drop",
-      "summary": "Bitcoin fell about 3% over the same 24 hours. The selloff followed a Delaware ruling in the fight over who runs Ondo Finance.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/ondo-falls-24-far-outpacing-bitcoin-s-drop",
-      "published_at": "2026-12-22T00:54:54+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
-      "published_at": "2026-12-22T00:48:15+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "SpaceX and Musk’s Stock Gifts Reach Trump Accounts",
-      "summary": "Musk says children whose families claim accounts in future months will get two shares each, not two shares every month.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/markets/spacex-and-musk-s-stock-gifts-reach-trump-accounts",
-      "published_at": "2026-12-22T00:47:18+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop",
-      "summary": "XRP is under renewed pressure near $0.75 after another rejection below $0.80.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/ripple-price-analysis-weak-xrp-demand-raises-risk-of-another-drop/",
-      "published_at": "2026-12-22T00:40:59+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-      "published_at": "2026-12-22T00:30:54+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Aero Overtakes PancakeSwap in 30-Day Spot DEX Volume",
-      "summary": "Uniswap ranked first, while trading on Base accounted for about three-quarters of Aero’s volume.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume",
-      "published_at": "2026-12-22T00:22:37+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "EU to Review Nvidia’s $12.9 Billion Hugging Face Deal",
-      "summary": "Nvidia itself asked Brussels to take the case. The chipmaker cannot close the deal until the European Commission clears it.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/eu-to-review-nvidia-s-12-9-billion-hugging-face-deal",
-      "published_at": "2026-12-22T00:12:02+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Aptos主网上线SLH-DSA后量子签名，账户可自愿启用",
-      "summary": "PANews12月22日消息，Aptos在X平台发文称，Aptos主网已上线后量子签名；",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29957-755a-713d-aa9b-a611b167d1c7",
-      "published_at": "2026-12-22T00:02:49+08:00"
+      "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+      "published_at": "2026-12-22T12:43:44+08:00"
     },
     {
       "category": "DeFi",
-      "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
-      "summary": "About $55 million in USDT remained on Dec. 20, and two local pools show how differently the alternatives trade.",
+      "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
+      "summary": "The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated.",
       "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/",
-      "published_at": "2026-12-22T00:00:02+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-      "summary": "Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 reached a record 60% as of",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-      "published_at": "2026-12-21T23:45:00+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Sei通过SIP-5抗量子升级提案，将采用NIST标准ML-DSA-44签名",
-      "summary": "PANews 12月21日消息，Sei在X平台发文表示，其抗量子安全升级正式推进。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29941-a589-7253-a185-85a9f3cbbf0d",
-      "published_at": "2026-12-21T23:39:05+08:00"
+      "url": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
+      "published_at": "2026-12-22T12:40:09+08:00"
     },
     {
       "category": "行情",
-      "title": "Bitcoin Price Prediction: $50K or $40K – Where Is BTC Heading Next?",
-      "summary": "Bitcoin is trading around $45K after the upper boundary of its short-term consolidation turned it away again. The price is now squeezed between the $50K resistance and the $40K demand zone.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next/",
-      "published_at": "2026-12-21T23:38:53+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Anthropic止步六连涨，或将创下上市以来最大单日跌幅",
-      "summary": "PANews 12月21日消息，Anthropic股价周一大幅下挫，这家人工智能实验室在纳入纳斯达克100指数的首个交易日回落，此前该股已经连续六个交易日上涨。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2993d-e984-73eb-93ab-c9eb78f570c4",
-      "published_at": "2026-12-21T23:35:01+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
-      "summary": "The exchange dropped its temporary SwapKit routing and lifted its $10,000 swap cap. Recovery fund enrollment is still slated for January.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack",
-      "published_at": "2026-12-21T23:33:51+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
-      "summary": "Strategy bought 1,500 BTC last week, three times as many as the week before. It spent nearly five times as much buying back its STRC preferred shares as it spent on Bitcoin.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
-      "published_at": "2026-12-21T23:30:40+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "过去24小时全网合约爆仓2.67亿美元，主爆多单",
-      "summary": "PANews 12月21日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.67亿美元，其中多单爆仓2.08亿美元，空单爆仓5925.84万美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29939-52b8-7242-bffe-ae0cf1200afe",
-      "published_at": "2026-12-21T23:30:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "六连涨后Anthropic股价跌超10%，行业大佬接连批评其AI研究限制政策",
-      "summary": "PANews 12月21日消息，据币安行情，Anthropic（ANT）美股股价跌超10%，报139.56美元，此前该股已连续六个交易日上涨。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29927-763e-747b-84d3-bece6f537e57",
-      "published_at": "2026-12-21T23:10:29+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BitMine Reaches 5% of Ethereum Supply With Smallest Weekly Buy of 2026",
-      "summary": "BitMine measured its stake against 120.7 million ETH until late August, below the 121.35 million Coin Metrics counted in January.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitmine-reaches-5-of-ethereum-supply-with-smallest-weekly-buy-of-2026/",
-      "published_at": "2026-12-21T23:05:57+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "莱特币开发者公布抗量子计划：MWEB已预设应急机制，必要时将限制为仅退出模式",
-      "summary": "PANews 12月21日消息，莱特币开发者David Burkett发布抗量子升级计划，提出针对普通莱特币交易和隐私扩展协议MWEB采取不同的防护方案。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29920-21ed-7156-8ba9-8112c4750d13",
-      "published_at": "2026-12-21T23:02:29+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Arbitrum基金会发布首份机构采用报告：Q3财库收入达740万美元，环比增长逾两倍",
-      "summary": "PANews 12月21日消息，Arbitrum基金会发布首份《2026年机构采用报告》，汇总渣打银行、FalconX、WisdomTree、Canary Capital及Wintermute等机构分析师对数字资产市场及Arbitrum的最新观点。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2991b-7e15-71de-8eed-a23ec48e1730",
-      "published_at": "2026-12-21T22:57:25+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Metis宣布跨链桥恢复运营并披露安全事件调查结果及修复措施",
-      "summary": "PANews 12月21日消息，Metis宣布官方跨链桥已恢复正常运营，并发布Andromeda主网安全事件复盘报告，披露事件调查结果、技术漏洞及后续修复措施。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a29915-1590-73d8-93df-84f1cd961371",
-      "published_at": "2026-12-21T22:50:25+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "OpenAI Launches Voyager for Access to Unreleased AI Models",
-      "summary": "GPT-Ada is starting with an invitation-only preview. Axios reports that nine-figure terms came up in some talks over potential partnerships with OpenAI or Anthropic.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
-      "published_at": "2026-12-21T21:55:53+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains",
-      "summary": "If you had invested $1,000 in XRP nine years ago, you would have roughly the same amount today.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-gains/",
-      "published_at": "2026-12-21T21:46:03+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Should You Trust Your Crypto Exchange? Zoomex's Marketing Director Says Check First",
-      "summary": "For many crypto teams, 2026 meant winding down products they had spent years building. Hundreds of projects closed their doors, from DeFi protocols to wallets and games.",
+      "title": "Anthropic Has a New Top-Ranked Claude, So Why Did Its Stock Fall?",
+      "summary": "Anthropic released two upgraded Claude models on Monday, hours after its stock tumbled on its Nasdaq-100 debut. Shareholders recovered much of the morning loss, yet Anthropic (ANT) still finished about 4% lower.",
       "source": "BeInCrypto",
-      "url": "https://beincrypto.com/zoomex-check-crypto-exchange-before-deposit/",
-      "published_at": "2026-12-21T21:29:18+08:00"
+      "url": "https://beincrypto.com/anthropic-claude-opus-stock-nasdaq-100/",
+      "published_at": "2026-12-22T12:06:05+08:00"
     },
     {
       "category": "政策",
-      "title": "Hong Kong Tightens Rules on Crypto Broker Withdrawals",
-      "summary": "Licensed brokers that fall short of the withdrawal safeguards must stop offering the service. The securities regulator said clients lost assets in multiple attacks on brokers over the past year.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/regulation/hong-kong-tightens-rules-on-crypto-broker-withdrawals",
-      "published_at": "2026-12-21T21:08:47+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "published_at": "2026-12-21T20:48:18+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Hodler's Digest 2026：AI恐慌、比特币周期应验、特朗普大获全胜",
-      "summary": "据Cointelegraph年度盘点，2026年比特币在伊朗战争、CLARITY法案夭折和AI抢走资金等多重冲击下走弱，四年周期再次应验；",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742619.html",
-      "published_at": "2026-12-21T19:55:14+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Circle跌破40美元后反弹至45美元上方，现在可以抄底了吗？",
-      "summary": "原创｜Odaily 星球日报（ @OdailyChina ） 作者｜Wenser（ @wenser 2010 ） 上周，稳定币巨头 Circle 发布了 最新的年度报告 ，数据显示，截至 2026 年第三季度，USDC 链上交易量同比增长 49%至 13.9 万亿美元，在稳定币交易量中的占比从 66%升至 79%；",
+      "title": "美银解读：AI越强，防御越贵，哪些「网安」标的值得关注？",
+      "summary": "TL;DR 美银调查的 152 名安全决策者中，82.9% 预计 2027 年安全软件预算会增加，但预计增幅超过 15% 的只有 17.1%。",
       "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214521",
-      "published_at": "2026-12-21T19:47:52+08:00"
+      "url": "https://www.odaily.news/zh-CN/post/5214533",
+      "published_at": "2026-12-22T12:02:51+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BTC周线背离指向底部区域，HYPE e浪终结待回踩确认 | 特邀分析",
+      "summary": "上期周评我们把视角拉到月线，得出结论：BTC 本轮调整在空间与时间上已接近充分，币价进入底部区域，但反弹量能不足，趋势反转仍待确认。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214532",
+      "published_at": "2026-12-22T12:00:30+08:00"
     },
     {
       "category": "DeFi",
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "published_at": "2026-12-21T18:37:09+08:00"
+      "title": "Web3流动性提供商Orderly完成约300万美元新融资",
+      "summary": "PANews 12月22日消息，Web3流动性提供商Orderly宣布完成约300万美元新融资，此次融资采用场外出售ORDER代币的方式，部分代币将来自社区分配额度，Blockchain.com将为部分交易提供托管服务。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29be2-ddd7-729e-859f-8057b50f16eb",
+      "published_at": "2026-12-22T11:54:26+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "金银回调之际，Gate XAU 与 XAUT 合约净流入双双稳居第一",
+      "summary": "PANews 12月22日消息，金属市场今日延续弱势，金银价格双双回调。据 CoinGlass 数据，黄金（XAU）合约报 $3,614.7，24 小时跌 1.72%；",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a29be1-8790-73b5-8779-f3ba522d8f4e",
+      "published_at": "2026-12-22T11:52:58+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+      "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+      "published_at": "2026-12-22T11:48:38+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "美股日报：Anthropic首日入纳指100短时急跌12%，AI应用领涨大科技，Strategy增持1500枚BTC至85.5万枚（12月22日）",
+      "summary": "一、头条 美股四连涨，但 10 年期美债收益率重回 5%：标普 500 涨 0.66% 收 7,349.16 点，纳指涨 0.52% 收 25,017.28 点，道指涨 0.45% 收 49,799.83 点。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214531",
+      "published_at": "2026-12-22T11:44:00+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+      "published_at": "2026-12-22T11:36:21+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+      "summary": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+      "published_at": "2026-12-22T11:01:49+08:00"
     },
     {
       "category": "项目",
-      "title": "Ready for Q-Day? Bitrue Lists Quantum-Security Tokens",
-      "summary": "COSTA RICA, Dec. 21, 2026 — Ready for Q-Day?",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitrue-quantum-security-tokens-fhe-naoris-listing/",
-      "published_at": "2026-12-21T18:34:23+08:00"
+      "title": "当 AI 拥有「专属编程语言」，还有多少人类基础设施，需要重做？",
+      "summary": "12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的类 Rust 系统级编程语言。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214530",
+      "published_at": "2026-12-22T10:56:34+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
+      "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+      "published_at": "2026-12-22T10:53:54+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "2026年，在币圈拿到“大结果”的是黑客",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者｜Golem（ @web 3_golem ）﻿ 2026 年，加密市场赚钱难度进一步上升，黑客却迎来了有史以来最“丰收”的一年。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214525",
+      "published_at": "2026-12-22T10:31:23+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+      "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+      "published_at": "2026-12-22T10:30:14+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "最好的AI，抛弃了普通人",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者｜Azuma（ @azuma_eth ） 过去几年，AI 最令人兴奋的一件事，或许是技术进步正在不断拉平人与人之间的能力差距。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214528",
+      "published_at": "2026-12-22T10:29:15+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "USDD PSM正式集成Uniswap，拓展双链流动性与交易场景",
+      "summary": "﻿ 12 月 21 日，去中心化超额抵押稳定币 USDD 宣布，其 PSM（Peg Stability Module，锚定稳定模块）已正式集成至 Uniswap，覆盖 Ethereum 与 BNB Chain 双链。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214529",
+      "published_at": "2026-12-22T10:16:04+08:00"
     },
     {
       "category": "政策",
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+      "title": "24H热门币种与要闻｜Anthropic纳入纳指100当日跌超11%；Ondo Finance管理权出现重大变数，24小时跌幅达15%（12月22日）",
+      "summary": "CEX 热门币种 CEX 成交额 Top 10 及 24 小时涨跌幅： BTC：-1.93% ETH：-2.38% SOL：-1.56% XRP：-2.24% HOME：+117.85% ZEC：-7.40% HYPE：-2.76% BNB：-1.52% ONDO：-16.05% DOGE：-1.20% 24 小时涨幅榜单（数据来源为 OKX）： WLD：-0.50% TRX：-0.84% DOGE：-1.27% SOL：-1.63% XAUT：-1.67% BTC：-2.04% ENA：-2.09% UNI：-2.26% XRP：-2.31% PEPE：-2.34% 24 小时币股涨幅榜单（数据来源为 msx.com ）： AGLT：+23.13% ASTS：+16.64% ANTA：+14.50% BLNK：+13.38% ASPI：+11.99% LAC：+11.32% SATL：+10.56% VOYG：+10.08% ONDS：+9.83% PDYN：+9.59% 2、链上热门 Meme Top 1（数据来源为 GMGN ）： JOU（BSC） — JOU 系 12 月 21 日 20:57 在 BSC 的 flap 发射的新发代币，创建后不到 12 小时市值站上 500 万美元，持有人增至 3,329 个。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214527",
+      "published_at": "2026-12-22T09:08:53+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+      "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation,",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+      "published_at": "2026-12-22T08:45:45+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "3亿股解禁都扛住了，Anthropic为何在纳指100首秀翻车？",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者 | Asher（ @Asher_ 0210 ）﻿﻿ Anthropic 空头苦等的大跌，终于来了。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214526",
+      "published_at": "2026-12-22T08:41:02+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Grayscale：四步拆解比特币如何走向后量子安全",
+      "summary": "将比特币升级至后量子密码体系需要四个不同步骤。比特币开发者计划在2027年1月底前准备好完整规范。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742638.html",
+      "published_at": "2026-12-22T08:34:31+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "美国众议院331票全票通过芯片出口管制法案 现待特朗普签署",
+      "summary": "英伟达出口合规争议推动美国国会加码监管。国会两院已通过芯片出口管制法案，法案现已送交特朗普签署。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742637.html",
+      "published_at": "2026-12-22T08:20:41+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin (BTC), Shiba Inu (SHIB) and Hyperliquid (HYPE) Price Analysis for December 22: Volatility Surge Is Around the Corner",
+      "summary": "Bitcoin's potential descending triangle, Shiba Inu's persistent weakness and Hyperliquid's recovery attempt suggest that the cryptocurrency market could be approaching a major volatility expansion as trading volumes",
+      "source": "U.Today",
+      "url": "https://u.today/price-analysis/bitcoin-btc-shiba-inu-shib-and-hyperliquid-hype-price-analysis-for-december-22-volatility-surge-is",
+      "published_at": "2026-12-22T08:01:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Aptos Enables Quantum-Resistant Signing on Mainnet",
+      "summary": "The opt-in upgrade lets users replace the key that authorizes transactions without moving funds or changing their address.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+      "published_at": "2026-12-22T07:04:54+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
+      "summary": "December network data put the annualized fee near 271 SOL and the commission-only break-even point near 108,000 SOL staked at a 5% rate.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
+      "published_at": "2026-12-22T06:40:55+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
-      "published_at": "2026-12-21T18:32:11+08:00"
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "published_at": "2026-12-22T06:20:25+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Meta Rolls Out Muse Network to Let AI Agents Team Up",
+      "summary": "Two Muse agents can compare schedules without handing over full calendars. Meta says the feature will also come to WhatsApp.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up",
+      "published_at": "2026-12-22T06:15:34+08:00"
     },
     {
       "category": "政策",
-      "title": "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy",
-      "summary": "Six years ago, Anthropic co-founders Sam McCandlish and Dario Amodei helped publish a paper explaining how researchers could build more powerful AI models. Anyone could read it for free.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/anthropic-claude-research-limits-backlash/",
-      "published_at": "2026-12-21T18:22:57+08:00"
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+      "published_at": "2026-12-22T05:40:33+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+      "summary": "BitMine Immersion Technologies has achieved its goal of owning 5% of Ethereum's supply while disclosing its first preferred stock repurchase. In a Dec.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+      "published_at": "2026-12-22T05:30:18+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "ONDO Token Plunges 15% After Delaware Court Backs Late Founder’s Mother as CEO",
+      "summary": "Nathan Allman died without a signed will, leaving a fight over company control after his mother challenged the appontment of his successor.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/ondo-token-plunges-15-after-delaware-court-backs-late-founders-mother-as-ceo/",
+      "published_at": "2026-12-22T05:12:48+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks",
+      "summary": "Opus 5.6 led Anthropic’s released models in its tests of offensive cyber capability. New filters can send legitimate research requests to older models.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks",
+      "published_at": "2026-12-22T04:42:46+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Anthropic Launches Opus 5.6 With AI Research Limits",
+      "summary": "The new Claude topped Artificial Analysis’s index at max effort. One setting lower, it matched Fable 5.2’s score at about a tenth of the cost per benchmark task.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits",
+      "published_at": "2026-12-22T04:01:31+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "published_at": "2026-12-22T03:01:03+08:00"
     }
   ]
 }
