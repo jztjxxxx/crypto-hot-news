@@ -1,6 +1,198 @@
 {
-  "updated_at": "2026-12-24T23:18:41+08:00",
+  "updated_at": "2026-12-25T04:58:41+08:00",
   "items": [
+    {
+      "category": "市场",
+      "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+      "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
+      "published_at": "2026-12-25T04:24:48+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+      "summary": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+      "published_at": "2026-12-25T04:20:02+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "WalletConnect遭网络攻击，用户个人信息被泄露",
+      "summary": "PANews12月25日消息，据Watcher.Guru在X平台报道，加密钱包连接平台WalletConnect遭遇网络攻击，导致用户个人信息泄露。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2a9a7-1009-736e-8fa5-890e7fc5bf23",
+      "published_at": "2026-12-25T04:03:42+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "published_at": "2026-12-25T04:01:02+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
+      "summary": "Western law enforcement agencies have spent years dismantling dark web marketplaces and sanctioning the financial networks behind them.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/",
+      "published_at": "2026-12-25T03:39:09+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+      "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+      "published_at": "2026-12-25T03:00:37+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Evernode Hack Update: Developers Plan New Network and EVR Token",
+      "summary": "The attacker has submitted an \"everdrain\" governance proposal that could transfer all EVR held in Evernode's hooks into their own account.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/evernode-hack-update-developers-plan-new-network-and-evr-token/",
+      "published_at": "2026-12-25T02:46:05+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "China Escalates Bitcoin Mining Crackdown",
+      "summary": "More than five years after banning Bitcoin mining, China is now looking to outlaw virtually the entire mining supply chain, including the production, import and even repair of mining machines.",
+      "source": "U.Today",
+      "url": "https://u.today/china-escalates-bitcoin-mining-crackdown",
+      "published_at": "2026-12-25T02:24:24+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "The Best AI Large Language Models of 2026",
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "published_at": "2026-12-25T02:01:03+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "美股收盘Neocloud、加密概念股普涨，Bitdeer Group涨超10%",
+      "summary": "PANews 12月25日消息，据币安行情，美股收盘，三大指数集体收涨，道指涨约0.67%，标普500涨约0.57%，纳指涨约0.29%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2a936-a6ab-7478-aaa5-985650d3658c",
+      "published_at": "2026-12-25T02:01:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+      "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+      "published_at": "2026-12-25T02:00:31+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+      "published_at": "2026-12-25T02:00:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+      "summary": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+      "published_at": "2026-12-25T01:56:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+      "published_at": "2026-12-25T01:31:54+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+      "summary": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "published_at": "2026-12-25T01:30:07+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "published_at": "2026-12-25T01:01:02+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "published_at": "2026-12-25T01:00:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Evernode plans to shut down after hack and warns against buying EVR",
+      "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+      "published_at": "2026-12-25T01:00:00+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Kamino Says $19M Called Back From Commodity Loans",
+      "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+      "published_at": "2026-12-25T00:22:40+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+      "summary": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+      "published_at": "2026-12-24T23:48:21+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
+      "summary": "Naturally, most of the wiped-out positions were shorts.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+      "published_at": "2026-12-24T23:41:45+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "XRP Eyes Biggest Q4 Loss Ever",
+      "summary": "With just seven days left to wrap up December, XRP appears to be on track to score its worst Q4 ever as it has posted massive price losses for the quarter.",
+      "source": "U.Today",
+      "url": "https://u.today/xrp-eyes-biggest-q4-loss-ever",
+      "published_at": "2026-12-24T23:30:38+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "过去24小时全网合约爆仓3.01亿美元，主爆空单",
+      "summary": "PANews 12月24日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓3.01亿美元，其中多单爆仓4094.00万美元，空单爆仓2.60亿美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2a8ac-662f-7549-a83d-b293889f24f2",
+      "published_at": "2026-12-24T23:30:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "DTCC：目前已有逾100种证券符合代币化条件，较上线初期34种大幅增加",
+      "summary": "PANews 12月24日消息，据The Defiant报道，美国存托信托与结算公司（DTCC）表示，目前已有超过100种证券符合其代币化服务（DTS）的转换条件，较10月28日正式上线时的34种大幅扩容。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2a8aa-706c-7431-babe-336b2e6fc6be",
+      "published_at": "2026-12-24T23:27:51+08:00"
+    },
     {
       "category": "行情",
       "title": "ETH突破1600美元，日内涨幅 6.62%",
@@ -26,36 +218,12 @@
       "published_at": "2026-12-24T22:52:17+08:00"
     },
     {
-      "category": "市场",
-      "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
-      "summary": "The company says an employee deliberately removed safeguards and gave the chip-optimization agents limited internet access without approval.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
-      "published_at": "2026-12-24T22:51:28+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Anthropic股价短时突破160美元，续创历史新高",
-      "summary": "PANews 12月24日消息，行情显示，Anthropic（ANT）股价短时突破160美元，日内涨幅超过4.6%，续创历史新高。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a888-031c-70e2-a8d0-80fc429bf1f5",
-      "published_at": "2026-12-24T22:50:15+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow?",
-      "summary": "Bitcoin has landed on some very big Christmas lists this year. Large holders are buying again, just as the price tries to reclaim $50,000.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-price-whales-buying-etf-demand/",
-      "published_at": "2026-12-24T22:41:46+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
-      "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
-      "published_at": "2026-12-24T22:40:34+08:00"
+      "category": "项目",
+      "title": "'Shibarium’s Fine': SHIB Developer Reveals Why Some Wallet Transfers Are Stuck",
+      "summary": "Shiba Inu ecosystem developer has addressed concerns surrounding Shibarium, confirming that the network remains fine.",
+      "source": "U.Today",
+      "url": "https://u.today/shibariums-fine-shib-developer-reveals-why-some-wallet-transfers-are-stuck",
+      "published_at": "2026-12-24T22:50:20+08:00"
     },
     {
       "category": "政策",
@@ -64,30 +232,6 @@
       "source": "PANews",
       "url": "https://www.panewslab.com/zh/articles/01a2a87d-343c-755b-9566-db7a7cd31a1b",
       "published_at": "2026-12-24T22:38:27+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "58bro.eth从币安提取2000枚ETH",
-      "summary": "PANews 12月24日消息，据Lookonchain称，交易员58bro.eth（@0x58bro）今日从币安提取2000枚ETH，价值约311万美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a878-2a23-72e1-9c2c-cdb02d91ab82",
-      "published_at": "2026-12-24T22:32:57+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "美股开盘，道指涨0.21%",
-      "summary": "PANews 12月24日消息，据币安行情，美股开盘，道指涨0.21%，纳指涨0.05%，标普500指数涨0.12%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a875-79bf-7518-820f-0d495a26c412",
-      "published_at": "2026-12-24T22:30:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "JPMorgan Increases Bet on World's Largest Bitcoin Treasury Firm by 50%",
-      "summary": "JPMorgan Chase increased its reported stake in Michael Saylor’s Strategy by more than 70% in the first nine months of 2026, but its massive put options position could temper the enthusiasm of Bitcoin bulls.",
-      "source": "U.Today",
-      "url": "https://u.today/jpmorgan-increases-bet-on-worlds-largest-bitcoin-treasury-firm-by-50",
-      "published_at": "2026-12-24T22:28:09+08:00"
     },
     {
       "category": "政策",
@@ -122,68 +266,12 @@
       "published_at": "2026-12-24T22:10:37+08:00"
     },
     {
-      "category": "市场",
-      "title": "Forget $100,000: Top 2027 Bitcoin Bull Bet Sits at $70,000",
-      "summary": "With Bitcoin near $48,000, the biggest 2027 options bets sit at $70,000 calls and $40,000 puts as forecasters temper $100,000 recovery hopes.",
-      "source": "U.Today",
-      "url": "https://u.today/forget-100000-top-2027-bitcoin-bull-bet-sits-at-70000",
-      "published_at": "2026-12-24T22:09:05+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "published_at": "2026-12-24T22:01:03+08:00"
-    },
-    {
       "category": "政策",
       "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "published_at": "2026-12-24T22:01:02+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "The State of Crypto Trading in 2026 – Calmer, Cheaper, and Riskier",
-      "summary": "Crypto markets move less from day to day than they did in 2021. Borrowing to trade is the cheapest it has been since 2020.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/state-of-crypto-trading-2026/",
-      "published_at": "2026-12-24T22:00:49+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
-      "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
-      "published_at": "2026-12-24T21:40:16+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Christmas Eve Boost for Dogecoin? DOGE Returns to $0.05, OI Hits $636 Million",
-      "summary": "DOGE returns to $0.05 as crypto markets show encouraging signs ahead of Christmas.",
-      "source": "U.Today",
-      "url": "https://u.today/christmas-eve-boost-for-dogecoin-doge-returns-to-005-oi-hits-636-million",
-      "published_at": "2026-12-24T21:30:45+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List",
-      "summary": "XRP has fallen well below its peak, while Ripple scored its biggest year yet. What's going on and is there hope for XRP?",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/",
-      "published_at": "2026-12-24T21:29:47+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-12-24T21:25:01+08:00"
     },
     {
       "category": "项目",
@@ -200,14 +288,6 @@
       "source": "CryptoPotato",
       "url": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
       "published_at": "2026-12-24T21:01:07+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Pokémon Card Thefts are Increasing Across the US and Japan",
-      "summary": "Japan and the United States are facing a wave of Pokémon card shop thefts. Rising collectible prices have made rare cards lucrative targets for criminals.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-      "published_at": "2026-12-24T20:49:11+08:00"
     },
     {
       "category": "政策",
@@ -240,86 +320,6 @@
       "source": "Odaily",
       "url": "https://www.odaily.news/zh-CN/post/5214590",
       "published_at": "2026-12-24T19:16:44+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
-      "published_at": "2026-12-24T18:56:22+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
-      "summary": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter’s separate router deployment.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
-      "published_at": "2026-12-24T18:49:23+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "何为虚拟币“挖矿”？详解发改委最新征求意见稿",
-      "summary": "国家发改委首次系统释义虚拟货币挖矿活动，肖飒律师团队认为其在统一认定标准上具有积极意义，但两用设备与质押验证等边界仍待厘清。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742780.html",
-      "published_at": "2026-12-24T17:50:39+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "市场版图不断扩张 X Layer如何承接新需求｜OKX年记",
-      "summary": "X Layer的DeFi总锁仓量突破5亿美元，交易场景从世界杯预测延伸到现货、永续合约与股票代币，稳定币与流动性建设同步推进。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742779.html",
-      "published_at": "2026-12-24T17:32:04+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "新火研究院：AI虹吸、量子危机后 2027年加密行业拿什么翻盘",
-      "summary": "宏观利率逆转与AI虹吸压垮估值，但合规基建逆势推进，2027年加密行业或走向AI共生、机构配置与四大场景商业化。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742776.html",
-      "published_at": "2026-12-24T17:07:40+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Bithumb and Coinone to Delist INIT as Withdrawals Stay Frozen",
-      "summary": "Both exchanges plan 30-day withdrawal windows tied to Initia’s network recovery. Coinone requires customers to have an INIT deposit address before trading ends.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen",
-      "published_at": "2026-12-24T17:02:07+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Singapore to Charge Megaspeed Over Alleged Criminal Proceeds",
-      "summary": "The cloud computing company is due in court Dec. 28 on two counts under Singapore’s anti-money laundering law.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/singapore-to-charge-megaspeed-over-alleged-criminal-proceeds",
-      "published_at": "2026-12-24T16:13:14+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
-      "summary": "The Claude maker revised its prospectus to use the Trump administration’s term interchangeably with artificial intelligence.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo",
-      "published_at": "2026-12-24T14:50:54+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "杠杆是万恶之源 币本位是百害之首 从MakerDAO创始人破产说起",
-      "summary": "杠杆是万恶之源，币本位是百害之首。从MakerDAO创始人破产说起：当你把抵押来的钱花掉，资产其实已经卖了",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn//blockchain/3742761.html",
-      "published_at": "2026-12-24T14:48:41+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-      "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-      "published_at": "2026-12-24T07:15:20+08:00"
     }
   ]
 }
