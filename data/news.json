@@ -1,37 +1,205 @@
 {
-  "updated_at": "2026-12-25T04:58:41+08:00",
+  "updated_at": "2026-12-25T12:07:31+08:00",
   "items": [
     {
-      "category": "市场",
-      "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
-      "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
-      "published_at": "2026-12-25T04:24:48+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-      "summary": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
-      "published_at": "2026-12-25T04:20:02+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "WalletConnect遭网络攻击，用户个人信息被泄露",
-      "summary": "PANews12月25日消息，据Watcher.Guru在X平台报道，加密钱包连接平台WalletConnect遭遇网络攻击，导致用户个人信息泄露。",
+      "category": "行情",
+      "title": "Coinbase为AI智能体接入预测市场，支持查询及执行事件合约交易",
+      "summary": "PANews 12月25日消息，据Dealroom报道，Coinbase宣布为Coinbase for Agents新增预测市场功能，允许符合条件的美国用户通过AI智能体查询并交易基于事件结果的合约。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a9a7-1009-736e-8fa5-890e7fc5bf23",
-      "published_at": "2026-12-25T04:03:42+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2ab5f-d46c-73da-a52b-898137534b02",
+      "published_at": "2026-12-25T12:05:13+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Arthur Hayes最新专访：不求暴富，只求在崩盘前稳赚，长期一半加密、一半黄金，零配置AI股",
+      "summary": "Arthur Hayes在播客中称，因美联储重启RMP扩表，他已重新加仓，预计2027年一季度比特币反弹至7万至9万美元后，AI泡沫破裂将引发2008年式全资产暴跌。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab52-1c47-7350-bd89-8b96009c23ad",
+      "published_at": "2026-12-25T11:49:00+08:00"
     },
     {
       "category": "市场",
-      "title": "The year in data: 5 charts that show how crypto changed in 2026",
-      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+      "summary": "Search Google stock’s history for two losing years in a row, and nothing comes up. With 2026 about to close in the red, 2027 will put that result to the test.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/google-stock-red-year-rebound-2027/",
+      "published_at": "2026-12-25T11:45:03+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "OpenAI筹建“AI转型学院”，年薪超40万美元招校长",
+      "summary": "PANews 12月25日消息，据Business Insider报道，OpenAI本周发布招聘启事，称正在筹建“AI转型学院”，并公开招聘该学院的全球负责人。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab3f-2b2e-7638-98b9-e81cc25b9eef",
+      "published_at": "2026-12-25T11:29:33+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "重回5万关口，比特币的圣诞元旦行情能期待吗？",
+      "summary": "原文作者：ChandlerZ，Foresight News 三天内，比特币两度冲击 5 万美元，均未能突破。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214599",
+      "published_at": "2026-12-25T11:27:41+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Variational确认TGE时间，你需要知道的事都在这",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者｜Azuma（ @azuma_eth ） 12 月 25 日， 备受瞩目的链上衍生品协议 Variational 正式公布其代币 VAR 的代币经济模型与上线时间表，确认将于 2027 年 1 月 20 日 进行 TGE。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214598",
+      "published_at": "2026-12-25T11:26:29+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "ANT最大空头在其4456万美元ANT空单上已浮亏超1237万美元",
+      "summary": "PANews 12月25日消息，据Lookonchain监测，ANT最大空头0xecc8目前持有285,404枚ANT（4456万美元）空单，浮亏超1237万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab38-5d18-7042-9bc9-9f988f4936d2",
+      "published_at": "2026-12-25T11:22:07+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "报告：12家机构2026年加密预测整体命中率47%，具体目标预测仅30%",
+      "summary": "PANews 12月25日消息，加密研究机构Four Pillars发布长文，回顾21Shares、a16z、Bitwise、CoinShares、Hashed、IOSG、Grayscale、Galaxy、GSR、Pantera、Presto和Wintermute Ventures等12家机构此前发布的2026年加密市场展望。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab32-d4d3-7541-8999-01470e04359f",
+      "published_at": "2026-12-25T11:16:04+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Etherscan将于1月1日停止支持MegaETH区块浏览器及API服务",
+      "summary": "PANews 12月25日消息，据DEGEN NEWS报道，区块浏览器Etherscan将于2027年1月1日7:59（北京时间）停止提供实时区块链MegaETH的区块浏览器服务。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab27-a645-7355-b8a2-aa83570ad6fc",
+      "published_at": "2026-12-25T11:03:52+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "软银5000亿美元数据中心项目融资承压，据悉旗下SB Energy暂停IPO计划",
+      "summary": "PANews 12月25日消息，据金十报道，软银集团创始人孙正义今年3月与美国商务部长特尼克共同为俄亥俄州一座价值5000亿美元的数据中心项目奠基。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab22-c44e-73d1-9ffd-f44a98b03e80",
+      "published_at": "2026-12-25T10:58:32+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "十张图看懂2026链上金融全貌",
+      "summary": "全球金融体系正在向链上迁移。2026年见证了链上金融与整体加密市场走势脱钩，2027年将证明链上金融底层基础设施足够稳健、具备适配能力，并且比传统金融体系更安全。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742803.html",
+      "published_at": "2026-12-25T10:54:58+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "2026 年度大事件回顾：沿着比特币 K 线，重温 AI 狂飙与加密市场跌宕的一年",
+      "summary": "2026 年，究竟是怎么熬过来的？年初还在期待加密牛市，年末却开始怀念年初。这一年，AI 以周为单位进化，世界格局不断重塑，加密市场一次次刷新我们对黑天鹅的认知。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab19-4ffc-7212-8ebc-cad3d56e58b3",
+      "published_at": "2026-12-25T10:48:12+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "当「私钥即资产」不再足够：AI 与量子时代，如何守住自主权？",
+      "summary": "加密行业里常说「币圈一天，人间十年」。 12 月 18 日，imToken 首席科学家 Changwu 在 OFI Open Conversations 首期 Twitter Space 上聊起这句话时，感慨它在两个时期有着截然不同的意味。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214597",
+      "published_at": "2026-12-25T10:47:59+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "某机构从质押中申请赎回90.37万枚HYPE，约合6345万美元",
+      "summary": "PANews 12月25日消息，据链上分析师余烬监测，一个机构通过5个钱包在11小时前从质押中申请赎回903,736枚HYPE（6345万美元）。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2ab02-8333-7384-818d-604774d5ee82",
+      "published_at": "2026-12-25T10:23:18+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "以太坊后量子签名之争：Circle力推ML-DSA，开发者押注哈希签名",
+      "summary": "原创 | Odaily 星球日报（@OdailyChina） 作者｜jk﻿﻿ 量子计算机一旦足够强大，就可能伪造今天区块链使用的数字签名，让资产被冒名转走。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214594",
+      "published_at": "2026-12-25T10:09:58+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-      "published_at": "2026-12-25T04:01:02+08:00"
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "published_at": "2026-12-25T10:01:02+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "6 of the biggest crypto security questions this year",
+      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+      "published_at": "2026-12-25T09:49:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "虚拟货币挖矿释义升级的另一面：算力产能向何处去",
+      "summary": "从“禁止挖矿”到“清除产业能力”：虚拟货币挖矿释义升级与算力产能的AI迁徙。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn//blockchain/3742801.html",
+      "published_at": "2026-12-25T09:36:55+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Pantera Capital：尘封的中本聪比特币 如何化解量子危机",
+      "summary": "比特币的创造者曾通过挖出一百万枚比特币来守护这条网络。在AI与量子计算时代，他或许需要再次出手，通过转移这些比特币来保护它。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742797.html",
+      "published_at": "2026-12-25T09:21:34+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "24H热门币种与要闻｜中美两国同意将贸易休战延长半年至明年7月10号；Onyx公布XCN攻击事件进展，将全额赔偿损失（12月25日）",
+      "summary": "CEX 热门币种 CEX 成交额 Top 10 及 24 小时涨跌幅： BTC：+4.35% ETH：+1.62% SOL：+3.23% XRP：+4.26% ZEC：+13.89% BNB：+1.83% DOGE：+0.48% STRK：+21.04% NEAR：+2.04% HYPE：+2.86% 24 小时涨幅榜单（数据来源为 OKX）： STRK：+20.79% PUMP：+16.20% LIT：+14.34% ZEC：+14.02% BTC：+4.37% XRP：+4.28% XLM：+3.87% ENA：+3.43% SOL：+3.24% HYPE：+2.86% 24 小时币股涨幅榜单（数据来源为 msx.com ）： CAN：+24.83% AGLT：+23.45% EOSE：+18.37% IREX：+15.99% MPU：+13.21% NCTY：+11.34% BTDR：+11.00% MSTX：+10.76% USAR：+10.65% AXTQ：+10.42% 2、链上热门 Meme Top 1（数据来源为 GMGN ）： SKYNET（Solana） — SKYNET 是 Solana 链上的 Meme 币，已上线约三个月，核心叙事为“Anthropic 就是新的天网”，灵感源自电影《终结者》，其官方 X 账号此前发布“42 小时后互联网将关闭”的推文，浏览量约 2600 万次。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214593",
+      "published_at": "2026-12-25T08:39:53+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
+      "summary": "13 days before Christmas in 2010, Satoshi Nakamoto posted a routine software update on the Bitcoin forum. The first five words gave every impression that Bitcoin’s creator would be back.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/",
+      "published_at": "2026-12-25T08:30:53+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Stellar (XLM), XRP and Monero (XMR) Price Analysis for December 25: What Ignites the Comeback?",
+      "summary": "XLM, XRP and XMR are showing signs of stabilization following December's market crash, but declining trading volume and resistance at key moving averages continue to raise doubts about the strength of the recovery.",
+      "source": "U.Today",
+      "url": "https://u.today/price-analysis/stellar-xlm-xrp-and-monero-xmr-price-analysis-for-december-25-what-ignites-the-comeback",
+      "published_at": "2026-12-25T08:01:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
+      "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
+      "published_at": "2026-12-25T07:50:54+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+      "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+      "published_at": "2026-12-25T06:40:48+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
+      "summary": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+      "published_at": "2026-12-25T05:30:14+08:00"
     },
     {
       "category": "政策",
@@ -40,14 +208,6 @@
       "source": "BeInCrypto",
       "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/",
       "published_at": "2026-12-25T03:39:09+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-      "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-      "published_at": "2026-12-25T03:00:37+08:00"
     },
     {
       "category": "政策",
@@ -59,27 +219,11 @@
     },
     {
       "category": "市场",
-      "title": "China Escalates Bitcoin Mining Crackdown",
-      "summary": "More than five years after banning Bitcoin mining, China is now looking to outlaw virtually the entire mining supply chain, including the production, import and even repair of mining machines.",
-      "source": "U.Today",
-      "url": "https://u.today/china-escalates-bitcoin-mining-crackdown",
-      "published_at": "2026-12-25T02:24:24+08:00"
-    },
-    {
-      "category": "市场",
       "title": "The Best AI Large Language Models of 2026",
       "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
       "source": "Decrypt",
       "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
       "published_at": "2026-12-25T02:01:03+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "美股收盘Neocloud、加密概念股普涨，Bitdeer Group涨超10%",
-      "summary": "PANews 12月25日消息，据币安行情，美股收盘，三大指数集体收涨，道指涨约0.67%，标普500涨约0.57%，纳指涨约0.29%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a936-a6ab-7478-aaa5-985650d3658c",
-      "published_at": "2026-12-25T02:01:00+08:00"
     },
     {
       "category": "行情",
@@ -122,30 +266,6 @@
       "published_at": "2026-12-25T01:30:07+08:00"
     },
     {
-      "category": "市场",
-      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-      "published_at": "2026-12-25T01:01:02+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-      "published_at": "2026-12-25T01:00:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Evernode plans to shut down after hack and warns against buying EVR",
-      "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
-      "published_at": "2026-12-25T01:00:00+08:00"
-    },
-    {
       "category": "DeFi",
       "title": "Kamino Says $19M Called Back From Commodity Loans",
       "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available.",
@@ -170,78 +290,6 @@
       "published_at": "2026-12-24T23:41:45+08:00"
     },
     {
-      "category": "行情",
-      "title": "XRP Eyes Biggest Q4 Loss Ever",
-      "summary": "With just seven days left to wrap up December, XRP appears to be on track to score its worst Q4 ever as it has posted massive price losses for the quarter.",
-      "source": "U.Today",
-      "url": "https://u.today/xrp-eyes-biggest-q4-loss-ever",
-      "published_at": "2026-12-24T23:30:38+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "过去24小时全网合约爆仓3.01亿美元，主爆空单",
-      "summary": "PANews 12月24日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓3.01亿美元，其中多单爆仓4094.00万美元，空单爆仓2.60亿美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a8ac-662f-7549-a83d-b293889f24f2",
-      "published_at": "2026-12-24T23:30:00+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "DTCC：目前已有逾100种证券符合代币化条件，较上线初期34种大幅增加",
-      "summary": "PANews 12月24日消息，据The Defiant报道，美国存托信托与结算公司（DTCC）表示，目前已有超过100种证券符合其代币化服务（DTS）的转换条件，较10月28日正式上线时的34种大幅扩容。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a8aa-706c-7431-babe-336b2e6fc6be",
-      "published_at": "2026-12-24T23:27:51+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "ETH突破1600美元，日内涨幅 6.62%",
-      "summary": "PANews 12月24日消息，欧易OKX行情显示，ETH刚刚突破1600美元，现报1600.39美元/枚，日内涨幅 6.62%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a89c-2d61-74e6-9eba-01024248a353",
-      "published_at": "2026-12-24T23:12:17+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "数据：STRK现货近1小时一度涨近8%，24小时涨逾18%",
-      "summary": "PANews 12月24日消息，据OKX行情数据，STRK/USDT现货价格从22:00分钟线收盘价0.0598 USDT上涨至22:54的最高价0.06447 USDT，涨幅约7.81%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a893-38f5-7739-809f-30229f743304",
-      "published_at": "2026-12-24T23:02:30+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BTC突破49000美元，日内涨幅 4.99%",
-      "summary": "PANews 12月24日消息，欧易OKX行情显示，BTC刚刚突破49000美元，现报49005.60美元/枚，日内涨幅 4.99%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a889-e097-71ab-90f1-609d54ec7d61",
-      "published_at": "2026-12-24T22:52:17+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "'Shibarium’s Fine': SHIB Developer Reveals Why Some Wallet Transfers Are Stuck",
-      "summary": "Shiba Inu ecosystem developer has addressed concerns surrounding Shibarium, confirming that the network remains fine.",
-      "source": "U.Today",
-      "url": "https://u.today/shibariums-fine-shib-developer-reveals-why-some-wallet-transfers-are-stuck",
-      "published_at": "2026-12-24T22:50:20+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "特朗普“金卡”移民计划遇冷：共收到88份申请，仅3份获批",
-      "summary": "PANews 12月24日消息，据《新闻周刊》报道，美国联邦政府向哥伦比亚特区联邦地区法院提交的诉讼材料显示，截至8月20日，美国公民及移民服务局（USCIS）共收到88份“金卡”申请，其中仅3份获批。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a87d-343c-755b-9566-db7a7cd31a1b",
-      "published_at": "2026-12-24T22:38:27+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Gunzilla Games称正遭受网络攻击，已临时暂停Off The Grid及GUNZ区块链等全部服务",
-      "summary": "PANews 12月24日消息，Off The Grid开发商Gunzilla Games在官方X发布声明称，公司目前正遭受网络攻击。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2a872-8036-7126-b6d3-8288f4e11ac6",
-      "published_at": "2026-12-24T22:26:45+08:00"
-    },
-    {
       "category": "政策",
       "title": "特朗普准备否决MATCH法案：预测市场押注概率升至65%",
       "summary": "特朗普接连放话否决芯片出口管制法案，预测市场押注否决的概率单日跳升至65%，但他尚未明确表态。",
@@ -250,44 +298,12 @@
       "published_at": "2026-12-24T22:20:12+08:00"
     },
     {
-      "category": "项目",
-      "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
-      "summary": "The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
-      "published_at": "2026-12-24T22:14:14+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
-      "summary": "The roster has grown from 34 at launch. Participating firms can convert eligible positions they hold at DTC into tokens that move only between registered wallets.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
-      "published_at": "2026-12-24T22:10:37+08:00"
-    },
-    {
       "category": "政策",
       "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "published_at": "2026-12-24T22:01:02+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Scroll DAO Approves Pivot to Private AI Network",
-      "summary": "Scroll plans to upgrade on Jan. 6, 2027.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
-      "published_at": "2026-12-24T21:11:15+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
-      "summary": "[PRESS RELEASE – Des Moines, Iowa, December 24th, 2026] Nx gives stablecoins safe passage across 30 blockchains, and gives ecosystems a design they can use Brale announced the launch of Nx, a protocol that clears",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
-      "published_at": "2026-12-24T21:01:07+08:00"
     },
     {
       "category": "政策",
@@ -304,22 +320,6 @@
       "source": "金色财经",
       "url": "https://www.jinse.com.cn/blockchain/3742782.html",
       "published_at": "2026-12-24T19:51:44+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "XRP Community Reacts to Evernode Hack Shutdown, Ripple’s Schwartz Calls It ‘a Punch in the Gut’",
-      "summary": "After hackers drained 2.68 million EVR tokens, Ripple CTO Emeritus David Schwartz offered support as XRP-linked Evernode plans a full network reset.",
-      "source": "U.Today",
-      "url": "https://u.today/xrp-community-reacts-to-evernode-hack-shutdown-ripples-schwartz-calls-it-a-punch-in-the-gut",
-      "published_at": "2026-12-24T19:19:10+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "2026跨年资产回顾：比特币腰斩、黄金承压，美股为何上涨？",
-      "summary": "2026 年，全球三类代表性资产走出了截然不同的行情：美股保持上涨，黄金年内回撤，比特币跌幅接近一半。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214590",
-      "published_at": "2026-12-24T19:16:44+08:00"
     }
   ]
 }
