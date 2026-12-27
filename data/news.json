@@ -1,29 +1,125 @@
 {
-  "updated_at": "2026-12-27T03:51:33+08:00",
+  "updated_at": "2026-12-27T11:48:07+08:00",
   "items": [
     {
       "category": "市场",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "published_at": "2026-12-27T03:09:56+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
-      "summary": "While Bitcoin has lost 19% of its value over the past 30 days, Hyperliquid (HYPE) has gained more than 11%.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/",
-      "published_at": "2026-12-27T03:02:09+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "数据：Deribit比特币圣诞期权交割价49697美元，5万美元以上看涨期权归零",
-      "summary": "PANews 12月27日消息，据Bitcoin News报道，Deribit比特币圣诞期权交割价定为49697美元，50000美元及以上的看涨期权全部作废。",
+      "title": "Meme日报，一图了解过去24小时热门Meme（2026.12.27）",
+      "summary": "盘点过去24小时热门Meme：Solana Top10成交额达1293.8万美元，Freenet以327万美元居首；",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b3b8-dbf9-730b-82f3-88d672adfb55",
-      "published_at": "2026-12-27T02:59:21+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2b599-6608-7031-8180-e9f7d67d3fbd",
+      "published_at": "2026-12-27T11:44:18+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "一周代币解锁：一代妖币BTW开始解锁",
+      "summary": "Falcon Finance 项目推特： https://x.com/falconfinance 项目官网： https://falcon.finance/ 本次解锁数量：2.1亿枚 本次解锁金额：约831万美元 Falcon Finance 是一个去中心化协议，旨在作为通用抵押基础设施，用于铸造合成资产并产生收益。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214617",
+      "published_at": "2026-12-27T11:39:32+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Google Antigravity上线云端一键部署功能，支持免信用卡免费托管10个应用",
+      "summary": "PANews 12月27日消息，Google DeepMind工程高级总监、Antigravity负责人Varun Mohan在X平台宣布，Antigravity用户现可直接通过Google Cloud上的远程智能体（Remote Agents）一键部署并发布应用。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b590-91e8-7710-8db4-580b4e3ec848",
+      "published_at": "2026-12-27T11:34:40+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "下周必关注｜币安服务主体迁移至不丹；Drift等多家项目将于年底关停（12.28-1.3）",
+      "summary": "下周重点预告 12 月 30 日 Metaplanet 将于 12 月 30 日召开延期股东大会 ；",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214616",
+      "published_at": "2026-12-27T11:33:04+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "数据：Metaplanet关联钱包收到约2272枚BTC，价值约1.12亿美元",
+      "summary": "PANews 12月27日消息，据Onchain Lens监测，标记为Metaplanet的钱包收到约2272枚BTC，价值约1.12亿美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b582-7a20-72d9-9ede-a2d4dcb69bea",
+      "published_at": "2026-12-27T11:19:16+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "数据：USDC占Solana链上稳定币总市值的48.64%，近30天市值减少3.62亿美元",
+      "summary": "PANews 12月27日消息，据DefiLlama数据，Solana链上稳定币总市值为124.87亿美元，近30天增长0.47%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b55e-4859-7756-8015-9bd9829a65c6",
+      "published_at": "2026-12-27T10:39:44+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "马斯克：SpaceX将向首轮发放后才认领账户的美国儿童补发2股SpaceX股票",
+      "summary": "PANews 12月27日消息，马斯克（Elon Musk）发帖称，对于上周首轮股票发放完成后才完成账户认领的美国儿童，SpaceX将尽快向每人转入2股SpaceX股票。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b553-cdbf-7643-aeae-8e18653eb683",
+      "published_at": "2026-12-27T10:28:17+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "昨夜今晨重要资讯（12月26日-12月27日）",
+      "summary": "Arthur Hayes：不打算长期持有HYPE，目标是赚取稳定币并买入BTCBitMEX联合创始人Arthur Hayes在Kevin Follonier最新一期访谈中表示，Hyperliquid的手续费收入和竞争优势正在增长，美国股票延长交易时间也有望进一步提升HIP-3市场流动性，但他并不打算长期持有HYPE，也不在意长期持有者最终获得更高收益，因为这并非自己的投资策略。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b539-e6a9-719c-b1e4-e552b1a2828f",
+      "published_at": "2026-12-27T10:10:52+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "数据：BIGTIME现货再度拉升，约9分钟内一度涨逾30%",
+      "summary": "据OKX行情数据，BIGTIME/USDT现货价格早间冲高回落后再度拉升，由9:50的分钟线收盘价0.005129 USDT上涨至9:59最高价0.006715 USDT，涨幅约30.92%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2b53e-9e7c-75a2-b15d-0b8447e68401",
+      "published_at": "2026-12-27T10:05:09+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Coinbase圣诞劫：黑客34分钟偷走一个季度的营业利润？",
+      "summary": "原创 | Odaily 星球日报（ @OdailyChina ） 作者 | Asher（ @Asher_ 0210 ） 今年的圣诞节，Coinbase 安全团队恐怕过得并不轻松。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214615",
+      "published_at": "2026-12-27T09:58:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Zcash Sees 999% Spot Netflow Plunge as Seller Mystery Deepens",
+      "summary": "Zcash spot net inflow drops 999%, with an interesting divergence seen in the spot and futures markets.",
+      "source": "U.Today",
+      "url": "https://u.today/zcash-sees-999-spot-netflow-plunge-as-seller-mystery-deepens",
+      "published_at": "2026-12-27T09:00:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "American workers are producing more wealth while their pay buys less",
+      "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+      "published_at": "2026-12-27T07:00:08+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
+      "summary": "Five years after Beijing's first sweeping crackdown, the country still hosts an estimated 110 EH/s of Bitcoin hash rate.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
+      "published_at": "2026-12-27T06:39:35+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades",
+      "summary": "Shiba Inu exchange activity begins to grow weak as bull traders appear to be relenting after the massive Christmas rally began to cool.",
+      "source": "U.Today",
+      "url": "https://u.today/only-2-billion-shib-in-24-hours-shiba-inu-demand-slows-as-christmas-rally-fades",
+      "published_at": "2026-12-27T05:53:00+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
+      "summary": "South Korea's largest publicly listed BTC holder just outlined plans to exit the market entirely. Here's its full story.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
+      "published_at": "2026-12-27T04:20:12+08:00"
     },
     {
       "category": "行情",
@@ -32,30 +128,6 @@
       "source": "CryptoPotato",
       "url": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/",
       "published_at": "2026-12-27T02:34:30+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-      "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-      "published_at": "2026-12-27T02:30:29+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Coinbase经济损失约8600万美元，超上季度营业利润",
-      "summary": "PANews 12月27日消息，据The Block报道，Coinbase在圣诞节日期间遭黑客攻击，估计损失8600万美元，超过其上季度营业利润。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b392-925a-72ff-98ac-8498f5c58dc7",
-      "published_at": "2026-12-27T02:17:30+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-      "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-      "published_at": "2026-12-27T02:12:39+08:00"
     },
     {
       "category": "政策",
@@ -74,14 +146,6 @@
       "published_at": "2026-12-27T01:30:27+08:00"
     },
     {
-      "category": "项目",
-      "title": "Aptos：ML-DSA-44已在devnet上线",
-      "summary": "PANews12月27日消息，Aptos发文称，ML-DSA-44现已在Aptos devnet上线，作为NIST基于格的抗量子签名标准（FIPS 204），为用户账户提供抗量子签名选项。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b34d-cebd-7755-9d11-7b94835c7d58",
-      "published_at": "2026-12-27T01:02:26+08:00"
-    },
-    {
       "category": "市场",
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
@@ -98,36 +162,12 @@
       "published_at": "2026-12-27T00:59:32+08:00"
     },
     {
-      "category": "市场",
-      "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next?",
-      "summary": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
-      "published_at": "2026-12-27T00:45:34+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-      "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-      "published_at": "2026-12-27T00:30:55+08:00"
-    },
-    {
       "category": "行情",
       "title": "'Nothing Ever Happens': BTC Creator Satoshi Nakamoto's Odds Hit 99% on Polymarket",
       "summary": "Bitcoin mystery to continue into 2027 as Polymarket puts Satoshi Nakamoto odds at 99%.",
       "source": "U.Today",
       "url": "https://u.today/nothing-ever-happens-btc-creator-satoshi-nakamotos-odds-hit-99-on-polymarket",
       "published_at": "2026-12-27T00:30:54+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Curve：已修复旧版资金池安全问题，FPI/FRAX池此前损失约5.5万美元",
-      "summary": "PANews 12月27日消息，Curve Finance官方发文称，近期发现并处理了数项安全问题。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b317-7a91-7098-8aa8-e6bdf9aa9b10",
-      "published_at": "2026-12-27T00:03:10+08:00"
     },
     {
       "category": "政策",
@@ -139,35 +179,11 @@
     },
     {
       "category": "行情",
-      "title": "BitMart创始人指责清算人延误资产转移导致近期被盗，称其应负全责",
-      "summary": "PANews 12月26日消息，已宣布关停并正推进重组清算的加密交易平台BitMart创始人Sheldon Xia发文称：“BitMart在12月8日就发布了公告，要进行资产转移保全，也明确说了会保留记录。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b2fa-5d08-762f-890f-edf3a7c65e79",
-      "published_at": "2026-12-26T23:31:21+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "过去24小时全网合约爆仓1.25亿美元，多空双爆",
-      "summary": "PANews 12月26日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.25亿美元，其中多单爆仓7024.42万美元，空单爆仓5427.93万美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b2f9-1efa-751e-9524-51893aa96ea1",
-      "published_at": "2026-12-26T23:30:00+08:00"
-    },
-    {
-      "category": "行情",
       "title": "Another December in the Red for DOGE: Dogecoin’s Christmas Rally Fails to Save This December",
       "summary": "Dogecoin price has reversed from the recent high posted during its Christmas rally, increasing its chances of posting another December loss.",
       "source": "U.Today",
       "url": "https://u.today/another-december-in-the-red-for-doge-dogecoins-christmas-rally-fails-to-save-this-december",
       "published_at": "2026-12-26T23:25:11+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Adam Back提议比特币后量子升级引入可选签名切换机制",
-      "summary": "PANews 12月26日消息，Blockstream联合创始人Adam Back针对比特币抗量子升级争议提出折中方案表示，部分用户希望采用secp256k1与SHRINCS组合，但他认为，这种方案需要额外增加17 vB（60 WU）的交易数据空间，考虑到其复杂性和安全性，这一成本并不划算。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b2c5-7603-70eb-9da4-a1e2a5dea318",
-      "published_at": "2026-12-26T22:33:34+08:00"
     },
     {
       "category": "行情",
@@ -178,28 +194,12 @@
       "published_at": "2026-12-26T22:33:05+08:00"
     },
     {
-      "category": "行情",
-      "title": "分析：比特币突破两周收窄震荡区间，若持续站上5.1万美元或重回看涨趋势",
-      "summary": "PANews 12月26日消息，链上数据分析平台Glassnode发文称，比特币目前处于近期震荡区间上沿。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2b2ae-c146-7416-a2dd-ef899608e225",
-      "published_at": "2026-12-26T22:08:46+08:00"
-    },
-    {
       "category": "DeFi",
       "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
       "summary": "The Dec. 31 cutoff leaves firms on the hook for Thursday’s margin without the collateral they transfer for the weekend.",
       "source": "CryptoSlate",
       "url": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
       "published_at": "2026-12-26T22:06:51+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
-      "summary": "XRP rebound hopes return as traders add $80.4 million in 24 hours. The last jump this big came before a 27% drop.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/xrp-open-interest-80-million-rebound/",
-      "published_at": "2026-12-26T21:19:41+08:00"
     },
     {
       "category": "政策",
@@ -240,14 +240,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
       "published_at": "2026-12-26T05:50:46+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Finland’s plan to automate crypto taxes has one big problem",
-      "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
-      "published_at": "2026-12-26T04:30:24+08:00"
     },
     {
       "category": "项目",
@@ -312,6 +304,14 @@
       "source": "Odaily",
       "url": "https://www.odaily.news/zh-CN/post/5214607",
       "published_at": "2026-12-25T16:33:07+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "published_at": "2026-12-25T10:01:02+08:00"
     },
     {
       "category": "项目",
