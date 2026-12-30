@@ -1,229 +1,205 @@
 {
-  "updated_at": "2026-12-30T00:08:36+08:00",
+  "updated_at": "2026-12-30T12:30:21+08:00",
   "items": [
     {
       "category": "行情",
-      "title": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
-      "summary": "Bitcoin could face its biggest internal conflict in years, while Zcash and Parallel emerge as potential outperformers against BTC.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-faces-a-major-civil-war-altcoins-could-surge-haseeb-qureshi-warns-of-a-chaotic-2027/",
-      "published_at": "2026-12-30T00:03:03+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "vLLM-Omni Adds MiniCPM-o 5.5 With Native Duplex Tool Calling",
-      "summary": "The model’s weights are public under Apache 2.0. The vLLM-Omni guide uses two 80 GB H100 GPUs to serve live speech and tool calls.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/vllm-omni-adds-minicpm-o-5-5-with-native-duplex-tool-calling",
-      "published_at": "2026-12-30T00:02:07+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "IonQ to Join S&P MidCap 400; Rigetti Delivers in India",
-      "summary": "Both quantum computing stocks rose Tuesday. IonQ is set to replace Equitable Holdings, while Rigetti says its customer accepted a 108-qubit machine in Bengaluru.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/technology/ionq-to-join-s-p-midcap-400-rigetti-delivers-in-india",
-      "published_at": "2026-12-30T00:01:56+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "字节跳动正式推出SeedWorld世界模型，已开放企业邀测",
-      "summary": "PANews 12月29日消息，据IT之家报道，字节跳动正式推出可编程世界模型SeedWorld，目前SeedWorld 1.0 Preview已面向受邀企业合作伙伴开放，官方项目主页同步上线并提供候补名单入口，后续将逐步扩大开放范围。",
+      "title": "华尔街早报：5%美债与“死亡交叉”双杀！谷歌代码失窃引爆网安狂潮，华尔街告别“圣诞幻想”",
+      "summary": "Mag 7全线收跌，标普500与道指同现“死亡交叉”，投机资金连续41周押注美元上涨，55.2%市场人士将“重大网络攻击”视为2027年金融稳定的头号风险（去年仅7%），10年期美债收益率触及5.105%。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c281-dbd1-7316-bb05-d2a1e7535397",
-      "published_at": "2026-12-29T23:53:40+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Injective推出首个公开后量子测试网Frontier",
-      "summary": "PANews 12月29日消息，Injective在X平台发帖称，已正式推出首个公开后量子测试网Injective Frontier，所有活跃验证者均支持经典与后量子双签名。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c281-46ff-7027-8567-4f29892a53b0",
-      "published_at": "2026-12-29T23:53:01+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Injective Opens Frontier, Its Post-Quantum Testnet",
-      "summary": "Users can try changing signing keys without moving assets or closing positions. Injective says all active Frontier validators supported both signature schemes at launch.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
-      "published_at": "2026-12-29T23:45:35+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Starknet社区以94.08%的支持率赞成L1采用PoW及比特币合并挖矿设计",
-      "summary": "PANews 12月29日消息，Starknet官方治理页面显示，关于Starknet L1共识及最终性设计的社区投票已结束，共150票参与，赞成、反对和弃权的投票权重占比分别为94.08%、3.34%和2.59%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c277-12e1-76ca-bf0b-e7fcd5b45586",
-      "published_at": "2026-12-29T23:41:53+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2c531-399c-7070-a15b-54f63e71358b",
+      "published_at": "2026-12-30T12:19:00+08:00"
     },
     {
       "category": "行情",
-      "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
-      "summary": "The Italian consortium was pursuing a large gigafactory project under an EU program designed to buy AI computing time with public funds.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
-      "published_at": "2026-12-29T23:33:47+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Conflux发布v3.3.0主网硬分叉升级，节点须在2027年1月8日前完成更新",
-      "summary": "PANews 12月29日消息，Conflux 官方宣布现已发布 v3.3.0 网络升级版本，包含重要安全修复、Core Space 与 eSpace 协议改进、RPC 修复，以及节点性能与稳定性提升。",
+      "title": "代币化黄金持有量较2024年底增至近3倍，Tether Gold占比达66%",
+      "summary": "PANews 12月30日消息，据unfolded数据，代币化黄金持有量已增至126万盎司，较2024年底的45万盎司增至约2.8倍，并于2026年11月5日达到127万盎司的历史高点。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c26e-70fc-77cf-8d4b-8eb8ab8c50a5",
-      "published_at": "2026-12-29T23:32:27+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2c51c-eee6-7797-82ab-9bb02218e198",
+      "published_at": "2026-12-30T12:02:17+08:00"
     },
     {
       "category": "市场",
-      "title": "Starknet Poll Favors Bitcoin Mining for New Chain",
-      "summary": "Bitcoin miners could earn STRK using the same computing work. The non-binding poll does not authorize a launch or change how Starknet settles transactions today.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
-      "published_at": "2026-12-29T23:30:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "过去24小时全网合约爆仓2.35亿美元，多空双爆",
-      "summary": "PANews 12月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.35亿美元，其中多单爆仓1.12亿美元，空单爆仓1.22亿美元。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c26c-31b4-7418-9032-84acfb9bda82",
-      "published_at": "2026-12-29T23:30:00+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Solana Lender Save to Shut Down, Citing AI Security Risks",
-      "summary": "Save told borrowers to repay before Jan. 12, 2027.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/solana-lender-save-to-shut-down-citing-ai-security-risks",
-      "published_at": "2026-12-29T23:29:32+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "India Says It Has No Plan for a Full Crypto Exchange Rulebook",
-      "summary": "Platforms serving India still face anti-money-laundering rules. A 30% tax on crypto gains and 1% withholding on covered transfers remain in place.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/india-says-it-has-no-plan-for-a-full-crypto-exchange-rulebook",
-      "published_at": "2026-12-29T23:28:01+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Zakura推出Zcash抗量子方案Hinoki，拟用于NU9升级",
-      "summary": "PANews 12月29日消息，Zcash全节点团队Zakura在X平台发帖称，推出拟用于NU9升级的抗量子zk-SNARK方案Hinoki，并获Zcash官方转发。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c269-8c38-77d9-aa3c-57877dc8284a",
-      "published_at": "2026-12-29T23:27:06+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "OpenAI等5家科技巨头CEO同意2月9日赴美国会就AI安全作证",
-      "summary": "PANews 12月29日消息，据《纽约时报》报道，美国众议院能源与商业委员会表示，OpenAI首席执行官Sam Altman、Anthropic首席执行官Dario Amodei、谷歌首席执行官Sundar Pichai、Meta首席执行官Mark Zuckerberg以及SpaceX首席执行官马斯克等5家科技巨头高管已同意于明年2月9日出席听证会作证。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c269-8ae9-75e3-a45d-4d28a4749a9c",
-      "published_at": "2026-12-29T23:27:06+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-      "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-      "published_at": "2026-12-29T23:25:32+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "巴西交易所Brasil Bitcoin确认钱包遇袭并暂停平台访问",
-      "summary": "PANews 12月29日消息，据多家媒体报道，巴西加密货币交易所Brasil Bitcoin已确认其加密钱包发生安全事件，并暂时中止平台访问。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c266-7cc1-70d1-ba61-4e48e1dc0d1e",
-      "published_at": "2026-12-29T23:23:46+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "韩国FSC拟要求新上币项目披露后量子安全评估并收紧钱包规则",
-      "summary": "PANews 12月29日消息，据Decrypt报道，韩国金融委员会（FSC）计划推进自律监管措施，对加密交易所新上币项目进行后量子安全检查，并实施更严格的钱包管理规则。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c266-27aa-779f-9a1f-2638b6a77b1f",
-      "published_at": "2026-12-29T23:23:24+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "BTC跌破48000美元，日内下跌 1.15%",
-      "summary": "PANews 12月29日消息，欧易OKX行情显示，BTC刚刚跌破48000美元，现报47995.10美元/枚，日内下跌 1.15%。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2c265-347d-7099-92a8-3859ed97665f",
-      "published_at": "2026-12-29T23:22:22+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Mercado Bitcoin Reopens Crypto Withdrawals After Hack",
-      "summary": "External wallet transfers resumed Dec. 17 for assets already back in trading.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-reopens-crypto-withdrawals-after-hack",
-      "published_at": "2026-12-29T23:19:41+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Initia Shuts Down Layer 1, Plans INIT Move to Ethereum",
-      "summary": "Initia hopes to open asset claims later in January 2027. The foundation’s plan to cover the verified Dec.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/initia-shuts-down-layer-1-plans-init-move-to-ethereum",
-      "published_at": "2026-12-29T23:16:59+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January",
-      "summary": "BlackRock and Fidelity led a $449 million return to spot Bitcoin ETFs just before January, which averages an 8.52% gain for Bitcoin.",
-      "source": "U.Today",
-      "url": "https://u.today/bitcoin-extends-449-million-etf-inflow-streak-ahead-of-evergreen-january",
-      "published_at": "2026-12-29T23:09:30+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
-      "published_at": "2026-12-29T23:00:00+08:00"
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+      "published_at": "2026-12-30T11:58:16+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "美股日报｜标普现死亡交叉，纳指跌0.62%，AI担忧叠加美债收益率上行，美光七连跌，领跌科技股（12月30日）",
+      "summary": "一、头条 美股连续第二日收跌，标普 500 与道指同日出现\"死亡交叉\"。 标普 500 跌 0.35%至 7,393.40 点，纳指跌 0.62%至 24,936.33 点，道指跌 0.05%至 50,455.94 点；",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214661",
+      "published_at": "2026-12-30T11:51:34+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BTC跌破48000美元，日内下跌 0.59%",
+      "summary": "PANews 12月30日消息，欧易OKX行情显示，BTC刚刚跌破48000美元，现报47996.20美元/枚，日内下跌 0.59%。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2c513-1446-7095-99c0-88985f407075",
+      "published_at": "2026-12-30T11:51:31+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "火币HTX首席分析师：2027年或成比特币吸筹年，V型反转可能性较低",
+      "summary": "PANews 12月30日消息，比特币大概率将录得历史上首次连续两年收跌，美国现货比特币ETF年内累计净流出约74亿美元，与此前两年逾560亿美元的净流入形成鲜明对比。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2c512-c0c3-77a0-895c-183d398e6344",
+      "published_at": "2026-12-30T11:51:10+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "数据：Gate USD 本位永续合约持仓量达 49.97 亿美元，位居全球 CEX 第二",
+      "summary": "PANews 12月30日消息，据 DefiLlama 最新数据，全球中心化交易所 USD 本位永续合约持仓量排名前二的分别为：Binance（238.31 亿美元）及 Gate（49.97 亿美元）。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2c512-5768-7259-91e1-3843018c6834",
+      "published_at": "2026-12-30T11:50:43+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "期货抬轿，Coinbase接盘，谁在支撑BTC的反弹？",
+      "summary": "原文来自 Glassnode 编译｜速递侠@Odaily星球日报﻿ 摘要 比特币突破不断收窄的 12 月区间，测试 5.1 万美元附近的阻力，随后回落至 4.8 万美元，仍守在崩盘后区间的上半段。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214662",
+      "published_at": "2026-12-30T11:47:34+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "当“永续”撞上“证券”：股票永续合约如何撕开美国金融监管深层裂痕",
+      "summary": "纽约联邦地区法官下达禁令，让刚刚落地不足两月的单只股票永续期货戛然而止。当一种同时带有期货与证券双重基因的衍生品出现在市场上，谁有权说可以，谁又有权说不可以？",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742997.html",
+      "published_at": "2026-12-30T11:44:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Metaplanet股东批准资本金及资本准备金削减议案，资本金降至1日元",
+      "summary": "PANews 12月30日消息，日本上市的比特币财库公司Metaplanet发布公告称，公司于当日举行的临时股东大会延期会议通过了资本金及资本准备金削减议案，决议内容与原提案一致。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2c50c-059a-7415-a24c-cf6a39766d0b",
+      "published_at": "2026-12-30T11:43:49+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Samsung Shares Head for Worst Quarter Since 2000",
+      "summary": "The stock fell about 35% from its September close, even as Samsung's latest earnings showed record profits for its memory business.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
+      "published_at": "2026-12-30T11:43:13+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug",
+      "summary": "The exchange says it patched the flaw after an attacker withdrew company funds against deposits Coinbase never received. No customer funds were affected, it said.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
+      "published_at": "2026-12-30T11:37:11+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "韩国叫停Naver以113亿美元估值收购Upbit运营商Dunamu的交易",
+      "summary": "PANews 12月30日消息，据CNA报道，韩国公平交易委员会否决了Naver旗下金融子公司Naver Financial通过换股方式收购Upbit运营商Dunamu的计划，此次交易对Dunamu的估值约为15.1万亿韩元（约113亿美元）。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2c4f4-7b49-744e-b0f5-f6e072ee0890",
+      "published_at": "2026-12-30T11:18:06+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BiyaPay上线“2026年度交易人格”活动，8种画像揭秘加密用户众生相",
+      "summary": "岁末年初，数字资产市场总是伴随着剧烈的波动与无限的遐想。在加密世界这个24小时不打烊的超级秀场里，K线的起起伏伏不仅是价格的博弈，更是千万人心态与性格的缩影。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214660",
+      "published_at": "2026-12-30T11:14:15+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+      "summary": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+      "published_at": "2026-12-30T11:10:35+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "联邦法院冻结CFTC永续合约批准，美国加密危险了？",
+      "summary": "原创｜Odaily 星球日报（ @OdailyChina ） 作者｜Wenser（ @wenser 2010 ） 美国永续合约的合规化进程，刚刚踩下一脚急刹车。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214659",
+      "published_at": "2026-12-30T11:04:39+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
+      "published_at": "2026-12-30T09:54:18+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "Claude collected hardware serial numbers and VPN information in fraud detection tests",
+      "summary": "The company says it is deleting device data separately and will keep information where required by law. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/",
+      "published_at": "2026-12-30T09:40:17+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Gold Could See a $5 Billion Buying Spree in January. Will It End the Crash?",
+      "summary": "Gold price rose in January after 5 of its last 6 losing years. See why a Fed rate hike could test that pattern in 2027.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/gold-price-january-2027-outlook/",
+      "published_at": "2026-12-30T09:28:06+08:00"
     },
     {
       "category": "DeFi",
-      "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
-      "summary": "Bitcoin Magazine How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk SALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks,",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
-      "published_at": "2026-12-29T22:30:00+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-      "summary": "Bitcoin Magazine Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline Vietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan.",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-      "published_at": "2026-12-29T22:15:00+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Is Buying the Bitcoin Dip a Myth? VanEck Ran the Numbers on Five Crashes",
-      "summary": "Bitcoin (BTC) just had one of its fastest crashes in years, followed by one of its strongest rebounds. Matthew Sigel of VanEck says the bounce is the wrong thing to watch.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/is-buying-bitcoin-dip-a-myth/",
-      "published_at": "2026-12-29T22:00:00+08:00"
+      "title": "2027年链上收益的五大新兴趋势",
+      "summary": "金库评级、新型抵押品、固定利率借贷、全新赎回机制以及更完善的流动性信息披露，可能成为2027年链上收益的五大新兴趋势。",
+      "source": "金色财经",
+      "url": "https://www.jinse.com.cn/blockchain/3742990.html",
+      "published_at": "2026-12-30T09:07:37+08:00"
     },
     {
       "category": "项目",
-      "title": "Binance Alerts Ethereum L2 Users Ahead of January 2027 Deadline: Reason",
-      "summary": "Binance wallet issues heads-up as Ethereum Layer 2 network prepares major network change.",
-      "source": "U.Today",
-      "url": "https://u.today/binance-alerts-ethereum-l2-users-ahead-of-january-2027-deadline-reason",
-      "published_at": "2026-12-29T21:55:05+08:00"
+      "title": "CZ最新专访：我致富太快，跳过了炫富阶段",
+      "summary": "原文标题： 币圈首富：你努力一辈子，是为了让自己快乐，还是让别人羡慕？",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214657",
+      "published_at": "2026-12-30T08:54:56+08:00"
     },
     {
-      "category": "政策",
-      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "summary": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec.",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "published_at": "2026-12-29T21:45:00+08:00"
+      "category": "行情",
+      "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+      "summary": "LlamaRisk’s plan would lower the liquidation threshold for affected Ethereum loans to 93.5%, below StakeWise’s documented 94.5% exit trigger.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+      "published_at": "2026-12-30T08:10:12+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Could Litecoin (LTC) Become the Hidden Gem of 2027?",
+      "summary": "Litecoin's nearly 40% rebound from its December low has made it one of the market's strongest performers, raising questions about whether its momentum, upcoming halving and network developments could make LTC a surprise",
+      "source": "U.Today",
+      "url": "https://u.today/opinions/could-litecoin-ltc-become-the-hidden-gem-of-2027",
+      "published_at": "2026-12-30T08:01:00+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "White House Calls for Security Missions Near the Moon",
+      "summary": "The strategy calls for offensive and defensive space operations, an AI-enabled military network and more capacity at US spaceports.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/technology/white-house-calls-for-security-missions-near-the-moon",
+      "published_at": "2026-12-30T06:51:40+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment",
+      "summary": "\"Etherfather\" is facing another courtroom battle, this time over KIMCHI coin, following his four-year prison sentence in the CATFI case.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/from-catfi-to-kimchi-crypto-influencer-etherfather-faces-another-fraud-indictment/",
+      "published_at": "2026-12-30T06:50:57+08:00"
     },
     {
       "category": "行情",
@@ -231,95 +207,119 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2026-12-29T21:28:28+08:00"
+      "published_at": "2026-12-30T06:19:46+08:00"
     },
     {
       "category": "行情",
-      "title": "Bitcoin Price Rebound Looks Strong, but History Puts the Real Rally Months Away",
-      "summary": "Bitcoin's rebound is about 18% off its low, but VanEck data shows bigger gains came 6 to 12 months later.",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-rebound-history-rally-months-away/",
-      "published_at": "2026-12-29T21:27:18+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-      "summary": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-      "published_at": "2026-12-29T21:15:00+08:00"
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+      "published_at": "2026-12-30T06:12:43+08:00"
     },
     {
       "category": "DeFi",
-      "title": "Minotaurus Outlines MTAUR Tokenomics and Supply Distribution",
-      "summary": "[PRESS RELEASE – Victoria, Republic of Seychelles, December 29th, 2026] Minotaurus has outlined the tokenomics of its MTAUR utility token, detailing its supply allocation, distribution categories, and vesting structure",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/minotaurus-outlines-mtaur-tokenomics-and-supply-distribution/",
-      "published_at": "2026-12-29T20:55:51+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-      "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers",
-      "published_at": "2026-12-29T20:51:46+08:00"
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+      "published_at": "2026-12-30T05:59:45+08:00"
     },
     {
       "category": "政策",
-      "title": "OKX Star 年终信：穿越喧嚣，构建下一代金融",
-      "summary": "1. 又是充满挑战的一年 对加密行业而言，2026 年又是充满挑战的一年。 《CLARITY 法案》未能在美国参议院的关键表决中取得进展。",
-      "source": "Odaily",
-      "url": "https://www.odaily.news/zh-CN/post/5214655",
-      "published_at": "2026-12-29T20:35:53+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
-      "published_at": "2026-12-29T20:11:54+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-      "published_at": "2026-12-29T20:01:46+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "链上起底o1套现2750万美元：多签清仓近1亿枚代币 空投疑沦为洗盘工具",
-      "summary": "链上数据显示，o1_exchange代币O一周内从1.43美元暴跌至0.17美元，近1亿枚多签筹码经28个钱包拆单抛售套现逾2750万美元，96%空投疑流向关联地址。",
-      "source": "金色财经",
-      "url": "https://www.jinse.com.cn/blockchain/3742963.html",
-      "published_at": "2026-12-29T19:46:56+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
-      "published_at": "2026-12-29T18:35:56+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
-      "published_at": "2026-12-29T17:42:18+08:00"
+      "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
+      "summary": "Validators still unregistered at Izar could face a forced exit under draft rules. The proposal requires no action from stETH holders.",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
+      "published_at": "2026-12-30T05:40:52+08:00"
     },
     {
       "category": "市场",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "published_at": "2026-12-30T05:36:03+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+      "published_at": "2026-12-30T05:25:13+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+      "summary": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
+      "published_at": "2026-12-30T05:08:15+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+      "published_at": "2026-12-30T04:35:54+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "HYPE Plunges as US Judge Orders Halt to Stock Perps Trading",
+      "summary": "Hyperliquid's HYPE token has plunged below $65 following a U.S. court ruling that casts doubt on the CFTC's authority to approve stock perpetuals.",
+      "source": "U.Today",
+      "url": "https://u.today/hype-plunges-as-us-judge-orders-halt-to-stock-perps-trading",
+      "published_at": "2026-12-30T04:19:43+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+      "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+      "published_at": "2026-12-30T03:50:17+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+      "summary": "The DAO’s treasury wallet moved funds to Aave’s recovery wallet, but the Ethereum lending pool still showed a 52,964 WETH shortfall on Dec. 29.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall",
+      "published_at": "2026-12-30T02:11:17+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+      "summary": "Lido’s community staking technical lead estimated that some of the protocol’s node operators might have about a week to submit new keys. Izar has no activation date.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch",
+      "published_at": "2026-12-30T01:49:27+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Ether.fi Cash Leads Aave V4 Wallet Tally: TokenLogic",
+      "summary": "The card’s lending market held just $56.6 million of the $910.4 million owed across Aave V4 in a Dec. 28 snapshot.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/ether-fi-cash-leads-aave-v4-wallet-tally-tokenlogic",
+      "published_at": "2026-12-30T01:10:14+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "published_at": "2026-12-29T17:17:57+08:00"
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "published_at": "2026-12-30T00:17:58+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Bitcoin Breaks Historic Milestone With 1 Million Daily Transactions",
+      "summary": "Bitcoin has processed more than one million transactions in a single day for the first time in its history, with average transaction fees hovering around just $0.10 despite record network activity.",
+      "source": "U.Today",
+      "url": "https://u.today/bitcoin-breaks-historic-milestone-with-1-million-daily-transactions",
+      "published_at": "2026-12-30T00:11:08+08:00"
     }
   ]
 }
