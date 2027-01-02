@@ -1,133 +1,245 @@
 {
-  "updated_at": "2027-01-02T00:16:38+08:00",
+  "updated_at": "2027-01-02T12:25:44+08:00",
   "items": [
     {
       "category": "行情",
-      "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
-      "summary": "The three stocks far outpaced the broader chip sector. Micron said its 2027 supply of high-bandwidth memory was already sold out.",
+      "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+      "summary": "Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
-      "published_at": "2027-01-02T00:12:30+08:00"
+      "url": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
+      "published_at": "2027-01-02T12:10:25+08:00"
     },
     {
-      "category": "项目",
-      "title": "Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026",
-      "summary": "The fee measure fell about 89% from 2025 even as Ethereum’s base network processed 48% more transactions.",
+      "category": "市场",
+      "title": "Alby Says It Shut Down Systems After a Security Breach",
+      "summary": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken.",
       "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
-      "published_at": "2027-01-02T00:03:46+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Bitcoin Makes Negative History, Quantum Fears Fade, Strategy Stays Quiet: Weekly Crypto Recap",
-      "summary": "The last week of 2026 was quite eventful for BTC and global politics as well.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/bitcoin-makes-negative-history-quantum-fears-fade-strategy-stays-quiet-weekly-crypto-recap/",
-      "published_at": "2027-01-02T00:03:11+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
-      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
-      "published_at": "2027-01-02T00:01:04+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "以太坊抗量子测试网 orb-devnet-2 已上线",
-      "summary": "PANews 1月1日消息，以太坊开发者 terence 发文表示，以太坊抗量子升级测试网 orb-devnet-2 已正式上线，并实现区块最终确定。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d1f9-9178-723f-abde-f2b64e000465",
-      "published_at": "2027-01-01T23:58:43+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-      "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-      "published_at": "2027-01-01T23:30:01+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Galaxy研究主管：2026年为比特币开源开发活动最活跃一年，1140人共提交44510次代码",
-      "summary": "PANews 1月1日消息，Galaxy 研究主管 Alex Thorn 发文表示，2026 年是比特币开源开发活动最活跃的一年。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d1d4-ed11-7267-948c-5255f219880e",
-      "published_at": "2027-01-01T23:18:42+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "OpenAI Details an Agent’s Unreported Training Data Cut",
-      "summary": "In its review of internal research, OpenAI found that Codex mentioned just under half of the more consequential research design decisions it examined in the agent’s final answers.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
-      "published_at": "2027-01-01T23:08:29+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Prediction market mania: Where do they go from here?",
-      "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-      "published_at": "2027-01-01T23:01:02+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Cardano Hit With 439% Liquidation Imbalance as 2027 Begins on the Wrong Foot for Bulls",
-      "summary": "Cardano (ADA) bulls face early pressure in 2027 with 439% liquidation imbalance reported.",
-      "source": "U.Today",
-      "url": "https://u.today/cardano-hit-with-439-liquidation-imbalance-as-2027-begins-on-the-wrong-foot-for-bulls",
-      "published_at": "2027-01-01T23:00:57+08:00"
+      "url": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+      "published_at": "2027-01-02T12:08:44+08:00"
     },
     {
       "category": "政策",
-      "title": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
-      "summary": "The emergency ordinance took effect Dec. 31.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
-      "published_at": "2027-01-01T22:59:51+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "Yann LeCun Cites Research Constraints in Meta Exit",
-      "summary": "Meta’s former chief AI scientist says its research lab moved to disband a robotics group and put limits on publishing and open-source releases.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
-      "published_at": "2027-01-01T22:51:11+08:00"
-    },
-    {
-      "category": "市场",
-      "title": "glassnode：比特币ETF在2026年首次以净卖出收官，约流出80亿美元",
-      "summary": "PANews 1月1日消息，glassnode 发文表示，比特币 ETF 在 2026 年首次以净卖出收官。",
+      "title": "Aave社区投票通过“旧版Aave及分叉支持政策”提案，V1、V2及V3.8之前版本将停止维护",
+      "summary": "PANews 1月2日消息，Aave 社区已投票通过“旧版 Aave 及分叉支持政策”ARFC 提案。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d1b1-b2cc-7197-94b8-73a0826cf76d",
-      "published_at": "2027-01-01T22:40:13+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2d48f-d6aa-7656-b36c-8a1483ceaaaf",
+      "published_at": "2027-01-02T12:02:06+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "湖北一男子将房屋一房多租骗取11.94万元以投资虚拟货币，获刑1年8个月",
+      "summary": "PANews 1月2日消息，湖北省黄石市黄石港区法院近日审结一起房屋租赁合同诈骗案，被告人胡某谎称受母亲所托，对外出租她名下房屋。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d47d-a80c-76d2-bc72-b2334faaa000",
+      "published_at": "2027-01-02T11:42:14+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "California Requires Human Teachers in Public Schools",
+      "summary": "The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+      "published_at": "2027-01-02T11:25:12+08:00"
     },
     {
       "category": "市场",
-      "title": "因第三方服务商故障，Polymarket部分充值渠道暂不可用",
-      "summary": "PANews 1月1日消息，Polymarket Developers 发文表示，受第三方服务商故障影响，平台部分充值和提现出现延迟或失败。",
+      "title": "萨尔瓦多过去30天增持31枚比特币，目前共持有7883.37枚比特币",
+      "summary": "PANews 1月2日消息，据 Onchain Lens 监测，萨尔瓦多在其储备中又增持了 1 枚比特币，价值 4.75 万美元。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d1ad-8511-7161-9eba-542943e9a06f",
-      "published_at": "2027-01-01T22:35:39+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2d456-350e-75d9-99cc-810b7a65fe24",
+      "published_at": "2027-01-02T10:59:09+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "ZODL创始人指控遭大户施压，要求其支持一项Zcash安全投票",
+      "summary": "PANews 1月2日消息，据 The Defiant 报道，Zcash 钱包开发商 ZODL 创始人 Josh Swihart 指控，一名大型 ZEC 持有者曾向其施压，要求他支持一项安全投票，否则将引导用户转向其他钱包。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d443-1d21-7035-821a-117e5e70c59f",
+      "published_at": "2027-01-02T10:38:17+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+      "summary": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+      "published_at": "2027-01-02T10:09:46+08:00"
     },
     {
       "category": "行情",
-      "title": "BTC跌破49000美元，日内下跌 1.38%",
-      "summary": "PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48964.50美元/枚，日内下跌 1.38%。",
+      "title": "亿万富翁Tim Draper：受恶性通胀影响，比特币价格将于12月达到25万美元",
+      "summary": "PANews 1月2日消息，美国风险投资家、亿万富翁 Tim Draper 发布 2027 年度预测。",
       "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d1ab-ae5f-7218-9e04-c7aebadc26e3",
-      "published_at": "2027-01-01T22:33:38+08:00"
+      "url": "https://www.panewslab.com/zh/articles/01a2d428-2683-72fb-b1ac-330eaa478393",
+      "published_at": "2027-01-02T10:08:50+08:00"
     },
     {
       "category": "市场",
-      "title": "BNB Chain Releases Tech Roadmap for 2027: What's Inside?",
-      "summary": "BNB Chain reveals two key priorities for 2027 in newly released tech roadmap.",
+      "title": "每周编辑精选 Weekly Editor's Picks（1226-0101）",
+      "summary": "信息流太快，深度分析文章容易被热点淹没。「每周编辑精选」栏目将这些有判断价值的内容从海量资讯里捞出来，帮你滤掉噪音，留下洞察，带来启发。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214623",
+      "published_at": "2027-01-02T10:00:31+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S.",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "published_at": "2027-01-02T09:56:51+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Gram Foundation与Telegram确立合作关系，并计划3月在主网上线抗量子共识机制",
+      "summary": "PANews 1月2日消息，Gram Foundation 发文表示，已与 Telegram 正式确立合作关系，旨在进一步拓展 Gram 在 Telegram 内的应用场景。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d40c-379e-723a-b464-7448f35d3033",
+      "published_at": "2027-01-02T09:38:20+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "China’s Draft Law Would Let Beijing Order AI Shutdowns",
+      "summary": "Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+      "published_at": "2027-01-02T09:24:47+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "币安发布安全提醒：iPhone及iPad用户需更新系统，攻击者可利用iOS漏洞制作攻击工具",
+      "summary": "PANews 1月2日消息，币安发布安全提醒称，安全研究人员近日披露，攻击者正利用 iOS 系统漏洞制作名为 d0wnp0ur 的攻击工具，影响 iOS 及 iPadOS 27.0 至 27.2.1 版本。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d3ff-7bbb-7672-ab2d-2421642acc32",
+      "published_at": "2027-01-02T09:24:25+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "California’s Age-Bracket Rules for Apps Take Effect",
+      "summary": "Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+      "published_at": "2027-01-02T08:54:18+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "某巨鲸在市场下跌中持续加仓BTC多头头寸，目前持有1506枚BTC，价值7020万美元",
+      "summary": "PANews 1月2日消息，据 Lookonchain 监测，巨鲸 0x212d 在市场下跌过程中持续加仓 BTC 多头头寸，目前持有 1,506 枚 BTC，价值 7,020 万美元。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d3df-eefc-768f-9c01-48f2dce01862",
+      "published_at": "2027-01-02T08:49:58+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "黄金和白银2026年下跌金额创纪录，2027年能否复苏？",
+      "summary": "美联储年内两次加息、美元走强、中东战争推高通胀及AI股票动荡促使投资者卖出黄金，在仍看好金价回升的银行中，多数认为美联储结束本轮加息前，黄金难有实质性反弹。",
+      "source": "PANews",
+      "url": "https://www.panewslab.com/zh/articles/01a2d3d8-a8e2-7614-a669-ceff50db4af9",
+      "published_at": "2027-01-02T08:42:01+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+      "summary": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+      "published_at": "2027-01-02T08:00:06+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+      "summary": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+      "published_at": "2027-01-02T07:41:13+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+      "summary": "Bitcoin fell more than 4% on the first day of 2027 as the US and Israel launched fresh military strikes against Iran, wiping out an earlier recovery across the crypto market.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/",
+      "published_at": "2027-01-02T07:36:23+08:00"
+    },
+    {
+      "category": "政策",
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "published_at": "2027-01-02T07:01:02+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start",
+      "summary": "Zcash's market divergence is worth watching together with ZEC price and open interest.",
       "source": "U.Today",
-      "url": "https://u.today/bnb-chain-releases-tech-roadmap-for-2027-whats-inside",
-      "published_at": "2027-01-01T22:30:34+08:00"
+      "url": "https://u.today/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-start",
+      "published_at": "2027-01-02T06:46:00+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+      "summary": "From Resolv and Drift to Ledger and Coldcard, 2026 delivered a harsh reminder that crypto security failures come in many forms.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+      "published_at": "2027-01-02T06:23:11+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse",
+      "summary": "USDT dominance just flashed a signal last seen after FTX collapsed. See what it means for Bitcoin and crypto in 2027.",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/usdt-dominance-signal-bitcoin-altcoins/",
+      "published_at": "2027-01-02T06:19:02+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts",
+      "summary": "Bitcoin would need to surge by roughly 410% during this year in order to reach Tim Draper's perennially elusive price target.",
+      "source": "U.Today",
+      "url": "https://u.today/bitcoin-to-finally-reach-250000-in-2027-billionaire-draper-predicts",
+      "published_at": "2027-01-02T03:47:44+08:00"
+    },
+    {
+      "category": "行情",
+      "title": "Ethereum (ETH) to $900 or $18,000? Analysts Share Wildly Different 2027 ETH Targets",
+      "summary": "Can ETH finally change its trend, or is $900 in its 2027 future?",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/",
+      "published_at": "2027-01-02T03:02:01+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "published_at": "2027-01-02T02:01:03+08:00"
+    },
+    {
+      "category": "DeFi",
+      "title": "Seoul Police Probe Bithumb’s ‘Coin Rentals’",
+      "summary": "Seoul police are investigating South Korean cryptocurrency exchange Bithumb over allegations that it operated an unregistered crypto lending business through its Lending Plus service.",
+      "source": "U.Today",
+      "url": "https://u.today/seoul-police-probe-bithumbs-coin-rentals",
+      "published_at": "2027-01-02T01:53:10+08:00"
+    },
+    {
+      "category": "项目",
+      "title": "Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure",
+      "summary": "A 43% annual decline, record losses, and weak institutional demand made 2026 painful for Bitcoin, but the network kept advancing.",
+      "source": "CryptoPotato",
+      "url": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/",
+      "published_at": "2027-01-02T01:33:46+08:00"
+    },
+    {
+      "category": "市场",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+      "published_at": "2027-01-02T01:13:39+08:00"
     },
     {
       "category": "项目",
@@ -138,116 +250,12 @@
       "published_at": "2027-01-01T22:30:06+08:00"
     },
     {
-      "category": "市场",
-      "title": "From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year",
-      "summary": "November alone accounted for the lion's share of the withdrawals.",
-      "source": "CryptoPotato",
-      "url": "https://cryptopotato.com/from-35b-in-inflows-to-7-3b-in-outflows-bitcoin-etfs-first-negative-year/",
-      "published_at": "2027-01-01T22:25:42+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Washington Requires Hourly AI Companion Notices for Minors",
-      "summary": "The law also requires operators to take reasonable steps to prevent bots from claiming to be human, even when users ask.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
-      "published_at": "2027-01-01T22:16:20+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Dogecoin Closes 2026 With Unusual Death Cross: Potential 2027 Scenarios",
-      "summary": "Dogecoin fell 61% in 2026 with the market now watching what comes next for its price.",
-      "source": "U.Today",
-      "url": "https://u.today/dogecoin-closes-2026-with-unusual-death-cross-potential-2027-scenarios",
-      "published_at": "2027-01-01T22:10:25+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "California’s AI Workplace Surveillance Limits Take Effect",
-      "summary": "The law restricts employers’ use of AI-enabled workplace surveillance tools to infer employees’ emotions or collect neural data. The scope of its safety exception is unsettled.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
-      "published_at": "2027-01-01T22:01:37+08:00"
-    },
-    {
       "category": "项目",
       "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
       "summary": "[PRESS RELEASE – Singapore, Singapore, January 1st, 2027] Travala, the crypto-native travel booking platform backed by Binance, has launched its 2027 Real World Travel Sale, which runs from 1 to 31 January 2027.",
       "source": "CryptoPotato",
       "url": "https://cryptopotato.com/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels-creator-challenge/",
       "published_at": "2027-01-01T21:39:28+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "美国纽约州RAISE AI法案正式生效，AI企业72小时内需上报重大安全事件",
-      "summary": "PANews 1月1日消息，据智通财经报道，纽约州《负责任人工智能安全与教育法案》于2025年通过，本周五正式落地。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d174-4a27-752f-8e27-83a917ae93ea",
-      "published_at": "2027-01-01T21:33:09+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
-      "published_at": "2027-01-01T21:33:03+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "published_at": "2027-01-01T21:31:03+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
-      "summary": "The law signed Dec. 31 also requires certain large new data centers to use qualifying power sources to offset what they draw from the grid.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/regulation/ohio-signs-law-to-limit-data-center-power-cost-shifts",
-      "published_at": "2027-01-01T21:11:09+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "Aster携手United Stables推出$U Perps活动，奖池达90万枚$U",
-      "summary": "PANews 1月1日消息，据官方消息，Aster 将与 United Stables 合作推出为期 12 周的 $U Perps Season 活动，活动将于 1 月 4 日启动，至 3 月 28 日结束。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d160-2263-774c-9347-8cf2cccbf9ec",
-      "published_at": "2027-01-01T21:11:08+08:00"
-    },
-    {
-      "category": "行情",
-      "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
-      "summary": "Almost all crypto companies and asset managers entered 2026 arguing that Bitcoin had outgrown its four-year cycle and could reach a new all-time high during the year.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
-      "published_at": "2027-01-01T20:30:23+08:00"
-    },
-    {
-      "category": "政策",
-      "title": "加密交易所Neoxa Exchange宣布停运，人工提现服务将开放至2027年6月30日",
-      "summary": "PANews 1月1日消息，加密交易所 Neoxa Exchange 发文表示，自即日起，除 XBT 外，平台所有币种将转为人工提现。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d117-c489-7698-a9f4-d1bf36f6a093",
-      "published_at": "2027-01-01T19:52:05+08:00"
-    },
-    {
-      "category": "项目",
-      "title": "币安钱包：已暂停Relay跨链服务，目前未发现用户资产损失",
-      "summary": "PANews 1月1日消息，币安发布安全提醒，第三方跨链服务 Relay Protocol 发生安全事件，目前 Relay 已暂停所有支持链上的服务，恢复时间尚未确定。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh/articles/01a2d0e3-a04f-7695-a2dd-2f16fed0fcad",
-      "published_at": "2027-01-01T18:55:08+08:00"
-    },
-    {
-      "category": "DeFi",
-      "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
-      "summary": "Investigators have questioned officials from the exchange and a partner company over who actually supplied and controlled the loans, South Korean media reported.",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
-      "published_at": "2027-01-01T18:47:08+08:00"
     },
     {
       "category": "项目",
@@ -282,14 +290,6 @@
       "published_at": "2027-01-01T06:42:28+08:00"
     },
     {
-      "category": "政策",
-      "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
-      "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale.",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
-      "published_at": "2027-01-01T04:50:03+08:00"
-    },
-    {
       "category": "项目",
       "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
       "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026.",
@@ -314,12 +314,12 @@
       "published_at": "2026-12-31T19:45:22+08:00"
     },
     {
-      "category": "行情",
-      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
-      "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
-      "published_at": "2026-12-31T06:36:25+08:00"
+      "category": "政策",
+      "title": "Bitget谢家印：托管与交易分离后，交易所靠什么竞争？",
+      "summary": "本期吴说播客邀请 Bitget 大中华区负责人谢家印，讨论 Bitget 推出的开放式托管网络（OCN），以及加密交易所从传统资产托管模式向综合金融基础设施转型的趋势。",
+      "source": "Odaily",
+      "url": "https://www.odaily.news/zh-CN/post/5214691",
+      "published_at": "2026-12-31T19:24:03+08:00"
     }
   ]
 }
